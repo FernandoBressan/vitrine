@@ -87,8 +87,9 @@ a:hover { color: var(--verde-escuro); }
 .topo__linha { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 22px; padding-bottom: 22px; }
 .marca { font-family: var(--fonte-titulo); font-size: 24px; font-weight: 600; color: var(--tinta); text-decoration: none; letter-spacing: -.01em; }
 .marca:hover { color: var(--tinta); }
-.marca { display: inline-flex; align-items: center; gap: 12px; }
-.marca__fb { width: 48px; height: 48px; object-fit: contain; }
+.marca { display: inline-flex; align-items: center; }
+.marca__logo { width: auto; height: 48px; }
+.contato__logo { display: block; width: auto; height: 40px; margin-top: 48px; }
 .sipbe-logo { display: block; width: 220px; height: auto; margin: 0 0 28px; }
 .menu { display: flex; flex-wrap: wrap; align-items: center; gap: 26px; font-size: 14px; }
 .menu > a { color: var(--tinta); text-decoration: none; }
@@ -225,7 +226,7 @@ a:hover { color: var(--verde-escuro); }
 .contato__grade { margin-top: 56px; padding-top: 28px; border-top: 1px solid rgba(244,241,234,.22); display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; font-size: 14px; line-height: 1.7; color: #e2dccd; }
 .contato__grade a { color: var(--papel); }
 .contato__rotulo { display: block; font-size: 12px; letter-spacing: .12em; color: #d9cfb8; }
-.contato__assinatura { margin: 48px 0 0; font-size: 13px; color: #cfc8b8; }
+.contato__assinatura { margin: 16px 0 0; font-size: 13px; color: #cfc8b8; }
 
 /* Página da carta */
 .carta { max-width: 744px; margin: 0 auto; padding: 56px 32px 24px; }
@@ -381,8 +382,7 @@ a:hover { color: var(--verde-escuro); }
 @media (max-width: 760px) {
   .container { padding-left: 20px; padding-right: 20px; }
   .menu-botao { display: inline-flex; }
-  .marca { font-size: 21px; gap: 10px; }
-  .marca__fb { width: 40px; height: 40px; }
+  .marca__logo { height: 40px; }
   .sipbe-logo { width: 180px; }
   .menu { display: none; width: 100%; flex-direction: column; align-items: flex-start; gap: 4px; padding: 8px 0 12px; }
   .menu.aberto { display: flex; }
