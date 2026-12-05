@@ -19,5 +19,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 11 | `0d2d230` | Como trabalho com a paisagem em transparência na abertura |
 | 12 | `9ffc33f` | Logo SIPBE num cartão ao lado de O princípio (fora da abertura) |
 | 13 | `9f69fd7` | O princípio com cartões dos três eixos e "Onde se aplica" |
+| 14 | `add3f79` | Antes e depois redesenhado em dois painéis com o selo SIPBE |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
