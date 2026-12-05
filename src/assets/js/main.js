@@ -2,6 +2,21 @@
 
 document.documentElement.classList.remove("no-js");
 
+// Animações leves ao aparecer na tela
+const anima = document.querySelectorAll("[data-anima]");
+if (anima.length && "IntersectionObserver" in window) {
+  document.documentElement.classList.add("js-anima");
+  const obs = new IntersectionObserver((itens) => {
+    itens.forEach((i) => {
+      if (i.isIntersecting) {
+        i.target.classList.add("visivel");
+        obs.unobserve(i.target);
+      }
+    });
+  }, { threshold: 0.3 });
+  anima.forEach((el) => obs.observe(el));
+}
+
 // Menu no celular
 const menuBotao = document.querySelector(".menu-botao");
 const menu = document.getElementById("menu");
