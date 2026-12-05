@@ -83,9 +83,9 @@ export default {
         { ano: "[ano]", texto: "Formação em Zootecnia e Engenharia Agronômica [instituições]" },
       ],
       conhecaTexto: [
-        "Acredito que sustentabilidade e produtividade não estão em lados opostos. A baixa emissão é o que sobra quando gestão, produção e ambiente funcionam como um só sistema.",
-        "Organizei essa ideia na metodologia SIPBE e num ebook sobre gestão estrutural de fazendas. Toda semana, escrevo sobre ela na Carta de Domingo.",
-        "[Um parágrafo mais pessoal: de onde você vem, o que te move, o que faz fora do trabalho.]",
+        "Sou engenheiro agrônomo e zootecnista, com 20 anos de experiência conectando sustentabilidade, gestão e eficiência no agronegócio. Trabalho com propriedades, empresas, cooperativas e agroindústrias, na pecuária e na agricultura, ajudando o setor a evoluir com clareza, método e resultados mensuráveis.",
+        "Não acredito em discursos prontos nem em soluções de prateleira. Acredito que a forma mais sólida de reduzir riscos e aumentar a produtividade é organizar o sistema produtivo para funcionar como um todo. Daí nasceram a metodologia SIPBE, o ebook sobre gestão estrutural de fazendas e, toda semana, a Carta de Domingo.",
+        "[Uma ou duas frases suas: onde cresceu ou começou no campo, o que te move, o que faz fora do trabalho.]",
       ],
     },
 
@@ -243,9 +243,9 @@ export default {
         { ano: "[year]", texto: "Degrees in Animal Science and Agronomic Engineering [institutions]" },
       ],
       conhecaTexto: [
-        "I believe sustainability and productivity are not on opposite sides. Low emissions are what remains when management, production and environment work as one system.",
-        "I organised this idea into the SIPBE methodology and an ebook on farm structural management. Every week, I write about it in the Sunday Letter.",
-        "[A more personal paragraph: where you come from, what drives you, what you do outside work.]",
+        "I am an agronomist and animal scientist with 20 years of experience connecting sustainability, management and efficiency in agribusiness. I work with farms, companies, cooperatives and agro-industries, in livestock and crops, helping the sector evolve with clarity, method and measurable results.",
+        "I don't believe in ready-made speeches or off-the-shelf solutions. I believe the most solid way to reduce risk and raise productivity is to organise the production system to work as a whole. That is where the SIPBE methodology, the ebook on farm structural management and, every week, the Sunday Letter came from.",
+        "[One or two sentences of your own: where you grew up or started in the field, what drives you, what you do outside work.]",
       ],
     },
 
@@ -403,9 +403,9 @@ export default {
         { ano: "[año]", texto: "Formación en Zootecnia e Ingeniería Agronómica [instituciones]" },
       ],
       conhecaTexto: [
-        "Creo que sostenibilidad y productividad no están en lados opuestos. La baja emisión es lo que queda cuando gestión, producción y ambiente funcionan como un solo sistema.",
-        "Organicé esta idea en la metodología SIPBE y en un ebook sobre gestión estructural de fincas. Cada semana escribo sobre ella en la Carta del Domingo.",
-        "[Un párrafo más personal: de dónde viene, qué lo mueve, qué hace fuera del trabajo.]",
+        "Soy ingeniero agrónomo y zootecnista, con 20 años de experiencia conectando sostenibilidad, gestión y eficiencia en el agronegocio. Trabajo con fincas, empresas, cooperativas y agroindustrias, en ganadería y agricultura, ayudando al sector a evolucionar con claridad, método y resultados medibles.",
+        "No creo en discursos prefabricados ni en soluciones de estantería. Creo que la forma más sólida de reducir riesgos y aumentar la productividad es organizar el sistema productivo para que funcione como un todo. De ahí nacieron la metodología SIPBE, el ebook sobre gestión estructural de fincas y, cada semana, la Carta del Domingo.",
+        "[Una o dos frases suyas: dónde creció o empezó en el campo, qué lo mueve, qué hace fuera del trabajo.]",
       ],
     },
 

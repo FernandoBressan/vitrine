@@ -41,7 +41,10 @@ layout: layouts/base.njk
     <h2 class="titulo-serif titulo-l">{{ m.problema.titulo }}</h2>
     <p class="secao__intro">{{ m.problema.texto }}</p>
     <div class="problema-listas">
-      <ul class="lista-traco">{% for i in m.problema.fragmentos %}<li>{{ i }}</li>{% endfor %}</ul>
+      <div>
+        <ul class="lista-traco">{% for i in m.problema.fragmentos %}<li>{{ i }}</li>{% endfor %}</ul>
+        <p class="problema-exemplos">{{ m.problema.exemplos }}</p>
+      </div>
       <div>
         <p class="problema-listas__titulo">{{ m.problema.resultadoTitulo }}</p>
         <ul class="pilulas pilulas--texto">{% for i in m.problema.resultados %}<li class="pilula pilula--branca">{{ i }}</li>{% endfor %}</ul>
@@ -151,6 +154,7 @@ layout: layouts/base.njk
     <p class="kicker">{{ m.servicos.kicker }}</p>
     <h2 class="titulo-serif titulo-l">{{ m.servicos.titulo }}</h2>
     <p class="secao__intro">{{ m.servicos.texto }}</p>
+    <p class="promessa">{{ m.servicos.promessa }}</p>
     <div class="servicos">
       {% for s in m.servicos.lista %}
       <article id="{{ s.id }}" class="servico">

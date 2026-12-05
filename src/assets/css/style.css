@@ -282,6 +282,8 @@ a:hover { color: var(--verde-escuro); }
 .nao-e p { margin: 0; font-size: 14px; color: var(--suave); }
 .problema-listas { display: flex; flex-wrap: wrap; gap: 24px 56px; margin-bottom: 48px; }
 .problema-listas > * { flex: 1 1 320px; }
+.problema-exemplos { margin: 20px 0 0; font-family: var(--fonte-titulo); font-style: italic; font-size: 19px; line-height: 1.5; color: var(--terra); }
+.promessa { margin: -16px 0 36px; max-width: 760px; padding: 20px 26px; border-radius: var(--raio-m); background: #fff; font-family: var(--fonte-titulo); font-size: 22px; line-height: 1.4; color: var(--verde-escuro); }
 .problema-listas__titulo { margin: 0 0 12px; font-weight: 600; font-size: 15px; }
 .lista-traco { list-style: none; margin: 0; padding: 0; }
 .lista-traco li { padding: 10px 0 10px 22px; border-top: 1px solid #e3ded5; position: relative; font-size: 16px; color: var(--texto); }

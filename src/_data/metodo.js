@@ -31,6 +31,7 @@ export default {
       titulo: "O problema não é produzir. É sustentar.",
       texto: "Sustentar produtividade, margem e resiliência ao longo do tempo. Grande parte das operações rurais ainda trabalha de forma fragmentada:",
       fragmentos: ["gestão separada da produção", "produção separada do ambiente", "ESG tratado como obrigação", "sustentabilidade vista como custo"],
+      exemplos: "Um foco no animal sem organizar o pasto. Um foco no solo sem conectar à produção. Um foco em carbono sem ligar ao resultado econômico.",
       resultadoTitulo: "O resultado é previsível",
       resultados: ["baixa eficiência", "aumento de risco", "perda de margem", "pressão ambiental", "dificuldade de sucessão", "dependência de corrigir problemas"],
       diagrama: {
@@ -103,6 +104,7 @@ export default {
       kicker: "FORMAS DE TRABALHAR",
       titulo: "Como o SIPBE vira trabalho",
       texto: "Cada trabalho começa por entender o sistema como um todo. Escolha o ponto de partida que faz sentido para você.",
+      promessa: "Não prometo “soluções ambientais”. Prometo resultados produtivos e econômicos primeiro, e sustentabilidade como consequência natural.",
       paraQuem: "Para quem",
       entrega: "O que entrega",
       conversar: "Conversar no WhatsApp",
@@ -198,6 +200,7 @@ export default {
       titulo: "The problem is not producing. It is sustaining.",
       texto: "Sustaining productivity, margin and resilience over time. Many rural operations still work in fragments:",
       fragmentos: ["management separate from production", "production separate from the environment", "ESG treated as an obligation", "sustainability seen as a cost"],
+      exemplos: "A focus on the animal without organising the pasture. A focus on the soil without connecting it to production. A focus on carbon without linking it to economic results.",
       resultadoTitulo: "The outcome is predictable",
       resultados: ["low efficiency", "higher risk", "lost margin", "environmental pressure", "succession difficulties", "dependence on fixing problems"],
       diagrama: {
@@ -270,6 +273,7 @@ export default {
       kicker: "WAYS TO WORK TOGETHER",
       titulo: "How SIPBE becomes work",
       texto: "Every engagement starts by understanding the system as a whole. Choose the starting point that makes sense for you.",
+      promessa: "I don't promise “environmental solutions”. I promise productive and economic results first, and sustainability as their natural consequence.",
       paraQuem: "For whom",
       entrega: "What you get",
       conversar: "Chat on WhatsApp",
@@ -365,6 +369,7 @@ export default {
       titulo: "El problema no es producir. Es sostener.",
       texto: "Sostener productividad, margen y resiliencia en el tiempo. Gran parte de las operaciones rurales todavía trabaja de forma fragmentada:",
       fragmentos: ["gestión separada de la producción", "producción separada del ambiente", "ESG tratado como obligación", "sostenibilidad vista como costo"],
+      exemplos: "Un foco en el animal sin organizar el pasto. Un foco en el suelo sin conectarlo a la producción. Un foco en el carbono sin vincularlo al resultado económico.",
       resultadoTitulo: "El resultado es previsible",
       resultados: ["baja eficiencia", "más riesgo", "pérdida de margen", "presión ambiental", "dificultad de sucesión", "dependencia de corregir problemas"],
       diagrama: {
@@ -437,6 +442,7 @@ export default {
       kicker: "FORMAS DE TRABAJAR",
       titulo: "Cómo el SIPBE se convierte en trabajo",
       texto: "Cada trabajo empieza por entender el sistema como un todo. Elija el punto de partida que tenga sentido para usted.",
+      promessa: "No prometo “soluciones ambientales”. Prometo resultados productivos y económicos primero, y la sostenibilidad como consecuencia natural.",
       paraQuem: "Para quién",
       entrega: "Qué entrega",
       conversar: "Conversar por WhatsApp",
