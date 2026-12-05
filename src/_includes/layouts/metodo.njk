@@ -29,6 +29,14 @@ layout: layouts/base.njk
     <p class="kicker">{{ m.principio.kicker }}</p>
     <h2 class="titulo-serif titulo-l">{{ m.principio.titulo }}</h2>
     {% for p in m.principio.texto %}<p>{{ p }}</p>{% endfor %}
+    <p class="principio__rotulo">{{ m.principio.eixosTitulo }}</p>
+    <div class="principio__eixos">
+      {% for e in m.eixos.lista %}
+      <a class="principio__eixo principio__eixo--{{ e.id }}" href="#eixos"><span class="principio__ponto" aria-hidden="true"></span><span class="principio__nome">{{ e.nome }}</span><span class="principio__desc">{{ e.circulo }}</span></a>
+      {% endfor %}
+    </div>
+    <p class="principio__rotulo">{{ m.principio.aplicaTitulo }}</p>
+    <ul class="pilulas pilulas--texto">{% for a in m.principio.aplica %}<li class="pilula">{{ a }}</li>{% endfor %}</ul>
   </div>
   <div class="metodo-principio__lado">
   <figure class="sipbe-cartao">
