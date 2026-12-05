@@ -100,10 +100,9 @@ layout: layouts/base.njk
     <h2 class="titulo-serif titulo-l">{{ tx.sobre.titulo }}</h2>
     <p class="sobre__bio">{{ tx.sobre.bio }}</p>
     <div class="numeros">
-      <div class="numero"><span class="numero__valor">{{ site.numeros.anos }}</span><span>{{ tx.sobre.numeros.anos }}</span></div>
-      <div class="numero"><span class="numero__valor">{{ site.numeros.assinantes }}</span><span>{{ tx.sobre.numeros.assinantes }}</span></div>
-      <div class="numero"><span class="numero__valor">{{ site.numeros.cartas }}</span><span>{{ tx.sobre.numeros.cartas }}</span></div>
-      <div class="numero"><span class="numero__valor">{{ site.numeros.palestras }}</span><span>{{ tx.sobre.numeros.palestras }}</span></div>
+      {%- for chaveNum in ['anos', 'assinantes', 'cartas', 'palestras'] %}{% if site.numeros[chaveNum] %}
+      <div class="numero"><span class="numero__valor">{{ site.numeros[chaveNum] }}</span><span>{{ tx.sobre.numeros[chaveNum] }}</span></div>
+      {%- endif %}{% endfor %}
     </div>
     <div class="sanfona">
       <details name="sobre" open>

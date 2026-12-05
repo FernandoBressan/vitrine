@@ -7,22 +7,22 @@ export default {
   cidade: "Campo Grande (MS)",
 
   contato: {
-    email: "[seu@email.com.br]",
-    telefone: "+55 67 9678-3224",
+    email: "", // deixe "" para esconder o e-mail
+    telefone: "+55 67 99678-3224",
     // Número no formato internacional, só dígitos (ex.: 5567999999999)
-    whatsapp: "556796783224",
+    whatsapp: "5567996783224",
   },
 
   // Redes sociais: deixe "url" vazio para esconder uma rede
   redes: [
-    { nome: "LinkedIn", url: "https://www.linkedin.com/in/[seu-perfil]" },
-    { nome: "Instagram", url: "https://www.instagram.com/[seu-perfil]" },
-    { nome: "YouTube", url: "" },
+    { nome: "LinkedIn", url: "https://www.linkedin.com/in/fernandobressan/" },
+    { nome: "Instagram", url: "https://www.instagram.com/fernandobressan/" },
+    { nome: "YouTube", url: "https://www.youtube.com/@fernando.bressan" },
     { nome: "Lattes", url: "" },
   ],
 
   // Carta de Domingo no LinkedIn (link da newsletter)
-  cartaLinkedin: "https://www.linkedin.com/newsletters/[id-da-carta]",
+  cartaLinkedin: "https://www.linkedin.com/newsletters/a-carta-de-domingo-7294334299615432704",
 
   // MailerLite: cole aqui o endereço "action" do formulário incorporado
   mailerlite: {
@@ -31,10 +31,11 @@ export default {
 
   // Números da seção "Quem escreve"
   numeros: {
-    anos: "[00]",
-    assinantes: "[000]",
-    cartas: "[00]",
-    palestras: "[00]",
+    // deixe "" para esconder um número
+    anos: "20",
+    assinantes: "",
+    cartas: "",
+    palestras: "",
   },
 
   // Os seis temas (a chave é usada no campo "tema" de cada carta)
