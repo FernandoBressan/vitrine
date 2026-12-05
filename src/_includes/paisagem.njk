@@ -1,0 +1,9 @@
+{%- set tx = t[lang] -%}
+<figure class="paisagem container">
+  <picture>
+    <source media="(max-width: 700px)" type="image/webp" srcset="/assets/img/paisagem-celular-600.webp 600w, /assets/img/paisagem-celular-900.webp 900w" sizes="100vw">
+    <source type="image/webp" srcset="/assets/img/paisagem-960.webp 960w, /assets/img/paisagem-1440.webp 1440w, /assets/img/paisagem-2172.webp 2172w" sizes="(max-width: 1264px) 100vw, 1200px">
+    <img src="/assets/img/paisagem-1440.webp" width="1440" height="480" alt="{{ tx.paisagem.alt }}" {% if not prioridade %}loading="lazy"{% endif %} decoding="async">
+  </picture>
+  <figcaption>{{ tx.paisagem.legenda }}</figcaption>
+</figure>

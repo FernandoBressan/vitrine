@@ -101,6 +101,12 @@ a:hover { color: var(--verde-escuro); }
 .hero__texto { margin: 28px 0 0; max-width: 640px; font-size: 19px; color: var(--suave); }
 .hero__acoes { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px; }
 
+/* Paisagem */
+.paisagem { margin: 0 auto 72px; }
+.paisagem img { width: 100%; height: auto; aspect-ratio: 3 / 1; object-fit: cover; border-radius: var(--raio-g); background: var(--creme-2); }
+.paisagem figcaption { margin-top: 14px; font-family: var(--fonte-titulo); font-style: italic; font-size: 17px; color: var(--suave); }
+.metodo-abertura + .paisagem { margin-top: 8px; }
+
 /* Carta da semana */
 .semana { display: flex; flex-wrap: wrap; gap: 64px; padding-top: 80px; padding-bottom: 80px; }
 .semana__destaque { flex: 999 1 560px; min-width: 0; }
@@ -367,6 +373,8 @@ a:hover { color: var(--verde-escuro); }
   .bloco, .contato, .relacionadas { margin-left: 10px; margin-right: 10px; border-radius: var(--raio-m); }
   .contato { border-radius: var(--raio-m) var(--raio-m) 0 0; }
   .hero { padding-top: 44px; padding-bottom: 44px; }
+  .paisagem { margin-bottom: 44px; }
+  .paisagem img { aspect-ratio: 3 / 2; border-radius: var(--raio-m); }
   .hero__acoes .botao { width: 100%; justify-content: center; }
   .semana { padding-top: 36px; padding-bottom: 36px; gap: 40px; }
   .secao { padding-top: 56px; padding-bottom: 56px; }

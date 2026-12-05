@@ -4,6 +4,7 @@
 export default {
   pt: {
     locale: "pt-BR",
+    paisagem: { legenda: "Gestão, produção e ambiente na mesma paisagem.", alt: "Paisagem rural ao amanhecer com gado no pasto, mata nativa, rio e lavoura em curvas de nível." },
     privacidadeUrl: "/privacidade/",
     privacidade: { titulo: "Política de privacidade" },
     nomeCarta: "Carta de Domingo",
@@ -163,6 +164,7 @@ export default {
 
   en: {
     locale: "en-US",
+    paisagem: { legenda: "Management, production and environment in the same landscape.", alt: "Rural landscape at dawn with cattle on pasture, native forest, a river and contour-planted crops." },
     privacidadeUrl: "/en/privacy/",
     privacidade: { titulo: "Privacy policy" },
     nomeCarta: "Sunday Letter",
@@ -322,6 +324,7 @@ export default {
 
   es: {
     locale: "es-ES",
+    paisagem: { legenda: "Gestión, producción y ambiente en el mismo paisaje.", alt: "Paisaje rural al amanecer con ganado en la pastura, bosque nativo, un río y cultivos en curvas de nivel." },
     privacidadeUrl: "/es/privacidad/",
     privacidade: { titulo: "Política de privacidad" },
     nomeCarta: "Carta del Domingo",
