@@ -101,6 +101,16 @@ a:hover { color: var(--verde-escuro); }
 .hero__texto { margin: 28px 0 0; max-width: 640px; font-size: 19px; color: var(--suave); }
 .hero__acoes { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px; }
 
+/* Bloco inicial com a paisagem em transparência */
+.hero-fundo { position: relative; margin: 0 16px 24px; border-radius: var(--raio-g); overflow: hidden; isolation: isolate;
+  background-image:
+    linear-gradient(90deg, rgba(255,255,255,.97) 0%, rgba(255,255,255,.9) 38%, rgba(255,255,255,.55) 72%, rgba(255,255,255,.3) 100%),
+    url(../img/paisagem-1440.webp);
+  background-size: cover; background-position: center 62%; }
+.hero-fundo .hero { position: relative; }
+.hero__legenda { display: table; margin: 56px 0 0 auto; padding: 6px 14px; border-radius: 999px; background: rgba(255,255,255,.82); font-family: var(--fonte-titulo); font-style: italic; font-size: 15px; color: #2b4228; }
+@media (min-width: 1500px) { .hero-fundo { background-image: linear-gradient(90deg, rgba(255,255,255,.97) 0%, rgba(255,255,255,.9) 38%, rgba(255,255,255,.55) 72%, rgba(255,255,255,.3) 100%), url(../img/paisagem-2172.webp); } }
+
 /* Paisagem */
 .paisagem { margin: 0 auto 72px; }
 .paisagem img { width: 100%; height: auto; aspect-ratio: 3 / 1; object-fit: cover; border-radius: var(--raio-g); background: var(--creme-2); }
@@ -374,6 +384,9 @@ a:hover { color: var(--verde-escuro); }
   .contato { border-radius: var(--raio-m) var(--raio-m) 0 0; }
   .hero { padding-top: 44px; padding-bottom: 44px; }
   .paisagem { margin-bottom: 44px; }
+  .hero-fundo { margin: 0 10px 16px; border-radius: var(--raio-m); background-position: 40% bottom;
+    background-image: linear-gradient(180deg, rgba(255,255,255,.95) 0%, rgba(255,255,255,.88) 60%, rgba(255,255,255,.55) 100%), url(../img/paisagem-celular-900.webp); }
+  .hero__legenda { margin: 32px 0 0; }
   .paisagem img { aspect-ratio: 3 / 2; border-radius: var(--raio-m); }
   .hero__acoes .botao { width: 100%; justify-content: center; }
   .semana { padding-top: 36px; padding-bottom: 36px; gap: 40px; }

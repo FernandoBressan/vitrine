@@ -5,7 +5,8 @@ layout: layouts/base.njk
 {%- set cartas = collections['cartas_' + lang] or [] -%}
 {%- set recente = cartas[0] -%}
 
-<section class="container hero">
+<section class="hero-fundo" aria-label="{{ tx.paisagem.legenda }}">
+<div class="container hero">
   <p class="kicker">{{ tx.hero.kicker }}</p>
   <h1 class="hero__titulo">{{ tx.hero.titulo }}</h1>
   <p class="hero__texto">{{ tx.hero.texto }}</p>
@@ -13,9 +14,10 @@ layout: layouts/base.njk
     <a class="botao botao--verde" href="{% if recente %}{{ recente.url }}{% else %}#cartas{% endif %}">{{ tx.hero.ler }}</a>
     <a class="botao botao--contorno" href="#assinar">{{ tx.hero.assinar }}</a>
   </div>
+  <p class="hero__legenda">{{ tx.paisagem.legenda }}</p>
+</div>
 </section>
 
-{% set prioridade = true %}{% include "paisagem.njk" %}
 
 {% if recente %}
 <section id="cartas" class="bloco bloco--creme">
