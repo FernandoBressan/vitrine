@@ -11,6 +11,13 @@
 <meta property="og:description" content="{{ resumo or tx.descricao }}">
 <meta property="og:type" content="{% if tema %}article{% else %}website{% endif %}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}/assets/img/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon-64.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
 <link rel="alternate" hreflang="pt-BR" href="{{ site.url }}{{ collections.all | traducao(chave, 'pt', '/') }}">
 <link rel="alternate" hreflang="en" href="{{ site.url }}{{ collections.all | traducao(chave, 'en', '/en/') }}">
@@ -26,7 +33,7 @@
 
 <header class="topo">
   <div class="container topo__linha">
-    <a class="marca" href="{{ home }}">{{ site.nome }}</a>
+    <a class="marca" href="{{ home }}"><img class="marca__fb" src="/assets/img/fb-marca-96.png" srcset="/assets/img/fb-marca-96.png 1x, /assets/img/fb-marca-192.png 2x" width="48" height="48" alt="">{{ site.nome }}</a>
     <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu" aria-label="{{ tx.abrirMenu }}">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>

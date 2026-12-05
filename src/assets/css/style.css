@@ -87,6 +87,9 @@ a:hover { color: var(--verde-escuro); }
 .topo__linha { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 22px; padding-bottom: 22px; }
 .marca { font-family: var(--fonte-titulo); font-size: 24px; font-weight: 600; color: var(--tinta); text-decoration: none; letter-spacing: -.01em; }
 .marca:hover { color: var(--tinta); }
+.marca { display: inline-flex; align-items: center; gap: 12px; }
+.marca__fb { width: 48px; height: 48px; object-fit: contain; }
+.sipbe-logo { display: block; width: 220px; height: auto; margin: 0 0 28px; }
 .menu { display: flex; flex-wrap: wrap; align-items: center; gap: 26px; font-size: 14px; }
 .menu > a { color: var(--tinta); text-decoration: none; }
 .menu > a:hover { color: var(--verde); }
@@ -378,6 +381,9 @@ a:hover { color: var(--verde-escuro); }
 @media (max-width: 760px) {
   .container { padding-left: 20px; padding-right: 20px; }
   .menu-botao { display: inline-flex; }
+  .marca { font-size: 21px; gap: 10px; }
+  .marca__fb { width: 40px; height: 40px; }
+  .sipbe-logo { width: 180px; }
   .menu { display: none; width: 100%; flex-direction: column; align-items: flex-start; gap: 4px; padding: 8px 0 12px; }
   .menu.aberto { display: flex; }
   .menu > a { padding: 10px 0; font-size: 16px; }
