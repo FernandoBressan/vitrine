@@ -10,6 +10,7 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 2 | `c7ea80f` | Fontes no site, CSP, proteção de contatos, política de privacidade |
 | 3 | `1bb9683` | Página Como trabalho (metodologia SIPBE + serviços) |
 | 4 | `eeb116d` | WhatsApp, redes sociais e números reais |
-| 5 | `1499787` | Imagem da paisagem no início e em Como trabalho |
+| 5 | `1499787` | Imagem da paisagem no início (faixa) e em Como trabalho |
+| 6 | `a0aa07e` | Paisagem em transparência no bloco inicial |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
