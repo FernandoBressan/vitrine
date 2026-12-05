@@ -334,7 +334,7 @@ a:hover { color: var(--verde-escuro); }
 .eixo__nome { margin: 6px 0 0; font-family: var(--fonte-titulo); font-weight: 500; font-size: 30px; }
 .eixo__sintese { margin: 8px 0 0; font-family: var(--fonte-titulo); font-style: italic; font-size: 20px; color: var(--verde-escuro); }
 .eixo--producao .eixo__sintese { color: var(--terra); }
-.eixo__texto { margin: 12px 0 0; font-size: 15px; color: var(--texto); }
+.eixo__mais .eixo__texto { margin: 10px 0 12px; font-size: 15px; color: var(--texto); }
 .eixo__mais { margin-top: 14px; }
 .eixo__mais summary { cursor: pointer; font-size: 14px; font-weight: 600; color: var(--verde-escuro); min-height: 32px; display: inline-flex; align-items: center; }
 .eixo__mais .pilulas { margin-top: 10px; }
@@ -367,6 +367,11 @@ a:hover { color: var(--verde-escuro); }
 .servico__botao { margin-top: auto; align-self: flex-start; }
 .servico .lista-traco { margin-bottom: 20px; }
 .servico > p:last-of-type { margin-bottom: 24px; }
+.recolhido { margin-top: 28px; }
+.recolhido > summary { list-style: none; cursor: pointer; }
+.recolhido > summary::-webkit-details-marker { display: none; }
+.recolhido > summary::after { content: "+"; margin-left: 4px; font-size: 18px; }
+.recolhido[open] > summary::after { content: "−"; }
 .dimensoes { margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
 .dimensao { background: var(--creme); border-radius: var(--raio-p); padding: 22px 24px; }
 .dimensao h3 { margin: 0; font-family: var(--fonte-titulo); font-weight: 500; font-size: 21px; }
@@ -383,12 +388,22 @@ a:hover { color: var(--verde-escuro); }
 @media (max-width: 900px) {
   .ciclo { grid-template-columns: minmax(0, 1fr); align-items: stretch; }
   .ciclo__etapa { margin-bottom: 0 !important; }
-  .ciclo__etapa:nth-child(2) { margin-left: 6%; } .ciclo__etapa:nth-child(3) { margin-left: 12%; }
-  .ciclo__etapa:nth-child(4) { margin-left: 18%; } .ciclo__etapa:nth-child(5) { margin-left: 24%; }
+  .ciclo { margin-top: 28px; gap: 8px; }
+  .ciclo__etapa { display: grid; grid-template-columns: 34px minmax(0, 1fr); column-gap: 12px; row-gap: 2px; padding: 14px 16px; border-radius: 20px; }
+  .ciclo__num { grid-row: span 2; }
+  .ciclo__nome { margin-top: 0; font-size: 19px; }
+  .ciclo__curto { display: none; }
+  .ciclo__texto { margin-top: 0; grid-column: 2; }
   .ciclo__novo { text-align: left; top: 0; margin-top: 16px; }
 }
 @media (max-width: 760px) {
   .metodo-abertura { padding-top: 44px; }
+  .eixos { margin-top: 24px; gap: 20px; }
+  .eixos__venn { max-width: 280px; margin: 0 auto; position: static; }
+  .servico { gap: 0; }
+  .servico .servico__rotulo { margin-top: 14px; }
+  .metodo-principio { gap: 28px; }
+  .problema-listas { margin-bottom: 28px; }
   .nao-e, .diagrama, .eixo, .servico { padding: 22px; }
   .diagrama { padding: 16px; }
 }

@@ -147,6 +147,7 @@ export default {
     },
 
     entrega: {
+      verMais: "Ver as seis dimensões, a missão, a visão e os valores",
       kicker: "O QUE O SISTEMA ENTREGA",
       titulo: "Seis dimensões de um sistema bem gerido",
       lista: [
@@ -319,6 +320,7 @@ export default {
     },
 
     entrega: {
+      verMais: "See the six dimensions, mission, vision and values",
       kicker: "WHAT THE SYSTEM DELIVERS",
       titulo: "Six dimensions of a well-managed system",
       lista: [
@@ -491,6 +493,7 @@ export default {
     },
 
     entrega: {
+      verMais: "Ver las seis dimensiones, la misión, la visión y los valores",
       kicker: "LO QUE EL SISTEMA ENTREGA",
       titulo: "Seis dimensiones de un sistema bien gestionado",
       lista: [

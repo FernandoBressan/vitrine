@@ -125,9 +125,9 @@ layout: layouts/base.njk
         <p class="eixo__sub">{{ e.sub }}</p>
         <h3 class="eixo__nome">{{ e.nome }}</h3>
         <p class="eixo__sintese">{{ e.sintese }}</p>
-        <p class="eixo__texto">{{ e.texto }}</p>
         <details class="eixo__mais">
           <summary>{{ m.eixos.verMais }}</summary>
+          <p class="eixo__texto">{{ e.texto }}</p>
           <ul class="pilulas pilulas--texto">{% for i in e.itens %}<li class="pilula pilula--branca">{{ i }}</li>{% endfor %}</ul>
         </details>
       </article>
@@ -192,6 +192,8 @@ layout: layouts/base.njk
 <section class="container secao">
   <p class="kicker">{{ m.entrega.kicker }}</p>
   <h2 class="titulo-serif titulo-l">{{ m.entrega.titulo }}</h2>
+  <details class="recolhido">
+  <summary class="botao botao--suave">{{ m.entrega.verMais }}</summary>
   <div class="dimensoes">
     {% for d in m.entrega.lista %}<div class="dimensao"><h3>{{ d.nome }}</h3><p>{{ d.texto }}</p></div>{% endfor %}
   </div>
@@ -200,6 +202,7 @@ layout: layouts/base.njk
     <div><h3>{{ m.proposito.visaoTitulo }}</h3><p>{{ m.proposito.visao }}</p></div>
     <div><h3>{{ m.proposito.valoresTitulo }}</h3><ul class="lista-traco lista-traco--p">{% for v in m.proposito.valores %}<li>{{ v }}</li>{% endfor %}</ul></div>
   </div>
+  </details>
 </section>
 
 {% if cartas.length %}
