@@ -1,0 +1,469 @@
+// Textos do site nos três idiomas.
+// Para mudar uma frase, procure-a aqui no idioma certo.
+
+export default {
+  pt: {
+    locale: "pt-BR",
+    nomeCarta: "Carta de Domingo",
+    inicio: "/",
+    acervoUrl: "/cartas/",
+    descricao:
+      "Fernando Bressan, engenheiro agrônomo e zootecnista. A Carta de Domingo e as ideias sobre gestão, eficiência e sustentabilidade no agronegócio.",
+    menu: { cartas: "Cartas", temas: "Temas", tese: "Tese", sobre: "Sobre", trabalho: "Como trabalho", contato: "Contato" },
+    pularConteudo: "Pular para o conteúdo",
+    abrirMenu: "Abrir menu",
+    profissao: "Engenheiro agrônomo e zootecnista",
+
+    hero: {
+      kicker: "ENGENHEIRO AGRÔNOMO E ZOOTECNISTA · CAMPO GRANDE (MS)",
+      titulo: "E se a baixa emissão fosse apenas a consequência de uma fazenda bem gerida?",
+      texto:
+        "Escrevo toda semana sobre gestão, eficiência e sustentabilidade no agronegócio. Aqui estão as Cartas de Domingo, as ideias por trás delas e o trabalho que nasce delas.",
+      ler: "Ler a carta mais recente",
+      assinar: "Assinar a Carta de Domingo",
+    },
+
+    semana: {
+      kicker: "A CARTA DESTA SEMANA",
+      anteriores: "CARTAS ANTERIORES",
+      lerCompleta: "Ler a carta completa →",
+      verTodas: "Ver todas as cartas →",
+      min: "min de leitura",
+      fotoPlaceholder: "[foto de campo da carta]",
+    },
+
+    mapa: {
+      kicker: "MAPA DE PERGUNTAS",
+      titulo: "Seis assuntos, uma mesma pergunta",
+      texto: "Cada carta parte de uma dúvida real do campo. Escolha um tema e veja a pergunta que ele investiga.",
+      todasDoTema: "Todas as cartas deste tema →",
+      nenhuma: "As primeiras cartas deste tema estão a caminho.",
+      grupo: "Temas",
+    },
+
+    temas: {
+      gestao: { nome: "Gestão e eficiência", pergunta: "Como organizar processos e decisões para que a fazenda funcione como um sistema?" },
+      pecuaria: { nome: "Pecuária de baixa emissão", pergunta: "Por que produzir mais por hectare é a forma mais sólida de emitir menos?" },
+      esg: { nome: "ESG na prática", pergunta: "Quando o ESG deixa de ser obrigação e vira resultado do sistema?" },
+      solo: { nome: "Solo, pasto e integração", pergunta: "O que muda quando solo vivo e integração viram estratégia de negócio?" },
+      lideranca: { nome: "Liderança e pessoas", pergunta: "Que tipo de liderança sustenta resultado no longo prazo?" },
+      mercado: { nome: "Mercado e cadeia da carne", pergunta: "Como o que acontece na fazenda chega ao balcão e ao prato?" },
+    },
+
+    tese: {
+      kicker: "MINHA TESE",
+      frase: "“Sustentabilidade sem eficiência é só intenção.”",
+      eixos: [
+        { nome: "Gestão", desc: "Processos, indicadores e decisão" },
+        { nome: "Produção", desc: "Solo, pasto, integração e ciclo curto" },
+        { nome: "Ambiente", desc: "Conformidade, risco e reputação" },
+      ],
+      resultado: { nome: "Baixa emissão", desc: "Não é o ponto de partida. É a consequência." },
+      sipbe: "Conheça o SIPBE, a metodologia por trás da tese →",
+    },
+
+    sobre: {
+      kicker: "QUEM ESCREVE",
+      titulo: "Do campo à gestão, da gestão ao texto",
+      bio: "Sou Fernando Bressan, engenheiro agrônomo e zootecnista em Campo Grande (MS). Trabalho na ligação entre a produção rural, o mercado, as políticas públicas e a inovação.",
+      fotoPlaceholder: "[sua foto, em campo]",
+      fotoAlt: "Fernando Bressan",
+      numeros: { anos: "anos de profissão", assinantes: "assinantes da Carta", cartas: "cartas publicadas", palestras: "palestras" },
+      trajetoria: "Minha trajetória",
+      conheca: "Conheça o Fernando",
+      redes: "Redes sociais",
+      marcos: [
+        { ano: "[ano] —", texto: "Autor da Carta de Domingo, newsletter semanal sobre gestão e sustentabilidade no agro" },
+        { ano: "[ano] —", texto: "Conselheiro do CREA-MS e membro da diretoria da AEAMS" },
+        { ano: "[ano]", texto: "Cria a metodologia SIPBE e publica o ebook sobre gestão estrutural de fazendas" },
+        { ano: "[ano]", texto: "[Marco de carreira: irrigação, recursos naturais, pecuária]" },
+        { ano: "[ano]", texto: "Formação em Zootecnia e Engenharia Agronômica [instituições]" },
+      ],
+      conhecaTexto: [
+        "Acredito que sustentabilidade e produtividade não estão em lados opostos. A baixa emissão é o que sobra quando gestão, produção e ambiente funcionam como um só sistema.",
+        "Organizei essa ideia na metodologia SIPBE e num ebook sobre gestão estrutural de fazendas. Toda semana, escrevo sobre ela na Carta de Domingo.",
+        "[Um parágrafo mais pessoal: de onde você vem, o que te move, o que faz fora do trabalho.]",
+      ],
+    },
+
+    trabalho: {
+      kicker: "COMO TRABALHO",
+      intro: "Quando uma ideia da Carta precisa virar prática, trabalho assim.",
+      itens: [
+        { nome: "Diagnóstico SIPBE", desc: "Um retrato honesto do sistema produtivo, com as prioridades na ordem certa." },
+        { nome: "Consultoria SIPBE", desc: "Acompanhamento para estruturar, implementar, medir e evoluir." },
+        { nome: "Gestão e indicadores", desc: "Processos, números e painéis para decidir com clareza." },
+        { nome: "Palestras", desc: "Gestão sustentável, liderança e eficiência para eventos e equipes." },
+      ],
+    },
+
+    assinar: {
+      titulo: "Receba a Carta de Domingo",
+      texto: "Uma reflexão por semana sobre gestão e sustentabilidade no agro.",
+      label: "Seu e-mail",
+      placeholder: "seu@email.com",
+      botao: "Assinar por e-mail",
+      linkedin: "ou acompanhe pelo LinkedIn →",
+      ok: "Pronto! Confira seu e-mail para confirmar a assinatura.",
+      breve: "A assinatura por e-mail abre em breve. Enquanto isso, acompanhe pelo LinkedIn.",
+    },
+
+    contato: {
+      kicker: "CONTATO",
+      titulo: "Vamos conversar?",
+      texto: "Se uma carta tocou num problema da sua fazenda, empresa ou instituição, me escreva. Respondo pessoalmente.",
+      whatsapp: "Conversar no WhatsApp",
+      copiar: "Copiar e-mail",
+      copiado: "E-mail copiado",
+      telefone: "TELEFONE",
+      onde: "ONDE ESTOU",
+      redes: "REDES",
+    },
+
+    carta: {
+      kicker: "CARTA DE DOMINGO",
+      voltar: "← Todas as cartas",
+      compartilhar: "Compartilhar",
+      copiarLink: "Copiar link",
+      linkCopiado: "Link copiado",
+      gostou: "Gostou desta carta?",
+      proxima: "Receba a próxima no domingo.",
+      assinar: "Assinar a Carta de Domingo",
+      relacionadas: "CARTAS RELACIONADAS",
+      ate: "Até domingo que vem,",
+      pontes: {
+        gestao: "É sobre isso que trato no <a href=\"/#trabalho\">Diagnóstico SIPBE</a>: um retrato honesto do sistema produtivo, com as prioridades na ordem certa.",
+        pecuaria: "É sobre isso que trato na <a href=\"/#trabalho\">Consultoria SIPBE</a>: produzir mais por hectare, com menos risco.",
+        esg: "É sobre isso que trato no <a href=\"/#trabalho\">Diagnóstico SIPBE</a>: transformar ESG em resultado do sistema.",
+        solo: "É sobre isso que trato na <a href=\"/#trabalho\">Consultoria SIPBE</a>: solo, pasto e integração como estratégia.",
+        lideranca: "É sobre isso que falo nas <a href=\"/#trabalho\">palestras</a>: liderança que sustenta resultado.",
+        mercado: "É sobre isso que trato em <a href=\"/#trabalho\">gestão e indicadores</a>: decidir com números claros.",
+      },
+    },
+
+    acervo: {
+      kicker: "ACERVO",
+      titulo: "Cartas de Domingo",
+      texto: "Todas as cartas, da mais recente à primeira. Filtre por tema ou procure por uma palavra.",
+      buscar: "Procurar nas cartas",
+      buscarPlaceholder: "Ex.: sucessão, pastagem, ESG",
+      todos: "Todos",
+      filtrar: "Filtrar por tema",
+      uma: "carta",
+      varias: "cartas",
+      nenhuma: "Nenhuma carta encontrada com esse filtro.",
+    },
+
+    rodape: "Engenheiro agrônomo e zootecnista",
+  },
+
+  en: {
+    locale: "en-US",
+    nomeCarta: "Sunday Letter",
+    inicio: "/en/",
+    acervoUrl: "/en/letters/",
+    descricao:
+      "Fernando Bressan, agronomist and animal scientist. The Sunday Letter and ideas on management, efficiency and sustainability in agribusiness.",
+    menu: { cartas: "Letters", temas: "Topics", tese: "Thesis", sobre: "About", trabalho: "How I work", contato: "Contact" },
+    pularConteudo: "Skip to content",
+    abrirMenu: "Open menu",
+    profissao: "Agronomist and animal scientist",
+
+    hero: {
+      kicker: "AGRONOMIST AND ANIMAL SCIENTIST · CAMPO GRANDE, BRAZIL",
+      titulo: "What if low emissions were simply the result of a well-managed farm?",
+      texto:
+        "Every week I write about management, efficiency and sustainability in agribusiness. Here you will find the Sunday Letters, the ideas behind them and the work that grows out of them.",
+      ler: "Read the latest letter",
+      assinar: "Subscribe to the Sunday Letter",
+    },
+
+    semana: {
+      kicker: "THIS WEEK'S LETTER",
+      anteriores: "PREVIOUS LETTERS",
+      lerCompleta: "Read the full letter →",
+      verTodas: "See all letters →",
+      min: "min read",
+      fotoPlaceholder: "[field photo for the letter]",
+    },
+
+    mapa: {
+      kicker: "MAP OF QUESTIONS",
+      titulo: "Six topics, one question",
+      texto: "Every letter starts from a real question from the field. Pick a topic to see the question it explores.",
+      todasDoTema: "All letters on this topic →",
+      nenhuma: "The first letters on this topic are on their way.",
+      grupo: "Topics",
+    },
+
+    temas: {
+      gestao: { nome: "Management and efficiency", pergunta: "How do you organise processes and decisions so the farm works as a system?" },
+      pecuaria: { nome: "Low-emission livestock", pergunta: "Why is producing more per hectare the most solid way to emit less?" },
+      esg: { nome: "ESG in practice", pergunta: "When does ESG stop being an obligation and become a result of the system?" },
+      solo: { nome: "Soil, pasture and integration", pergunta: "What changes when living soil and integration become business strategy?" },
+      lideranca: { nome: "Leadership and people", pergunta: "What kind of leadership sustains results in the long run?" },
+      mercado: { nome: "Market and the beef chain", pergunta: "How does what happens on the farm reach the counter and the plate?" },
+    },
+
+    tese: {
+      kicker: "MY THESIS",
+      frase: "“Sustainability without efficiency is only intention.”",
+      eixos: [
+        { nome: "Management", desc: "Processes, indicators and decisions" },
+        { nome: "Production", desc: "Soil, pasture, integration and short cycles" },
+        { nome: "Environment", desc: "Compliance, risk and reputation" },
+      ],
+      resultado: { nome: "Low emissions", desc: "Not the starting point. The consequence." },
+      sipbe: "Meet SIPBE, the methodology behind the thesis →",
+    },
+
+    sobre: {
+      kicker: "THE WRITER",
+      titulo: "From the field to management, from management to writing",
+      bio: "I'm Fernando Bressan, an agronomist and animal scientist based in Campo Grande, Brazil. My work connects rural production with markets, public policy and innovation.",
+      fotoPlaceholder: "[your photo, in the field]",
+      fotoAlt: "Fernando Bressan",
+      numeros: { anos: "years in the profession", assinantes: "letter subscribers", cartas: "letters published", palestras: "talks" },
+      trajetoria: "My career",
+      conheca: "Get to know Fernando",
+      redes: "Social media",
+      marcos: [
+        { ano: "[year] —", texto: "Author of the Sunday Letter, a weekly newsletter on management and sustainability in agriculture" },
+        { ano: "[year] —", texto: "Board member of CREA-MS and of the AEAMS executive board" },
+        { ano: "[year]", texto: "Creates the SIPBE methodology and publishes an ebook on farm structural management" },
+        { ano: "[year]", texto: "[Career milestone: irrigation, natural resources, livestock]" },
+        { ano: "[year]", texto: "Degrees in Animal Science and Agronomic Engineering [institutions]" },
+      ],
+      conhecaTexto: [
+        "I believe sustainability and productivity are not on opposite sides. Low emissions are what remains when management, production and environment work as one system.",
+        "I organised this idea into the SIPBE methodology and an ebook on farm structural management. Every week, I write about it in the Sunday Letter.",
+        "[A more personal paragraph: where you come from, what drives you, what you do outside work.]",
+      ],
+    },
+
+    trabalho: {
+      kicker: "HOW I WORK",
+      intro: "When an idea from the Letter needs to become practice, this is how I work.",
+      itens: [
+        { nome: "SIPBE Diagnosis", desc: "An honest picture of the production system, with priorities in the right order." },
+        { nome: "SIPBE Consulting", desc: "Support to structure, implement, measure and improve." },
+        { nome: "Management and indicators", desc: "Processes, numbers and dashboards for clear decisions." },
+        { nome: "Talks", desc: "Sustainable management, leadership and efficiency for events and teams." },
+      ],
+    },
+
+    assinar: {
+      titulo: "Get the Sunday Letter",
+      texto: "One reflection a week on management and sustainability in agriculture.",
+      label: "Your email",
+      placeholder: "you@email.com",
+      botao: "Subscribe by email",
+      linkedin: "or follow on LinkedIn →",
+      ok: "Done! Check your inbox to confirm your subscription.",
+      breve: "Email subscription opens soon. Meanwhile, follow on LinkedIn.",
+    },
+
+    contato: {
+      kicker: "CONTACT",
+      titulo: "Shall we talk?",
+      texto: "If a letter touched on a problem in your farm, company or institution, write to me. I reply personally.",
+      whatsapp: "Chat on WhatsApp",
+      copiar: "Copy email",
+      copiado: "Email copied",
+      telefone: "PHONE",
+      onde: "WHERE I AM",
+      redes: "SOCIAL",
+    },
+
+    carta: {
+      kicker: "SUNDAY LETTER",
+      voltar: "← All letters",
+      compartilhar: "Share",
+      copiarLink: "Copy link",
+      linkCopiado: "Link copied",
+      gostou: "Enjoyed this letter?",
+      proxima: "Get the next one on Sunday.",
+      assinar: "Subscribe to the Sunday Letter",
+      relacionadas: "RELATED LETTERS",
+      ate: "Until next Sunday,",
+      pontes: {
+        gestao: "This is what I work on in the <a href=\"/en/#trabalho\">SIPBE Diagnosis</a>: an honest picture of the production system, with priorities in the right order.",
+        pecuaria: "This is what I work on in <a href=\"/en/#trabalho\">SIPBE Consulting</a>: producing more per hectare, with less risk.",
+        esg: "This is what I work on in the <a href=\"/en/#trabalho\">SIPBE Diagnosis</a>: turning ESG into a result of the system.",
+        solo: "This is what I work on in <a href=\"/en/#trabalho\">SIPBE Consulting</a>: soil, pasture and integration as strategy.",
+        lideranca: "This is what I speak about in my <a href=\"/en/#trabalho\">talks</a>: leadership that sustains results.",
+        mercado: "This is what I work on in <a href=\"/en/#trabalho\">management and indicators</a>: deciding with clear numbers.",
+      },
+    },
+
+    acervo: {
+      kicker: "ARCHIVE",
+      titulo: "Sunday Letters",
+      texto: "Every letter, from the latest to the first. Filter by topic or search for a word.",
+      buscar: "Search the letters",
+      buscarPlaceholder: "E.g. succession, pasture, ESG",
+      todos: "All",
+      filtrar: "Filter by topic",
+      uma: "letter",
+      varias: "letters",
+      nenhuma: "No letters match this filter.",
+    },
+
+    rodape: "Agronomist and animal scientist",
+  },
+
+  es: {
+    locale: "es-ES",
+    nomeCarta: "Carta del Domingo",
+    inicio: "/es/",
+    acervoUrl: "/es/cartas/",
+    descricao:
+      "Fernando Bressan, ingeniero agrónomo y zootecnista. La Carta del Domingo y las ideas sobre gestión, eficiencia y sostenibilidad en el agronegocio.",
+    menu: { cartas: "Cartas", temas: "Temas", tese: "Tesis", sobre: "Sobre mí", trabalho: "Cómo trabajo", contato: "Contacto" },
+    pularConteudo: "Saltar al contenido",
+    abrirMenu: "Abrir menú",
+    profissao: "Ingeniero agrónomo y zootecnista",
+
+    hero: {
+      kicker: "INGENIERO AGRÓNOMO Y ZOOTECNISTA · CAMPO GRANDE, BRASIL",
+      titulo: "¿Y si la baja emisión fuera solo la consecuencia de una finca bien gestionada?",
+      texto:
+        "Cada semana escribo sobre gestión, eficiencia y sostenibilidad en el agronegocio. Aquí están las Cartas del Domingo, las ideas detrás de ellas y el trabajo que nace de ellas.",
+      ler: "Leer la carta más reciente",
+      assinar: "Suscribirse a la Carta del Domingo",
+    },
+
+    semana: {
+      kicker: "LA CARTA DE ESTA SEMANA",
+      anteriores: "CARTAS ANTERIORES",
+      lerCompleta: "Leer la carta completa →",
+      verTodas: "Ver todas las cartas →",
+      min: "min de lectura",
+      fotoPlaceholder: "[foto de campo de la carta]",
+    },
+
+    mapa: {
+      kicker: "MAPA DE PREGUNTAS",
+      titulo: "Seis temas, una misma pregunta",
+      texto: "Cada carta parte de una duda real del campo. Elija un tema y vea la pregunta que investiga.",
+      todasDoTema: "Todas las cartas de este tema →",
+      nenhuma: "Las primeras cartas de este tema están en camino.",
+      grupo: "Temas",
+    },
+
+    temas: {
+      gestao: { nome: "Gestión y eficiencia", pergunta: "¿Cómo organizar procesos y decisiones para que la finca funcione como un sistema?" },
+      pecuaria: { nome: "Ganadería de baja emisión", pergunta: "¿Por qué producir más por hectárea es la forma más sólida de emitir menos?" },
+      esg: { nome: "ESG en la práctica", pergunta: "¿Cuándo el ESG deja de ser obligación y se convierte en resultado del sistema?" },
+      solo: { nome: "Suelo, pasto e integración", pergunta: "¿Qué cambia cuando el suelo vivo y la integración se vuelven estrategia de negocio?" },
+      lideranca: { nome: "Liderazgo y personas", pergunta: "¿Qué tipo de liderazgo sostiene resultados a largo plazo?" },
+      mercado: { nome: "Mercado y cadena de la carne", pergunta: "¿Cómo llega lo que pasa en la finca al mostrador y al plato?" },
+    },
+
+    tese: {
+      kicker: "MI TESIS",
+      frase: "“Sostenibilidad sin eficiencia es solo intención.”",
+      eixos: [
+        { nome: "Gestión", desc: "Procesos, indicadores y decisiones" },
+        { nome: "Producción", desc: "Suelo, pasto, integración y ciclo corto" },
+        { nome: "Ambiente", desc: "Cumplimiento, riesgo y reputación" },
+      ],
+      resultado: { nome: "Baja emisión", desc: "No es el punto de partida. Es la consecuencia." },
+      sipbe: "Conozca el SIPBE, la metodología detrás de la tesis →",
+    },
+
+    sobre: {
+      kicker: "QUIÉN ESCRIBE",
+      titulo: "Del campo a la gestión, de la gestión al texto",
+      bio: "Soy Fernando Bressan, ingeniero agrónomo y zootecnista en Campo Grande, Brasil. Trabajo en la conexión entre la producción rural, el mercado, las políticas públicas y la innovación.",
+      fotoPlaceholder: "[su foto, en el campo]",
+      fotoAlt: "Fernando Bressan",
+      numeros: { anos: "años de profesión", assinantes: "suscriptores de la Carta", cartas: "cartas publicadas", palestras: "conferencias" },
+      trajetoria: "Mi trayectoria",
+      conheca: "Conozca a Fernando",
+      redes: "Redes sociales",
+      marcos: [
+        { ano: "[año] —", texto: "Autor de la Carta del Domingo, boletín semanal sobre gestión y sostenibilidad en el agro" },
+        { ano: "[año] —", texto: "Consejero del CREA-MS y miembro de la directiva de la AEAMS" },
+        { ano: "[año]", texto: "Crea la metodología SIPBE y publica el ebook sobre gestión estructural de fincas" },
+        { ano: "[año]", texto: "[Hito profesional: riego, recursos naturales, ganadería]" },
+        { ano: "[año]", texto: "Formación en Zootecnia e Ingeniería Agronómica [instituciones]" },
+      ],
+      conhecaTexto: [
+        "Creo que sostenibilidad y productividad no están en lados opuestos. La baja emisión es lo que queda cuando gestión, producción y ambiente funcionan como un solo sistema.",
+        "Organicé esta idea en la metodología SIPBE y en un ebook sobre gestión estructural de fincas. Cada semana escribo sobre ella en la Carta del Domingo.",
+        "[Un párrafo más personal: de dónde viene, qué lo mueve, qué hace fuera del trabajo.]",
+      ],
+    },
+
+    trabalho: {
+      kicker: "CÓMO TRABAJO",
+      intro: "Cuando una idea de la Carta necesita volverse práctica, trabajo así.",
+      itens: [
+        { nome: "Diagnóstico SIPBE", desc: "Un retrato honesto del sistema productivo, con las prioridades en el orden correcto." },
+        { nome: "Consultoría SIPBE", desc: "Acompañamiento para estructurar, implementar, medir y evolucionar." },
+        { nome: "Gestión e indicadores", desc: "Procesos, números y paneles para decidir con claridad." },
+        { nome: "Conferencias", desc: "Gestión sostenible, liderazgo y eficiencia para eventos y equipos." },
+      ],
+    },
+
+    assinar: {
+      titulo: "Reciba la Carta del Domingo",
+      texto: "Una reflexión por semana sobre gestión y sostenibilidad en el agro.",
+      label: "Su correo",
+      placeholder: "su@correo.com",
+      botao: "Suscribirse por correo",
+      linkedin: "o sígala en LinkedIn →",
+      ok: "¡Listo! Revise su correo para confirmar la suscripción.",
+      breve: "La suscripción por correo abre pronto. Mientras tanto, sígala en LinkedIn.",
+    },
+
+    contato: {
+      kicker: "CONTACTO",
+      titulo: "¿Conversamos?",
+      texto: "Si una carta tocó un problema de su finca, empresa o institución, escríbame. Respondo personalmente.",
+      whatsapp: "Conversar por WhatsApp",
+      copiar: "Copiar correo",
+      copiado: "Correo copiado",
+      telefone: "TELÉFONO",
+      onde: "DÓNDE ESTOY",
+      redes: "REDES",
+    },
+
+    carta: {
+      kicker: "CARTA DEL DOMINGO",
+      voltar: "← Todas las cartas",
+      compartilhar: "Compartir",
+      copiarLink: "Copiar enlace",
+      linkCopiado: "Enlace copiado",
+      gostou: "¿Le gustó esta carta?",
+      proxima: "Reciba la próxima el domingo.",
+      assinar: "Suscribirse a la Carta del Domingo",
+      relacionadas: "CARTAS RELACIONADAS",
+      ate: "Hasta el próximo domingo,",
+      pontes: {
+        gestao: "Es lo que trabajo en el <a href=\"/es/#trabalho\">Diagnóstico SIPBE</a>: un retrato honesto del sistema productivo, con las prioridades en el orden correcto.",
+        pecuaria: "Es lo que trabajo en la <a href=\"/es/#trabalho\">Consultoría SIPBE</a>: producir más por hectárea, con menos riesgo.",
+        esg: "Es lo que trabajo en el <a href=\"/es/#trabalho\">Diagnóstico SIPBE</a>: convertir el ESG en resultado del sistema.",
+        solo: "Es lo que trabajo en la <a href=\"/es/#trabalho\">Consultoría SIPBE</a>: suelo, pasto e integración como estrategia.",
+        lideranca: "Es de lo que hablo en mis <a href=\"/es/#trabalho\">conferencias</a>: liderazgo que sostiene resultados.",
+        mercado: "Es lo que trabajo en <a href=\"/es/#trabalho\">gestión e indicadores</a>: decidir con números claros.",
+      },
+    },
+
+    acervo: {
+      kicker: "ARCHIVO",
+      titulo: "Cartas del Domingo",
+      texto: "Todas las cartas, de la más reciente a la primera. Filtre por tema o busque una palabra.",
+      buscar: "Buscar en las cartas",
+      buscarPlaceholder: "Ej.: sucesión, pastura, ESG",
+      todos: "Todos",
+      filtrar: "Filtrar por tema",
+      uma: "carta",
+      varias: "cartas",
+      nenhuma: "Ninguna carta coincide con este filtro.",
+    },
+
+    rodape: "Ingeniero agrónomo y zootecnista",
+  },
+};

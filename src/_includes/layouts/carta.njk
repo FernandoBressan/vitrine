@@ -1,0 +1,48 @@
+---
+layout: layouts/base.njk
+---
+{%- set tx = t[lang] -%}
+{%- set cartas = collections['cartas_' + lang] or [] -%}
+
+<article class="carta">
+  <div class="carta__cabeca">
+    <a class="pilula" href="{{ tx.acervoUrl }}">{{ tx.carta.voltar }}</a>
+    <p class="kicker carta__kicker">{{ tx.carta.kicker }}{% if numero %} · Nº {{ numero }}{% endif %} · {{ tx.temas[tema].nome | upper }}</p>
+    <h1 class="carta__titulo">{{ title }}</h1>
+    {% if resumo %}<p class="carta__fina">{{ resumo }}</p>{% endif %}
+    <div class="carta__meta">
+      <span>{{ site.nome }} · <time datetime="{{ page.date | isoDate }}">{{ page.date | dataLonga(lang) }}</time> · {{ content | minutosLeitura }} {{ tx.semana.min }}</span>
+      <span class="carta__compartilhar">
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ site.url }}{{ page.url | urlencode }}" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://wa.me/?text={{ (title + ' ' + site.url + page.url) | urlencode }}" target="_blank" rel="noopener">WhatsApp</a>
+        <button type="button" data-copiar="{{ site.url }}{{ page.url }}" data-copiado="{{ tx.carta.linkCopiado }}">{{ tx.carta.copiarLink }}</button>
+      </span>
+    </div>
+  </div>
+
+  {% if imagem %}<img class="carta__imagem" src="{{ imagem }}" alt="{{ imagemAlt or '' }}">{% endif %}
+
+  <div class="carta__corpo">
+    {{ content | safe }}
+  </div>
+
+  {% if tx.carta.pontes[tema] %}
+  <aside class="carta__ponte">{{ tx.carta.pontes[tema] | safe }}</aside>
+  {% endif %}
+</article>
+
+{%- set rel = cartas | relacionadas(page.url, tema) -%}
+{% if rel.length %}
+<section class="relacionadas">
+  <div class="container">
+    <p class="kicker kicker--cinza">{{ tx.carta.relacionadas }}</p>
+    <div class="relacionadas__grade">
+      {% for c in rel %}
+      <a class="cartao" href="{{ c.url }}"><span class="cartao__meta">{{ tx.temas[c.data.tema].nome }} · {{ c.date | dataCurta(lang) }}</span><span class="cartao__titulo">{{ c.data.title }}</span></a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% include "assinar.njk" %}

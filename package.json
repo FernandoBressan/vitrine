@@ -1,0 +1,13 @@
+{
+  "name": "vitrine",
+  "private": true,
+  "type": "module",
+  "description": "Site pessoal de Fernando Bressan e acervo da Carta de Domingo",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "layout": "layouts/carta.njk",
+  "tags": ["cartas_en"],
+  "permalink": "/en/letters/{{ page.fileSlug }}/"
+}

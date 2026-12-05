@@ -1,0 +1,77 @@
+{%- set tx = t[lang] -%}
+{%- set home = tx.inicio -%}
+<!doctype html>
+<html lang="{{ tx.locale }}" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title %}{{ title }} · {% endif %}{{ site.nome }}</title>
+<meta name="description" content="{{ resumo or tx.descricao }}">
+<meta property="og:title" content="{{ title or site.nome }}">
+<meta property="og:description" content="{{ resumo or tx.descricao }}">
+<meta property="og:type" content="{% if tema %}article{% else %}website{% endif %}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<link rel="alternate" hreflang="pt-BR" href="{{ site.url }}{{ collections.all | traducao(chave, 'pt', '/') }}">
+<link rel="alternate" hreflang="en" href="{{ site.url }}{{ collections.all | traducao(chave, 'en', '/en/') }}">
+<link rel="alternate" hreflang="es" href="{{ site.url }}{{ collections.all | traducao(chave, 'es', '/es/') }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script src="/assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">{{ tx.pularConteudo }}</a>
+
+<header class="topo">
+  <div class="container topo__linha">
+    <a class="marca" href="{{ home }}">{{ site.nome }}</a>
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu" aria-label="{{ tx.abrirMenu }}">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav id="menu" class="menu">
+      <a href="{{ tx.acervoUrl }}">{{ tx.menu.cartas }}</a>
+      <a href="{{ home }}#temas">{{ tx.menu.temas }}</a>
+      <a href="{{ home }}#tese">{{ tx.menu.tese }}</a>
+      <a href="{{ home }}#sobre">{{ tx.menu.sobre }}</a>
+      <a href="{{ home }}#trabalho">{{ tx.menu.trabalho }}</a>
+      <a href="#contato">{{ tx.menu.contato }}</a>
+      <span class="idiomas" aria-label="Idioma / Language / Idioma">
+        <a href="{{ collections.all | traducao(chave, 'pt', '/') }}" hreflang="pt-BR" lang="pt-BR" {% if lang == 'pt' %}aria-current="true"{% endif %}>PT</a>
+        <a href="{{ collections.all | traducao(chave, 'en', '/en/') }}" hreflang="en" lang="en" {% if lang == 'en' %}aria-current="true"{% endif %}>EN</a>
+        <a href="{{ collections.all | traducao(chave, 'es', '/es/') }}" hreflang="es" lang="es" {% if lang == 'es' %}aria-current="true"{% endif %}>ES</a>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+{{ content | safe }}
+</main>
+
+<footer id="contato" class="contato">
+  <div class="container">
+    <p class="kicker kicker--claro">{{ tx.contato.kicker }}</p>
+    <h2 class="contato__titulo">{{ tx.contato.titulo }}</h2>
+    <p class="contato__texto">{{ tx.contato.texto }}</p>
+    <div class="contato__acoes">
+      <a class="botao botao--claro" href="https://wa.me/{{ site.contato.whatsapp }}" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>
+        {{ tx.contato.whatsapp }}
+      </a>
+      <a class="botao botao--contorno-claro" href="mailto:{{ site.contato.email }}">{{ site.contato.email }}</a>
+      <button class="botao botao--suave-claro" type="button" data-copiar="{{ site.contato.email }}" data-copiado="{{ tx.contato.copiado }}">{{ tx.contato.copiar }}</button>
+    </div>
+    <div class="contato__grade">
+      <div><span class="contato__rotulo">{{ tx.contato.telefone }}</span>{{ site.contato.telefone }}</div>
+      <div><span class="contato__rotulo">{{ tx.contato.onde }}</span>{{ site.cidade }}</div>
+      <div><span class="contato__rotulo">{{ tx.contato.redes }}</span>
+        {%- for r in site.redes %}{% if r.url %}{% if not loop.first %} · {% endif %}<a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.nome }}</a>{% endif %}{% endfor -%}
+      </div>
+    </div>
+    <p class="contato__assinatura">© {{ site.nome }} · {{ tx.rodape }}</p>
+  </div>
+</footer>
+</body>
+</html>

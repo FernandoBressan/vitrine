@@ -1,0 +1,37 @@
+---
+layout: layouts/base.njk
+---
+{%- set tx = t[lang] -%}
+{%- set cartas = collections['cartas_' + lang] or [] -%}
+
+<section class="container acervo" data-acervo data-uma="{{ tx.acervo.uma }}" data-varias="{{ tx.acervo.varias }}">
+  <p class="kicker">{{ tx.acervo.kicker }}</p>
+  <h1 class="titulo-serif titulo-xl">{{ tx.acervo.titulo }}</h1>
+  <p class="secao__intro">{{ tx.acervo.texto }}</p>
+
+  <div class="acervo__filtros">
+    <label class="acervo__busca">{{ tx.acervo.buscar }}
+      <input type="search" data-busca placeholder="{{ tx.acervo.buscarPlaceholder }}">
+    </label>
+    <div class="pilulas" role="group" aria-label="{{ tx.acervo.filtrar }}">
+      <button type="button" class="filtro" data-filtro="" aria-pressed="true">{{ tx.acervo.todos }}</button>
+      {% for chaveTema in site.temas %}
+      <button type="button" class="filtro" data-filtro="{{ chaveTema }}" aria-pressed="false">{{ tx.temas[chaveTema].nome }}</button>
+      {% endfor %}
+    </div>
+  </div>
+
+  <p class="acervo__conta" data-conta aria-live="polite">{{ cartas.length }} {{ tx.acervo.uma if cartas.length == 1 else tx.acervo.varias }}</p>
+  <ul class="acervo__lista">
+    {% for c in cartas %}
+    <li data-tema="{{ c.data.tema }}" data-texto="{{ (c.data.title + ' ' + (c.data.resumo or '') + ' ' + tx.temas[c.data.tema].nome) | lower }}">
+      <a href="{{ c.url }}">
+        <span class="acervo__data">{{ c.date | dataCurta(lang) }}{% if c.data.numero %} · Nº {{ c.data.numero }}{% endif %}</span>
+        <span class="acervo__titulo">{{ c.data.title }}</span>
+        <span class="etiqueta">{{ tx.temas[c.data.tema].nome }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="acervo__vazio" data-vazio hidden>{{ tx.acervo.nenhuma }}</p>
+</section>

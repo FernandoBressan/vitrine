@@ -1,0 +1,19 @@
+{%- set tx = t[lang] -%}
+<section id="assinar" class="container secao-assinar">
+  <div class="assinar">
+    <div class="assinar__texto">
+      <h2 class="titulo-serif titulo-m">{{ tx.assinar.titulo }}</h2>
+      <p>{{ tx.assinar.texto }}</p>
+    </div>
+    <div class="assinar__acoes">
+      <form class="assinar__form" method="post" action="{{ site.mailerlite.action }}" data-mailerlite="{{ 'sim' if site.mailerlite.action else 'nao' }}" data-ok="{{ tx.assinar.ok }}" data-breve="{{ tx.assinar.breve }}">
+        <label class="sr-only" for="email-{{ page.fileSlug or 'inicio' }}">{{ tx.assinar.label }}</label>
+        <input id="email-{{ page.fileSlug or 'inicio' }}" type="email" name="fields[email]" required placeholder="{{ tx.assinar.placeholder }}" autocomplete="email">
+        <input type="hidden" name="ml-submit" value="1">
+        <button class="botao botao--verde" type="submit">{{ tx.assinar.botao }}</button>
+      </form>
+      <p class="assinar__aviso" role="status" aria-live="polite"></p>
+      <a class="assinar__linkedin" href="{{ site.cartaLinkedin }}" target="_blank" rel="noopener">{{ tx.assinar.linkedin }}</a>
+    </div>
+  </div>
+</section>
