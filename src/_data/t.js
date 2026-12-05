@@ -85,7 +85,7 @@ export default {
       conhecaTexto: [
         "Sou engenheiro agrônomo e zootecnista, com 20 anos de experiência conectando sustentabilidade, gestão e eficiência no agronegócio. Trabalho com propriedades, empresas, cooperativas e agroindústrias, na pecuária e na agricultura, ajudando o setor a evoluir com clareza, método e resultados mensuráveis.",
         "Não acredito em discursos prontos nem em soluções de prateleira. Acredito que a forma mais sólida de reduzir riscos e aumentar a produtividade é organizar o sistema produtivo para funcionar como um todo. Daí nasceram a metodologia SIPBE, o ebook sobre gestão estrutural de fazendas e, toda semana, a Carta de Domingo.",
-        "[Uma ou duas frases suas: onde cresceu ou começou no campo, o que te move, o que faz fora do trabalho.]",
+        "Minha ligação com o campo vem de família. Meu bisavô veio da Itália para trabalhar no café no Brasil, meu avô foi gerente de fazenda e meu pai seguiu o mesmo caminho. Morei em fazenda até os 16 anos e nunca perdi esse contato. As duas formações que escolhi, Agronomia e Zootecnia, são a minha forma de devolver ao campo o que ele me proporcionou.",
       ],
     },
 
@@ -245,7 +245,7 @@ export default {
       conhecaTexto: [
         "I am an agronomist and animal scientist with 20 years of experience connecting sustainability, management and efficiency in agribusiness. I work with farms, companies, cooperatives and agro-industries, in livestock and crops, helping the sector evolve with clarity, method and measurable results.",
         "I don't believe in ready-made speeches or off-the-shelf solutions. I believe the most solid way to reduce risk and raise productivity is to organise the production system to work as a whole. That is where the SIPBE methodology, the ebook on farm structural management and, every week, the Sunday Letter came from.",
-        "[One or two sentences of your own: where you grew up or started in the field, what drives you, what you do outside work.]",
+        "My connection to the land runs in the family. My great-grandfather came from Italy to work on coffee farms in Brazil, my grandfather was a farm manager and my father followed the same path. I lived on a farm until I was 16 and never lost that bond. The two degrees I chose, Agronomy and Animal Science, are my way of giving back to the countryside what it gave me.",
       ],
     },
 
@@ -405,7 +405,7 @@ export default {
       conhecaTexto: [
         "Soy ingeniero agrónomo y zootecnista, con 20 años de experiencia conectando sostenibilidad, gestión y eficiencia en el agronegocio. Trabajo con fincas, empresas, cooperativas y agroindustrias, en ganadería y agricultura, ayudando al sector a evolucionar con claridad, método y resultados medibles.",
         "No creo en discursos prefabricados ni en soluciones de estantería. Creo que la forma más sólida de reducir riesgos y aumentar la productividad es organizar el sistema productivo para que funcione como un todo. De ahí nacieron la metodología SIPBE, el ebook sobre gestión estructural de fincas y, cada semana, la Carta del Domingo.",
-        "[Una o dos frases suyas: dónde creció o empezó en el campo, qué lo mueve, qué hace fuera del trabajo.]",
+        "Mi vínculo con el campo viene de familia. Mi bisabuelo llegó de Italia para trabajar en el café en Brasil, mi abuelo fue administrador de finca y mi padre siguió el mismo camino. Viví en una finca hasta los 16 años y nunca perdí ese contacto. Las dos carreras que elegí, Agronomía y Zootecnia, son mi forma de devolverle al campo lo que me dio.",
       ],
     },
 
