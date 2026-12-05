@@ -14,5 +14,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 6 | `a0aa07e` | Paisagem em transparência no bloco inicial |
 | 7 | `d5c72d7` | Conheça o Fernando e frases de posicionamento em Como trabalho |
 | 8 | `66e100e` | Conheça o Fernando com a história da família no campo |
+| 9 | `1a5b301` | Monograma FB no cabeçalho, favicon, logo SIPBE e imagem de compartilhamento |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
