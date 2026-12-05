@@ -6,7 +6,8 @@ layout: layouts/base.njk
 {%- set cartas = collections['cartas_' + lang] or [] -%}
 {%- set wa = site.contato.whatsapp | reverso -%}
 
-<section class="container metodo-abertura">
+<section class="hero-fundo" aria-label="{{ tx.paisagem.legenda }}">
+<div class="container metodo-abertura">
   <img class="sipbe-logo" src="/assets/img/sipbe.png" width="406" height="158" alt="SIPBE · Sistema Integrado de Pecuária de Baixa Emissão">
   <p class="kicker">{{ m.abertura.kicker }}</p>
   <h1 class="titulo-serif titulo-xl">{{ m.abertura.titulo }}</h1>
@@ -19,9 +20,10 @@ layout: layouts/base.njk
     <a class="pilula" href="#ciclo">{{ m.indice[3] }}</a>
     <a class="pilula pilula--verde" href="#servicos">{{ m.indice[4] }}</a>
   </nav>
+  <p class="hero__legenda">{{ tx.paisagem.legenda }}</p>
+</div>
 </section>
 
-{% set prioridade = true %}{% include "paisagem.njk" %}
 
 <section id="principio" class="container secao metodo-principio">
   <div class="metodo-principio__texto">

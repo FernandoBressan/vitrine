@@ -270,7 +270,9 @@ a:hover { color: var(--verde-escuro); }
 .acervo__vazio { margin-top: 32px; color: var(--suave); }
 
 /* Página Como trabalho */
-.metodo-abertura { padding-top: 88px; padding-bottom: 48px; }
+.metodo-abertura { padding-top: 72px; padding-bottom: 80px; }
+.hero-fundo .metodo-indice .pilula { background: rgba(255,255,255,.85); }
+.hero-fundo .metodo-indice .pilula--verde { background: var(--verde-claro); }
 .metodo-abertura__texto { margin: 24px 0 0; max-width: 680px; font-size: 20px; line-height: 1.55; color: var(--suave); }
 .metodo-abertura__citacao { margin: 28px 0 0; font-family: var(--fonte-titulo); font-style: italic; font-size: 24px; color: var(--verde); }
 .metodo-indice { margin-top: 36px; }
