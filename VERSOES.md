@@ -21,5 +21,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 13 | `9f69fd7` | O princípio com cartões dos três eixos e "Onde se aplica" |
 | 14 | `add3f79` | Antes e depois redesenhado em dois painéis com o selo SIPBE |
 | 15 | `d36e9a3` | Como trabalho mais enxuta: sem efeitos repetidos, eixos em pílulas |
+| 16 | `3d27d61` | Como trabalho com partes recolhidas e mais compacta no celular |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
