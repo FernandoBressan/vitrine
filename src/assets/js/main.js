@@ -18,6 +18,19 @@ if (menuBotao && menu) {
   );
 }
 
+// E-mail e WhatsApp ficam invertidos no HTML (contra robôs) e são montados aqui
+const inverte = (v) => (v || "").split("").reverse().join("");
+let emailReal = "";
+document.querySelectorAll("[data-email-u]").forEach((a) => {
+  emailReal = inverte(a.dataset.emailU) + "@" + inverte(a.dataset.emailD);
+  a.href = "mailto:" + emailReal;
+  a.textContent = emailReal;
+});
+document.querySelectorAll("[data-wa]").forEach((a) => {
+  a.href = "https://wa.me/" + inverte(a.dataset.wa);
+});
+document.querySelectorAll("[data-copiar-email]").forEach((b) => (b.dataset.copiar = emailReal));
+
 // Botões "copiar" (e-mail, link da carta)
 document.querySelectorAll("[data-copiar]").forEach((botao) => {
   const original = botao.textContent;
@@ -81,12 +94,16 @@ document.querySelectorAll(".assinar__form").forEach((form) => {
   const aviso = form.parentElement.querySelector(".assinar__aviso");
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
+    const mel = form.querySelector("[data-mel]");
+    if (mel && mel.value) return; // campo invisível preenchido: é robô
     if (form.dataset.mailerlite !== "sim") {
       aviso.textContent = form.dataset.breve;
       return;
     }
     try {
-      await fetch(form.action, { method: "POST", body: new FormData(form), mode: "no-cors" });
+      const dados = new FormData(form);
+      dados.delete("site_url");
+      await fetch(form.action, { method: "POST", body: dados, mode: "no-cors" });
       aviso.textContent = form.dataset.ok;
       form.reset();
     } catch (err) {

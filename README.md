@@ -44,3 +44,14 @@ Texto da carta em parágrafos.
 O site é gerado com [Eleventy](https://www.11ty.dev/) e publicado no GitHub Pages pela ação em `.github/workflows/deploy.yml` sempre que a ramificação `main` é atualizada.
 
 Para ver no computador: `npm install` e depois `npm start`.
+
+## Segurança e privacidade
+
+- O site é estático: não tem login, banco de dados nem área administrativa.
+- Uma política de segurança de conteúdo (CSP) só permite o que é do próprio site e o envio do formulário ao MailerLite.
+- As fontes ficam em `src/assets/fonts` (sem Google Fonts), e o site não usa cookies nem rastreadores.
+- E-mail e WhatsApp ficam invertidos no HTML e são montados no navegador, para dificultar a coleta por robôs.
+- O formulário tem um campo invisível que barra inscrições automáticas.
+- Política de privacidade em `/privacidade/`, `/en/privacy/` e `/es/privacidad/`.
+- **Nunca** coloque senhas ou chaves de API neste repositório.
+- O Dependabot (`.github/dependabot.yml`) sugere atualizações de segurança toda semana.

@@ -10,9 +10,11 @@
         <label class="sr-only" for="email-{{ page.fileSlug or 'inicio' }}">{{ tx.assinar.label }}</label>
         <input id="email-{{ page.fileSlug or 'inicio' }}" type="email" name="fields[email]" required placeholder="{{ tx.assinar.placeholder }}" autocomplete="email">
         <input type="hidden" name="ml-submit" value="1">
+        <div class="sr-only" aria-hidden="true"><label>Não preencha<input type="text" name="site_url" tabindex="-1" autocomplete="off" data-mel></label></div>
         <button class="botao botao--verde" type="submit">{{ tx.assinar.botao }}</button>
       </form>
       <p class="assinar__aviso" role="status" aria-live="polite"></p>
+      <p class="assinar__consentimento">{{ tx.assinar.consentimento | safe }}</p>
       <a class="assinar__linkedin" href="{{ site.cartaLinkedin }}" target="_blank" rel="noopener">{{ tx.assinar.linkedin }}</a>
     </div>
   </div>

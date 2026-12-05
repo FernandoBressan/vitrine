@@ -59,6 +59,13 @@ export default function (eleventyConfig) {
     return achada ? achada.url : inicio;
   });
 
+  // Proteção simples contra robôs: guarda e-mail e WhatsApp invertidos no HTML
+  eleventyConfig.addFilter("reverso", (v) => String(v || "").split("").reverse().join(""));
+  eleventyConfig.addFilter("partesEmail", (v) => {
+    const [u, d] = String(v || "").split("@");
+    return { u: u || "", d: d || "" };
+  });
+
   // Tempo de leitura aproximado
   eleventyConfig.addFilter("minutosLeitura", (html) => {
     const palavras = String(html || "")

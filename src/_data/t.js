@@ -4,6 +4,8 @@
 export default {
   pt: {
     locale: "pt-BR",
+    privacidadeUrl: "/privacidade/",
+    privacidade: { titulo: "Política de privacidade" },
     nomeCarta: "Carta de Domingo",
     inicio: "/",
     acervoUrl: "/cartas/",
@@ -106,6 +108,7 @@ export default {
       linkedin: "ou acompanhe pelo LinkedIn →",
       ok: "Pronto! Confira seu e-mail para confirmar a assinatura.",
       breve: "A assinatura por e-mail abre em breve. Enquanto isso, acompanhe pelo LinkedIn.",
+      consentimento: 'Ao assinar, você concorda com a nossa <a href="/privacidade/">política de privacidade</a>. Dá para sair a qualquer momento.',
     },
 
     contato: {
@@ -113,6 +116,7 @@ export default {
       titulo: "Vamos conversar?",
       texto: "Se uma carta tocou num problema da sua fazenda, empresa ou instituição, me escreva. Respondo pessoalmente.",
       whatsapp: "Conversar no WhatsApp",
+      arroba: "arroba",
       copiar: "Copiar e-mail",
       copiado: "E-mail copiado",
       telefone: "TELEFONE",
@@ -159,6 +163,8 @@ export default {
 
   en: {
     locale: "en-US",
+    privacidadeUrl: "/en/privacy/",
+    privacidade: { titulo: "Privacy policy" },
     nomeCarta: "Sunday Letter",
     inicio: "/en/",
     acervoUrl: "/en/letters/",
@@ -261,6 +267,7 @@ export default {
       linkedin: "or follow on LinkedIn →",
       ok: "Done! Check your inbox to confirm your subscription.",
       breve: "Email subscription opens soon. Meanwhile, follow on LinkedIn.",
+      consentimento: 'By subscribing you agree to our <a href="/en/privacy/">privacy policy</a>. You can unsubscribe at any time.',
     },
 
     contato: {
@@ -268,6 +275,7 @@ export default {
       titulo: "Shall we talk?",
       texto: "If a letter touched on a problem in your farm, company or institution, write to me. I reply personally.",
       whatsapp: "Chat on WhatsApp",
+      arroba: "at",
       copiar: "Copy email",
       copiado: "Email copied",
       telefone: "PHONE",
@@ -314,6 +322,8 @@ export default {
 
   es: {
     locale: "es-ES",
+    privacidadeUrl: "/es/privacidad/",
+    privacidade: { titulo: "Política de privacidad" },
     nomeCarta: "Carta del Domingo",
     inicio: "/es/",
     acervoUrl: "/es/cartas/",
@@ -416,6 +426,7 @@ export default {
       linkedin: "o sígala en LinkedIn →",
       ok: "¡Listo! Revise su correo para confirmar la suscripción.",
       breve: "La suscripción por correo abre pronto. Mientras tanto, sígala en LinkedIn.",
+      consentimento: 'Al suscribirse acepta nuestra <a href="/es/privacidad/">política de privacidad</a>. Puede darse de baja en cualquier momento.',
     },
 
     contato: {
@@ -423,6 +434,7 @@ export default {
       titulo: "¿Conversamos?",
       texto: "Si una carta tocó un problema de su finca, empresa o institución, escríbame. Respondo personalmente.",
       whatsapp: "Conversar por WhatsApp",
+      arroba: "arroba",
       copiar: "Copiar correo",
       copiado: "Correo copiado",
       telefone: "TELÉFONO",
