@@ -12,5 +12,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 4 | `eeb116d` | WhatsApp, redes sociais e números reais |
 | 5 | `1499787` | Imagem da paisagem no início (faixa) e em Como trabalho |
 | 6 | `a0aa07e` | Paisagem em transparência no bloco inicial |
+| 7 | `d5c72d7` | Conheça o Fernando e frases de posicionamento em Como trabalho |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
