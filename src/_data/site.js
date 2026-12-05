@@ -8,9 +8,9 @@ export default {
 
   contato: {
     email: "[seu@email.com.br]",
-    telefone: "[+55 67 0000-0000]",
+    telefone: "+55 67 9678-3224",
     // Número no formato internacional, só dígitos (ex.: 5567999999999)
-    whatsapp: "[5567000000000]",
+    whatsapp: "556796783224",
   },
 
   // Redes sociais: deixe "url" vazio para esconder uma rede

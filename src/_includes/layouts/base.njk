@@ -35,7 +35,7 @@
       <a href="{{ home }}#temas">{{ tx.menu.temas }}</a>
       <a href="{{ home }}#tese">{{ tx.menu.tese }}</a>
       <a href="{{ home }}#sobre">{{ tx.menu.sobre }}</a>
-      <a href="{{ home }}#trabalho">{{ tx.menu.trabalho }}</a>
+      <a href="{{ metodo[lang].url }}">{{ tx.menu.trabalho }}</a>
       <a href="#contato">{{ tx.menu.contato }}</a>
       <span class="idiomas" aria-label="Idioma / Language / Idioma">
         <a href="{{ collections.all | traducao(chave, 'pt', '/') }}" hreflang="pt-BR" lang="pt-BR" {% if lang == 'pt' %}aria-current="true"{% endif %}>PT</a>

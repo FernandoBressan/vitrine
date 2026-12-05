@@ -27,7 +27,8 @@ document.querySelectorAll("[data-email-u]").forEach((a) => {
   a.textContent = emailReal;
 });
 document.querySelectorAll("[data-wa]").forEach((a) => {
-  a.href = "https://wa.me/" + inverte(a.dataset.wa);
+  const texto = a.dataset.waTexto ? "?text=" + encodeURIComponent(a.dataset.waTexto) : "";
+  a.href = "https://wa.me/" + inverte(a.dataset.wa) + texto;
 });
 document.querySelectorAll("[data-copiar-email]").forEach((b) => (b.dataset.copiar = emailReal));
 

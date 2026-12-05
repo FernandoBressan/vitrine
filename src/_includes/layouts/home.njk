@@ -87,7 +87,7 @@ layout: layouts/base.njk
       <div class="tese__seta" aria-hidden="true">→</div>
       <div class="tese__eixo tese__eixo--resultado"><span class="tese__nome">{{ tx.tese.resultado.nome }}</span><span class="tese__desc">{{ tx.tese.resultado.desc }}</span></div>
     </div>
-    <a class="tese__link" href="#trabalho">{{ tx.tese.sipbe }}</a>
+    <a class="tese__link" href="{{ metodo[lang].url }}">{{ tx.tese.sipbe }}</a>
   </div>
 </section>
 
@@ -136,6 +136,7 @@ layout: layouts/base.njk
     {% for s in tx.trabalho.itens %}
     <div><h3>{{ s.nome }}</h3><p>{{ s.desc }}</p></div>
     {% endfor %}
+    <a class="link-forte trabalho__link" href="{{ metodo[lang].url }}">{{ metodo[lang].linkHome }}</a>
   </div>
 </section>
 

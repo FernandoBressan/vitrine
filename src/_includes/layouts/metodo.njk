@@ -1,0 +1,199 @@
+---
+layout: layouts/base.njk
+---
+{%- set tx = t[lang] -%}
+{%- set m = metodo[lang] -%}
+{%- set cartas = collections['cartas_' + lang] or [] -%}
+{%- set wa = site.contato.whatsapp | reverso -%}
+
+<section class="container metodo-abertura">
+  <p class="kicker">{{ m.abertura.kicker }}</p>
+  <h1 class="titulo-serif titulo-xl">{{ m.abertura.titulo }}</h1>
+  <p class="metodo-abertura__texto">{{ m.abertura.texto }}</p>
+  <p class="metodo-abertura__citacao">{{ m.abertura.citacao }}</p>
+  <nav class="pilulas metodo-indice" aria-label="{{ m.titulo }}">
+    <a class="pilula" href="#principio">{{ m.indice[0] }}</a>
+    <a class="pilula" href="#problema">{{ m.indice[1] }}</a>
+    <a class="pilula" href="#eixos">{{ m.indice[2] }}</a>
+    <a class="pilula" href="#ciclo">{{ m.indice[3] }}</a>
+    <a class="pilula pilula--verde" href="#servicos">{{ m.indice[4] }}</a>
+  </nav>
+</section>
+
+<section id="principio" class="container secao metodo-principio">
+  <div class="metodo-principio__texto">
+    <p class="kicker">{{ m.principio.kicker }}</p>
+    <h2 class="titulo-serif titulo-l">{{ m.principio.titulo }}</h2>
+    {% for p in m.principio.texto %}<p>{{ p }}</p>{% endfor %}
+  </div>
+  <aside class="nao-e">
+    <h3>{{ m.principio.naoE }}</h3>
+    <ul>{% for i in m.principio.naoEItens %}<li>{{ i }}</li>{% endfor %}</ul>
+    <p>{{ m.principio.naoEFecho }}</p>
+  </aside>
+</section>
+
+<section id="problema" class="bloco bloco--creme">
+  <div class="container secao">
+    <p class="kicker">{{ m.problema.kicker }}</p>
+    <h2 class="titulo-serif titulo-l">{{ m.problema.titulo }}</h2>
+    <p class="secao__intro">{{ m.problema.texto }}</p>
+    <div class="problema-listas">
+      <ul class="lista-traco">{% for i in m.problema.fragmentos %}<li>{{ i }}</li>{% endfor %}</ul>
+      <div>
+        <p class="problema-listas__titulo">{{ m.problema.resultadoTitulo }}</p>
+        <ul class="pilulas pilulas--texto">{% for i in m.problema.resultados %}<li class="pilula pilula--branca">{{ i }}</li>{% endfor %}</ul>
+      </div>
+    </div>
+
+    {%- set d = m.problema.diagrama %}
+    <figure class="diagrama">
+      <figcaption class="diagrama__titulo">{{ d.titulo }}</figcaption>
+      <svg class="diagrama__svg" viewBox="0 0 1040 430" role="img" aria-label="{{ d.titulo }}">
+        <text class="d-rotulo" x="20" y="34">{{ d.hoje }}</text>
+        <rect x="40" y="70" width="190" height="56" rx="28" fill="none" stroke="#b9b2a4" stroke-width="2" stroke-dasharray="7 7"/>
+        <text class="d-nome d-nome--suave" x="135" y="105" text-anchor="middle">{{ m.eixos.lista[0].nome }}</text>
+        <rect x="270" y="150" width="190" height="56" rx="28" fill="none" stroke="#b9b2a4" stroke-width="2" stroke-dasharray="7 7"/>
+        <text class="d-nome d-nome--suave" x="365" y="185" text-anchor="middle">{{ m.eixos.lista[1].nome }}</text>
+        <rect x="80" y="232" width="190" height="56" rx="28" fill="none" stroke="#b9b2a4" stroke-width="2" stroke-dasharray="7 7"/>
+        <text class="d-nome d-nome--suave" x="175" y="267" text-anchor="middle">{{ m.eixos.lista[2].nome }}</text>
+        {% for e in d.hojeEfeitos %}<text class="d-efeito" x="20" y="{{ 340 + loop.index0 * 28 }}">{{ e }}</text>{% endfor %}
+
+        <line x1="510" y1="20" x2="510" y2="420" stroke="#e3ded5" stroke-width="2"/>
+
+        <text class="d-rotulo" x="550" y="34">{{ d.com }}</text>
+        <rect x="550" y="56" width="470" height="250" rx="36" fill="#e6ece3"/>
+        <line x1="700" y1="118" x2="870" y2="118" stroke="#3f5e3a" stroke-width="2.5"/>
+        <line x1="660" y1="140" x2="760" y2="232" stroke="#3f5e3a" stroke-width="2.5"/>
+        <line x1="910" y1="140" x2="810" y2="232" stroke="#3f5e3a" stroke-width="2.5"/>
+        <rect x="585" y="90" width="190" height="56" rx="28" fill="#ffffff" stroke="#3f5e3a" stroke-width="2"/>
+        <text class="d-nome" x="680" y="125" text-anchor="middle">{{ m.eixos.lista[0].nome }}</text>
+        <rect x="795" y="90" width="190" height="56" rx="28" fill="#ffffff" stroke="#3f5e3a" stroke-width="2"/>
+        <text class="d-nome" x="890" y="125" text-anchor="middle">{{ m.eixos.lista[1].nome }}</text>
+        <rect x="690" y="216" width="190" height="56" rx="28" fill="#ffffff" stroke="#3f5e3a" stroke-width="2"/>
+        <text class="d-nome" x="785" y="251" text-anchor="middle">{{ m.eixos.lista[2].nome }}</text>
+        {% for e in d.comEfeitos %}<text class="d-efeito d-efeito--verde" x="550" y="{{ 340 + loop.index0 * 28 }}">{{ e }}</text>{% endfor %}
+      </svg>
+    </figure>
+  </div>
+</section>
+
+<section id="eixos" class="container secao">
+  <p class="kicker">{{ m.eixos.kicker }}</p>
+  <h2 class="titulo-serif titulo-l">{{ m.eixos.titulo }}</h2>
+  <div class="eixos">
+    <figure class="eixos__venn">
+      <svg viewBox="0 0 600 560" role="img" aria-label="{{ m.eixos.titulo }}">
+        <circle cx="215" cy="200" r="160" fill="#3f5e3a" fill-opacity="0.12" stroke="#3f5e3a" stroke-width="2"/>
+        <circle cx="385" cy="200" r="160" fill="#9a5426" fill-opacity="0.12" stroke="#9a5426" stroke-width="2"/>
+        <circle cx="300" cy="350" r="160" fill="#8a7a3c" fill-opacity="0.13" stroke="#8a7a3c" stroke-width="2"/>
+        <text class="v-nome" x="170" y="170" text-anchor="middle">{{ m.eixos.lista[0].nome }}</text>
+        <text class="v-sub" x="170" y="196" text-anchor="middle">{{ m.eixos.lista[0].circulo }}</text>
+        <text class="v-nome" x="430" y="170" text-anchor="middle">{{ m.eixos.lista[1].nome }}</text>
+        <text class="v-sub" x="430" y="196" text-anchor="middle">{{ m.eixos.lista[1].circulo }}</text>
+        <text class="v-nome" x="300" y="440" text-anchor="middle">{{ m.eixos.lista[2].nome }}</text>
+        <text class="v-sub" x="300" y="466" text-anchor="middle">{{ m.eixos.lista[2].circulo }}</text>
+        <rect x="236" y="236" width="128" height="62" rx="31" fill="#ffffff" stroke="#1f2420" stroke-width="1.5"/>
+        <text class="v-centro" x="300" y="263" text-anchor="middle">{{ m.eixos.centro }}</text>
+        <text class="v-sub" x="300" y="286" text-anchor="middle">{{ m.eixos.centroSub }}</text>
+      </svg>
+    </figure>
+    <div class="eixos__cartoes">
+      {% for e in m.eixos.lista %}
+      <article class="eixo eixo--{{ e.id }}">
+        <p class="eixo__sub">{{ e.sub }}</p>
+        <h3 class="eixo__nome">{{ e.nome }}</h3>
+        <p class="eixo__sintese">{{ e.sintese }}</p>
+        <p class="eixo__texto">{{ e.texto }}</p>
+        <details class="eixo__mais">
+          <summary>{{ m.eixos.verMais }}</summary>
+          <ul class="pilulas pilulas--texto">{% for i in e.itens %}<li class="pilula pilula--branca">{{ i }}</li>{% endfor %}</ul>
+        </details>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="bloco bloco--verde">
+  <div class="container secao indicador">
+    <div class="indicador__texto">
+      <p class="kicker kicker--claro">{{ m.indicador.kicker }}</p>
+      <h2 class="titulo-serif titulo-l">{{ m.indicador.titulo }}</h2>
+      <p>{{ m.indicador.texto }}</p>
+    </div>
+    <ul class="indicador__ganhos">
+      {% for g in m.indicador.ganhos %}<li{% if loop.last %} class="indicador__ganho--destaque"{% endif %}>{{ g }}</li>{% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section id="ciclo" class="container secao">
+  <p class="kicker">{{ m.ciclo.kicker }}</p>
+  <h2 class="titulo-serif titulo-l">{{ m.ciclo.titulo }}</h2>
+  <ol class="ciclo">
+    {% for e in m.ciclo.etapas %}
+    <li class="ciclo__etapa{% if loop.last %} ciclo__etapa--fim{% endif %}">
+      <span class="ciclo__num">{{ loop.index }}</span>
+      <span class="ciclo__nome">{{ e.nome }}</span>
+      <span class="ciclo__curto">{{ e.curto }}</span>
+      <span class="ciclo__texto">{{ e.texto }}</span>
+    </li>
+    {% endfor %}
+  </ol>
+  <p class="ciclo__novo">↻ {{ m.ciclo.novo }}</p>
+</section>
+
+<section id="servicos" class="bloco bloco--creme">
+  <div class="container secao">
+    <p class="kicker">{{ m.servicos.kicker }}</p>
+    <h2 class="titulo-serif titulo-l">{{ m.servicos.titulo }}</h2>
+    <p class="secao__intro">{{ m.servicos.texto }}</p>
+    <div class="servicos">
+      {% for s in m.servicos.lista %}
+      <article id="{{ s.id }}" class="servico">
+        <div class="servico__topo">
+          <h3 class="servico__nome">{{ s.nome }}</h3>
+          {% if s.selo %}<span class="etiqueta">{{ s.selo }}</span>{% endif %}
+        </div>
+        <p class="servico__rotulo">{{ m.servicos.paraQuem }}</p>
+        <p>{{ s.paraQuem }}</p>
+        {% if s.entrega %}<p class="servico__rotulo">{{ m.servicos.entrega }}</p><p>{{ s.entrega }}</p>{% endif %}
+        {% if s.temas %}<p class="servico__rotulo">{{ m.servicos.temas }}</p><ul class="lista-traco lista-traco--p">{% for tm in s.temas %}<li>{{ tm }}</li>{% endfor %}</ul>{% endif %}
+        <a class="botao botao--suave servico__botao" href="#contato" data-wa="{{ wa }}" data-wa-texto="{{ s.mensagem }}" target="_blank" rel="noopener">{{ m.servicos.conversar }} →</a>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="container secao">
+  <p class="kicker">{{ m.entrega.kicker }}</p>
+  <h2 class="titulo-serif titulo-l">{{ m.entrega.titulo }}</h2>
+  <div class="dimensoes">
+    {% for d in m.entrega.lista %}<div class="dimensao"><h3>{{ d.nome }}</h3><p>{{ d.texto }}</p></div>{% endfor %}
+  </div>
+  <div class="proposito">
+    <div><h3>{{ m.proposito.missaoTitulo }}</h3><p>{{ m.proposito.missao }}</p></div>
+    <div><h3>{{ m.proposito.visaoTitulo }}</h3><p>{{ m.proposito.visao }}</p></div>
+    <div><h3>{{ m.proposito.valoresTitulo }}</h3><ul class="lista-traco lista-traco--p">{% for v in m.proposito.valores %}<li>{{ v }}</li>{% endfor %}</ul></div>
+  </div>
+</section>
+
+{% if cartas.length %}
+<section class="relacionadas relacionadas--metodo">
+  <div class="container">
+    <p class="kicker kicker--cinza">{{ m.leiaMais.kicker }}</p>
+    <h2 class="titulo-serif titulo-m">{{ m.leiaMais.titulo }}</h2>
+    <div class="relacionadas__grade">
+      {% for c in cartas.slice(0, 3) %}
+      <a class="cartao" href="{{ c.url }}"><span class="cartao__meta">{{ tx.temas[c.data.tema].nome }} · {{ c.date | dataCurta(lang) }}</span><span class="cartao__titulo">{{ c.data.title }}</span></a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="container metodo-fecho">
+  <p class="titulo-serif">{{ m.fecho }}</p>
+</section>
