@@ -42,6 +42,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 34 | `299c781` | Trajetória com formação e mestrado (currículo 2026) e novo parágrafo em "Conheça o Fernando" |
 | 35 | `f6146da` | Formulário de assinatura ligado à Brevo (PT/EN/ES), política de privacidade atualizada |
 | 36 | `e49f5a7` | Trajetória: AEAMS 2024–2026, 11º Congresso Estadual de Profissionais e SIPBE/ebook (2025) |
-| 37 | — | Trajetória: comissão eleitoral do Sistema Confea/Crea em MS (2026) |
+| 37 | `d4f96d2` | Trajetória: comissão eleitoral do Sistema Confea/Crea em MS (2026) |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
