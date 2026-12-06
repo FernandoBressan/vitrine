@@ -39,6 +39,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 31 | `2711b9a` | Traduções EN/ES lote 10 (16/mar, 09/mar, 02/mar 2025) + formatação no PT |
 | 32 | `37fb25d` | Traduções EN/ES lote 11 (23/fev, 16/fev, 09/fev 2025): as 43 cartas nos três idiomas |
 | 33 | `96e5130` | "Minha trajetória" preenchida com datas do LinkedIn (CREA-MS, AEAMS, carreira) |
-| 34 | — | Trajetória com formação e mestrado (currículo 2026) e novo parágrafo em "Conheça o Fernando" |
+| 34 | `299c781` | Trajetória com formação e mestrado (currículo 2026) e novo parágrafo em "Conheça o Fernando" |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
