@@ -33,6 +33,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 25 | `fc676c4` | Traduções EN/ES: 21 cartas (todo 2026 + 31/ago/2025) |
 | 26 | `7736a53` | Traduções EN/ES lote 6 (10/ago, 13/jul, 06/jul, 15/jun 2025) + foto do Fernando na seção "Quem escreve" |
 | 27 | `cf977c0` | Traduções EN/ES lote 7 (11/jun, 01/jun, 25/mai, 18/mai 2025) + intertítulos e listas no PT |
-| 28 | — | Traduções EN/ES lote 8 (11/mai, 04/mai, 27/abr, 20/abr 2025) + ajustes no PT |
+| 28 | `d23afc0` | Traduções EN/ES lote 8 (11/mai, 04/mai, 27/abr, 20/abr 2025) + ajustes no PT |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
