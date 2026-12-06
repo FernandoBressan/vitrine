@@ -8,8 +8,6 @@ imagem: a-cultura-que-sabota-a-sustentabilidade-e-o-custo
 linkedin: "https://www.linkedin.com/pulse/cultura-que-sabota-sustentabilidade-e-o-custo-de-sem-bressan-wchhf"
 ---
 
-Por que a reputação do agro e dos negócios depende de uma transformação mais profunda do que parece.
-
 Sustentabilidade deixou de ser um diferencial de marketing para se tornar um fator crítico de competitividade e sobrevivência. Mas há um inimigo oculto minando essa transição em muitas empresas e propriedades rurais: a cultura que resiste silenciosamente à mudança.
 
 Enquanto líderes se orgulham de ações pontuais e relatórios ESG vistosos, continuam operando com a mentalidade antiga — priorizando o curto prazo, tratando sustentabilidade como um apêndice, e não como eixo estratégico de decisão. O maior risco, hoje, não é errar tentando mudar. É não mudar. É manter-se preso a uma estrutura que já não responde às exigências do mercado, dos investidores e da sociedade. E o mais perigoso: acreditar que isso ainda é seguro.
@@ -36,7 +34,7 @@ Toda organização — seja empresa ou operação rural — está hoje diante de
 
 Não é mais uma questão de “se” vamos mudar. É uma questão de como vamos mudar — e quando.
 
-"A sustentabilidade só vira cultura quando deixa de ser exceção e passa a orientar decisões de rotina."
+> “A sustentabilidade só vira cultura quando deixa de ser exceção e passa a orientar decisões de rotina.”
 
 A cultura que sabota a sustentabilidade não é a que grita. É a que adia silenciosamente. E cada decisão adiada hoje é um risco exponencial plantado no solo do futuro.
 

@@ -28,11 +28,11 @@ Essa estrutura permite uma organização operar com clareza, foco e coerência, 
 
 Vamos sair do campo das ideias e ir para a prática. A GSE não é teoria de PowerPoint — é lógica aplicada. Veja alguns exemplos:
 
-1. Uma fazenda de ciclo completo com ILPF Ao integrar lavoura, pecuária e floresta, essa propriedade aumentou o ganho de peso por hectare, melhorou a qualidade do solo, sequestrou carbono e diversificou sua fonte de renda. Resultado: aumento de produtividade e elegibilidade para mercados de crédito de carbono e selos verdes. Lucro com intenção.
+1. **Uma fazenda de ciclo completo com ILPF.** Ao integrar lavoura, pecuária e floresta, essa propriedade aumentou o ganho de peso por hectare, melhorou a qualidade do solo, sequestrou carbono e diversificou sua fonte de renda. Resultado: aumento de produtividade e elegibilidade para mercados de crédito de carbono e selos verdes. Lucro com intenção.
 
-1. Uma agroindústria com rastreabilidade digital Ao implementar sensores e blockchain em sua linha de produção, reduziu perdas, otimizou processos, aumentou a transparência com o consumidor e fortaleceu sua reputação junto ao varejo. Governança + eficiência + impacto reputacional.
+1. **Uma agroindústria com rastreabilidade digital.** Ao implementar sensores e blockchain em sua linha de produção, reduziu perdas, otimizou processos, aumentou a transparência com o consumidor e fortaleceu sua reputação junto ao varejo. Governança + eficiência + impacto reputacional.
 
-1. Uma cooperativa que desenvolveu cultura organizacional com base na Ethos Investiu em formação de lideranças alinhadas ao propósito, criou códigos vivos de cultura e implantou metas de impacto social vinculadas aos resultados financeiros. Resultado: engajamento real das equipes, inovação e menor rotatividade de talentos.
+1. **Uma cooperativa que desenvolveu cultura organizacional com base na Ethos.** Investiu em formação de lideranças alinhadas ao propósito, criou códigos vivos de cultura e implantou metas de impacto social vinculadas aos resultados financeiros. Resultado: engajamento real das equipes, inovação e menor rotatividade de talentos.
 
 Não são exceções. São sinais. O ponto de equilíbrio entre lucro e propósito está na gestão que sabe o que está fazendo.
 
@@ -44,7 +44,7 @@ Essa lógica, quando aplicada, cria um efeito dominó positivo: Identidade forte
 
 > E, como diz a própria metodologia: “Não existe estratégia vencedora sem cultura viva.”
 
-Lucro sem propósito desgasta. Propósito sem lucro desaba.
+## Lucro sem propósito desgasta. Propósito sem lucro desaba.
 
 É aqui que está o ponto cego de muitas iniciativas ditas “sustentáveis”. Focam no impacto, mas ignoram a conta. Querem fazer o bem, mas sem entender de gestão.
 
@@ -52,7 +52,7 @@ E, por outro lado, empresas que maximizam o lucro sem se preocupar com o impacto
 
 Por isso, o verdadeiro equilíbrio está na intenção estratégica. Não basta gerar resultado — é preciso saber por que e para quem esse resultado existe.
 
-Tudo começa e termina na liderança.
+## Tudo começa e termina na liderança.
 
 Na GSE, líderes não são apenas gestores de metas. São guardiões da coerência. Eles tomam decisões com base em dados, mas não perdem de vista o propósito. Eles leem relatórios, mas também escutam o campo. Eles ajustam rotas, mas nunca negociam valores.
 

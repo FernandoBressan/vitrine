@@ -15,7 +15,7 @@ A verdade é que o movimento em direção à sustentabilidade empresarial perman
 
 O maior risco hoje não está em errar na tentativa de mudar. Está em não mudar. Está em manter-se preso a estruturas mentais e operacionais que foram eficazes em outro tempo — mas que hoje estão descoladas da realidade de um mercado em mutação. A inércia, que já foi sinônimo de segurança, hoje se tornou uma ameaça silenciosa. E como toda ameaça silenciosa, ela é cara. Muito cara.
 
-> O risco que ninguém está vendo
+## O risco que ninguém está vendo
 
 O mundo dos negócios vive uma inflexão. As empresas não estão mais sendo avaliadas apenas pelo seu desempenho financeiro — mas pela coerência entre o que fazem, o que comunicam e o impacto que geram.
 
@@ -35,7 +35,11 @@ A GSE — Gestão Sustentável Eficiente — é mais do que um modelo de gestão
 
 > Não existe sustentabilidade sem lucro, mas o lucro de curto prazo não garante sustentabilidade real.
 
-Sua estrutura parte de três pilares centrais: – Governança ética e estratégica: decisões baseadas em dados, valores e visão de longo prazo. – Eficiência produtiva e financeira: não para cortar o que importa, mas para liberar margem para o que transforma. – Impacto positivo integrado à operação: sustentabilidade como critério de decisão, e não como anexo institucional.
+Sua estrutura parte de três pilares centrais:
+
+- Governança ética e estratégica: decisões baseadas em dados, valores e visão de longo prazo.
+- Eficiência produtiva e financeira: não para cortar o que importa, mas para liberar margem para o que transforma.
+- Impacto positivo integrado à operação: sustentabilidade como critério de decisão, e não como anexo institucional.
 
 O que a GSE propõe é um novo modo de ver o negócio. Ela não ignora o resultado — ela o amplia. Ela não rejeita o lucro — ela o transforma em combustível para impacto duradouro.
 
@@ -51,19 +55,19 @@ O custo de não adotar essa abordagem é alto. Ele aparece na forma de processos
 
 Algumas perguntas urgentes para líderes que realmente querem conduzir o futuro:
 
-– Sua estratégia de sustentabilidade está conectada aos critérios de rentabilidade e eficiência?
+- Sua estratégia de sustentabilidade está conectada aos critérios de rentabilidade e eficiência?
 
-– Quanto capital a empresa deixou de atrair por não ter dados de impacto real?
+- Quanto capital a empresa deixou de atrair por não ter dados de impacto real?
 
-– Quanto talento foi perdido por falta de cultura alinhada com propósito e transformação?
+- Quanto talento foi perdido por falta de cultura alinhada com propósito e transformação?
 
-– Sua governança decide com base em visão ou apenas em exigência regulatória?
+- Sua governança decide com base em visão ou apenas em exigência regulatória?
 
-– O que sua empresa está deixando de fazer — ou de ser — por insistir em modelos que não conversam mais com o mundo?
+- O que sua empresa está deixando de fazer — ou de ser — por insistir em modelos que não conversam mais com o mundo?
 
 A GSE não responde apenas à pressão externa. Ela antecipa oportunidades internas. Ela organiza a empresa para capturar valor onde os outros só enxergam risco. E ela constrói reputação de dentro para fora — com dados, decisões e cultura.
 
-> "A sustentabilidade só vira cultura quando deixa de ser exceção e passa a orientar decisões de rotina." E quando isso acontece, o impacto deixa de ser apenas um relatório… e vira identidade.
+> “A sustentabilidade só vira cultura quando deixa de ser exceção e passa a orientar decisões de rotina.” E quando isso acontece, o impacto deixa de ser apenas um relatório… e vira identidade.
 
 Toda vez que uma liderança evita uma decisão difícil, protela uma transformação estratégica ou mantém um processo ineficiente por conveniência, ela envia uma mensagem silenciosa, mas poderosa, à organização: “o passado ainda manda aqui”. E quando o passado manda, o futuro recua.
 
