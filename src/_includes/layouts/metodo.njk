@@ -78,18 +78,18 @@ layout: layouts/base.njk
       <div class="virada__lado virada__lado--depois">
         <p class="virada__rotulo">{{ depois[0] }}</p>
         <p class="virada__titulo">{{ depois[1] | trim }}</p>
-        <svg class="virada__sistema" viewBox="0 0 420 250" aria-hidden="true">
-          <line class="virada__linha" x1="110" y1="52" x2="310" y2="52"/>
-          <line class="virada__linha" x1="110" y1="52" x2="210" y2="200"/>
-          <line class="virada__linha" x1="310" y1="52" x2="210" y2="200"/>
-          <circle cx="210" cy="104" r="34" class="virada__centro"/>
-          <text x="210" y="109" text-anchor="middle" class="virada__centro-txt">{{ m.eixos.centroSub }}</text>
-          <rect x="30" y="28" width="160" height="48" rx="24" class="virada__no"/>
-          <text x="110" y="58" text-anchor="middle" class="virada__no-txt">{{ m.eixos.lista[0].nome }}</text>
-          <rect x="230" y="28" width="160" height="48" rx="24" class="virada__no"/>
-          <text x="310" y="58" text-anchor="middle" class="virada__no-txt">{{ m.eixos.lista[1].nome }}</text>
-          <rect x="130" y="176" width="160" height="48" rx="24" class="virada__no"/>
-          <text x="210" y="206" text-anchor="middle" class="virada__no-txt">{{ m.eixos.lista[2].nome }}</text>
+        <svg class="virada__sistema" viewBox="0 0 420 280" aria-hidden="true">
+          <line class="virada__linha" x1="102" y1="52" x2="318" y2="52"/>
+          <line class="virada__linha" x1="102" y1="52" x2="210" y2="228"/>
+          <line class="virada__linha" x1="318" y1="52" x2="210" y2="228"/>
+          <circle cx="210" cy="136" r="38" class="virada__centro"/>
+          <text x="210" y="141" text-anchor="middle" class="virada__centro-txt">{{ m.eixos.centroSub }}</text>
+          <rect x="22" y="28" width="160" height="48" rx="24" class="virada__no"/>
+          <text x="102" y="58" text-anchor="middle" class="virada__no-txt">{{ m.eixos.lista[0].nome }}</text>
+          <rect x="238" y="28" width="160" height="48" rx="24" class="virada__no"/>
+          <text x="318" y="58" text-anchor="middle" class="virada__no-txt">{{ m.eixos.lista[1].nome }}</text>
+          <rect x="130" y="204" width="160" height="48" rx="24" class="virada__no"/>
+          <text x="210" y="234" text-anchor="middle" class="virada__no-txt">{{ m.eixos.lista[2].nome }}</text>
         </svg>
         <ul class="virada__efeitos virada__efeitos--bom">
           {% for e in d.comEfeitos %}<li><span aria-hidden="true">↑</span>{{ e }}</li>{% endfor %}
@@ -108,15 +108,15 @@ layout: layouts/base.njk
         <circle cx="215" cy="200" r="160" fill="#3f5e3a" fill-opacity="0.12" stroke="#3f5e3a" stroke-width="2"/>
         <circle cx="385" cy="200" r="160" fill="#9a5426" fill-opacity="0.12" stroke="#9a5426" stroke-width="2"/>
         <circle cx="300" cy="350" r="160" fill="#8a7a3c" fill-opacity="0.13" stroke="#8a7a3c" stroke-width="2"/>
-        <text class="v-nome" x="170" y="170" text-anchor="middle">{{ m.eixos.lista[0].nome }}</text>
-        <text class="v-sub" x="170" y="196" text-anchor="middle">{{ m.eixos.lista[0].circulo }}</text>
-        <text class="v-nome" x="430" y="170" text-anchor="middle">{{ m.eixos.lista[1].nome }}</text>
-        <text class="v-sub" x="430" y="196" text-anchor="middle">{{ m.eixos.lista[1].circulo }}</text>
+        <text class="v-nome" x="150" y="170" text-anchor="middle">{{ m.eixos.lista[0].nome }}</text>
+        <text class="v-sub" x="140" y="196" text-anchor="middle">{{ m.eixos.lista[0].circulo }}</text>
+        <text class="v-nome" x="450" y="170" text-anchor="middle">{{ m.eixos.lista[1].nome }}</text>
+        <text class="v-sub" x="460" y="196" text-anchor="middle">{{ m.eixos.lista[1].circulo }}</text>
         <text class="v-nome" x="300" y="440" text-anchor="middle">{{ m.eixos.lista[2].nome }}</text>
         <text class="v-sub" x="300" y="466" text-anchor="middle">{{ m.eixos.lista[2].circulo }}</text>
         <rect x="236" y="236" width="128" height="62" rx="31" fill="#ffffff" stroke="#1f2420" stroke-width="1.5"/>
         <text class="v-centro" x="300" y="263" text-anchor="middle">{{ m.eixos.centro }}</text>
-        <text class="v-sub" x="300" y="286" text-anchor="middle">{{ m.eixos.centroSub }}</text>
+        <text class="v-centro-sub" x="300" y="286" text-anchor="middle">{{ m.eixos.centroSub }}</text>
       </svg>
     </figure>
     <div class="eixos__cartoes">

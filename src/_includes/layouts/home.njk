@@ -26,8 +26,6 @@ layout: layouts/base.njk
       <p class="kicker">{{ tx.semana.kicker }}</p>
       {% if recente.data.imagem %}
       <img class="semana__foto" src="{{ recente.data.imagem }}" alt="{{ recente.data.imagemAlt or '' }}">
-      {% else %}
-      <div class="semana__foto semana__foto--vazia">{{ tx.semana.fotoPlaceholder }}</div>
       {% endif %}
       <p class="meta">{{ recente.date | dataLonga(lang) }} · {{ tx.temas[recente.data.tema].nome }} · {{ recente.content | minutosLeitura }} {{ tx.semana.min }}</p>
       <h2 class="titulo-serif semana__titulo"><a href="{{ recente.url }}">{{ recente.data.title }}</a></h2>
@@ -53,7 +51,7 @@ layout: layouts/base.njk
   <p class="secao__intro">{{ tx.mapa.texto }}</p>
   <div class="mapa" data-mapa>
     <div class="mapa__temas" role="group" aria-label="{{ tx.mapa.grupo }}">
-      {% for chaveTema in site.temas %}
+      {% for chaveTema in site.temas | temasComCartas(cartas) %}
       {%- set doTema = cartas | doTema(chaveTema) -%}
       <button type="button" class="mapa__tema" data-tema="{{ chaveTema }}" aria-pressed="{{ 'true' if loop.first else 'false' }}" aria-controls="painel-{{ chaveTema }}">
         <span>{{ tx.temas[chaveTema].nome }}</span><span class="mapa__conta">{{ doTema.length }}</span>
@@ -61,7 +59,7 @@ layout: layouts/base.njk
       {% endfor %}
     </div>
     <div class="mapa__paineis">
-      {% for chaveTema in site.temas %}
+      {% for chaveTema in site.temas | temasComCartas(cartas) %}
       {%- set doTema = cartas | doTema(chaveTema) -%}
       <div class="mapa__painel" id="painel-{{ chaveTema }}" data-painel="{{ chaveTema }}" {% if not loop.first %}hidden{% endif %}>
         <p class="mapa__rotulo">{{ tx.temas[chaveTema].nome }}</p>

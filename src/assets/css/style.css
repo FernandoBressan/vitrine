@@ -323,7 +323,8 @@ a:hover { color: var(--verde-escuro); }
 .eixos__venn { flex: 1 1 380px; max-width: 560px; margin: 0; position: sticky; top: 24px; }
 .eixos__venn svg { width: 100%; height: auto; }
 .v-nome { font: 500 26px var(--fonte-titulo); fill: #1f2420; }
-.v-sub { font: 15px var(--fonte-texto); fill: #4a4f49; }
+.v-sub { font: 14px var(--fonte-texto); fill: #4a4f49; }
+.v-centro-sub { font: 15px var(--fonte-texto); fill: #4a4f49; }
 .v-centro { font: 600 20px var(--fonte-texto); fill: #1f2420; letter-spacing: .04em; }
 .eixos__cartoes { flex: 999 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
 .eixo { background: var(--creme); border-radius: var(--raio-m); padding: 28px 30px; }
@@ -427,7 +428,7 @@ a:hover { color: var(--verde-escuro); }
 .virada__no { fill: var(--papel); }
 .virada__no-txt { font: 500 19px var(--fonte-titulo); fill: #1f2420; }
 .virada__centro { fill: #d9a75a; }
-.virada__centro-txt { font: 600 12px var(--fonte-texto); fill: #2b4228; letter-spacing: .02em; }
+.virada__centro-txt { font: 600 13px var(--fonte-texto); fill: #2b4228; letter-spacing: .02em; }
 .virada__efeitos { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .virada__efeitos li { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; background: #f6ebe2; color: #7a4320; font-size: 14px; }
 .virada__efeitos--bom li { background: rgba(244,241,234,.16); color: var(--papel); font-weight: 600; }
@@ -478,4 +479,11 @@ a:hover { color: var(--verde-escuro); }
   .carta { padding-top: 32px; }
   .carta__corpo { font-size: 19px; }
   .carta__corpo blockquote { font-size: 25px; }
+}
+
+/* Ponto 17: ajustes finos no celular */
+@media (max-width: 760px) {
+  .hero__legenda { display: none; }
+  .v-sub { display: none; }
+  .v-nome { font-size: 30px; }
 }

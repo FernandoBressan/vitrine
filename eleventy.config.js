@@ -38,6 +38,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("isoDate", (date) => date.toISOString().slice(0, 10));
 
   // Cartas de um tema
+  eleventyConfig.addFilter("temasComCartas", (temas, cartas) =>
+    temas.filter((t) => (cartas || []).some((c) => c.data.tema === t))
+  );
   eleventyConfig.addFilter("doTema", (cartas, tema) =>
     (cartas || []).filter((c) => c.data.tema === tema)
   );
