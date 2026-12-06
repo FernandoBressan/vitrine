@@ -206,7 +206,7 @@ a:hover { color: var(--verde-escuro); }
 .sanfona .pilulas { padding-top: 14px; border-top: 1px solid #eeeae3; }
 .marcos { list-style: none; padding: 0; }
 .marcos li { display: flex; gap: 20px; padding: 14px 0; border-top: 1px solid #eeeae3; font-size: 15px; line-height: 1.55; color: var(--texto); }
-.marcos__ano { flex: 0 0 76px; font-size: 13px; font-weight: 600; color: var(--terra); padding-top: 2px; }
+.marcos__ano { flex: 0 0 84px; font-size: 13px; font-weight: 600; color: var(--terra); padding-top: 2px; }
 
 /* Como trabalho */
 .trabalho { display: flex; flex-wrap: wrap; gap: 48px; padding-top: 32px; }
