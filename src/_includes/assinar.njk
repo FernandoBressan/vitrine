@@ -6,10 +6,11 @@
       <p>{{ tx.assinar.texto }}</p>
     </div>
     <div class="assinar__acoes">
-      <form class="assinar__form" method="post" action="{{ site.mailerlite.action }}" data-mailerlite="{{ 'sim' if site.mailerlite.action else 'nao' }}" data-ok="{{ tx.assinar.ok }}" data-breve="{{ tx.assinar.breve }}">
+      <form class="assinar__form" method="post" action="{{ site.brevo.action }}" data-ativo="{{ 'sim' if site.brevo.action else 'nao' }}" data-ok="{{ tx.assinar.ok }}" data-breve="{{ tx.assinar.breve }}">
         <label class="sr-only" for="email-{{ page.fileSlug or 'inicio' }}">{{ tx.assinar.label }}</label>
-        <input id="email-{{ page.fileSlug or 'inicio' }}" type="email" name="fields[email]" required placeholder="{{ tx.assinar.placeholder }}" autocomplete="email">
-        <input type="hidden" name="ml-submit" value="1">
+        <input id="email-{{ page.fileSlug or 'inicio' }}" type="email" name="EMAIL" required placeholder="{{ tx.assinar.placeholder }}" autocomplete="email">
+        <input type="hidden" name="locale" value="{{ lang }}">
+        <input type="hidden" name="email_address_check" value="">
         <div class="sr-only" aria-hidden="true"><label>Não preencha<input type="text" name="site_url" tabindex="-1" autocomplete="off" data-mel></label></div>
         <button class="botao botao--verde" type="submit">{{ tx.assinar.botao }}</button>
       </form>

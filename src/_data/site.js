@@ -24,9 +24,10 @@ export default {
   // Carta de Domingo no LinkedIn (link da newsletter)
   cartaLinkedin: "https://www.linkedin.com/newsletters/a-carta-de-domingo-7294334299615432704",
 
-  // MailerLite: cole aqui o endereço "action" do formulário incorporado
-  mailerlite: {
-    action: "",
+  // Brevo: endereço "action" do formulário de inscrição (Brevo > Formulários > código para incorporar)
+  // Não é segredo: é o mesmo endereço que aparece no código público do formulário.
+  brevo: {
+    action: "https://53d98084.sibforms.com/serve/MUIFAEcR6pzMDZ1GRkFlIvpfa0zEbkZEp0NorGLJXHlDk1GhsibyeqosmJK_AEqZS9yTXvwSST92Zeyzc1Ar7nDtwWhfp_TUayO8JPDSkCg2VWhmF6tWluzDW8saHSwUUkX-OZ5hqT2MryvKl2ichkrCbLSnanbjJc2U1OU93bz6MCTWM7IDb-E2DnubGmFsF29qFnYDFhhGGn-jww==",
   },
 
   // Números da seção "Quem escreve"

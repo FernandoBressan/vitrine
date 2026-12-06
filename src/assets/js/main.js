@@ -105,14 +105,14 @@ document.querySelectorAll("[data-acervo]").forEach((acervo) => {
   aplicar();
 });
 
-// Formulário de assinatura (MailerLite)
+// Formulário de assinatura (Brevo)
 document.querySelectorAll(".assinar__form").forEach((form) => {
   const aviso = form.parentElement.querySelector(".assinar__aviso");
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     const mel = form.querySelector("[data-mel]");
     if (mel && mel.value) return; // campo invisível preenchido: é robô
-    if (form.dataset.mailerlite !== "sim") {
+    if (form.dataset.ativo !== "sim") {
       aviso.textContent = form.dataset.breve;
       return;
     }
