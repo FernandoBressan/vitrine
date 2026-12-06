@@ -77,6 +77,7 @@ export default {
       conheca: "Conheça o Fernando",
       redes: "Redes sociais",
       marcos: [
+        { ano: "2026", texto: "Coordenador adjunto da comissão eleitoral das eleições do Sistema Confea/Crea em Mato Grosso do Sul" },
         { ano: "2025 —", texto: "Mestrando em Zootecnia na UEMS, com pesquisa sobre a estimativa das emissões de gases de efeito estufa na bovinocultura de corte de Mato Grosso do Sul" },
         { ano: "2025 —", texto: "Conselheiro do CREA-MS (mandato 2025–2027), na Câmara Especializada de Agronomia e, desde março de 2025, membro e relator da Comissão de Ética Profissional" },
         { ano: "2025 —", texto: "Autor da Carta de Domingo, newsletter semanal sobre gestão e sustentabilidade no agro" },
@@ -245,6 +246,7 @@ export default {
       conheca: "Get to know Fernando",
       redes: "Social media",
       marcos: [
+        { ano: "2026", texto: "Deputy coordinator of the electoral committee for the Confea/Crea system elections in Mato Grosso do Sul" },
         { ano: "2025 —", texto: "Master's student in Animal Science at UEMS, researching how to estimate greenhouse gas emissions from beef cattle farming in Mato Grosso do Sul" },
         { ano: "2025 —", texto: "Board member of CREA-MS (Regional Council of Engineering and Agronomy, term 2025–2027), on the Specialised Chamber of Agronomy and, since March 2025, member and rapporteur of the Professional Ethics Committee" },
         { ano: "2025 —", texto: "Author of the Sunday Letter, a weekly newsletter on management and sustainability in agriculture" },
@@ -413,6 +415,7 @@ export default {
       conheca: "Conozca a Fernando",
       redes: "Redes sociales",
       marcos: [
+        { ano: "2026", texto: "Coordinador adjunto de la comisión electoral de las elecciones del Sistema Confea/Crea en Mato Grosso do Sul" },
         { ano: "2025 —", texto: "Maestrando en Zootecnia en la UEMS, con una investigación sobre la estimación de las emisiones de gases de efecto invernadero en la ganadería de carne de Mato Grosso do Sul" },
         { ano: "2025 —", texto: "Consejero del CREA-MS (Consejo Regional de Ingeniería y Agronomía, mandato 2025–2027), en la Cámara Especializada de Agronomía y, desde marzo de 2025, miembro y relator de la Comisión de Ética Profesional" },
         { ano: "2025 —", texto: "Autor de la Carta del Domingo, boletín semanal sobre gestión y sostenibilidad en el agro" },
