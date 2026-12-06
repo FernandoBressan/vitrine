@@ -25,5 +25,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 17 | `4361054` | Ajustes finos: sem foto vazia, mapa só com temas ativos, diagramas mais arejados |
 | 18 | `4244f98` | Cartas reais: 8 edições em português e a mais recente em inglês e espanhol |
 | 19 | `d1e389b` | Acervo completo: as 43 edições em português |
+| 20 | `97c7080` | Traduções EN/ES: as 5 cartas mais recentes |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
