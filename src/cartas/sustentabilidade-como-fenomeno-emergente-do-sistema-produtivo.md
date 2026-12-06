@@ -8,15 +8,15 @@ imagem: sustentabilidade-como-fenomeno-emergente-do-sistema-produtivo
 linkedin: "https://www.linkedin.com/pulse/sustentabilidade-como-fen%C3%B4meno-emergente-do-sistema-bressan-nbmdf"
 ---
 
-A sustentabilidade no agro passou a ocupar posição central nas agendas regulatórias, financeiras e comerciais.
+A sustentabilidade no agro passou a ocupar posição central nas agendas regulatórias, financeiras e comerciais:
 
-· Protocolos internacionais.
+- Protocolos internacionais.
 
-· Exigências de exportação.
+- Exigências de exportação.
 
-· Métricas ESG.
+- Métricas ESG.
 
-· Relatórios de conformidade.
+- Relatórios de conformidade.
 
 O problema não está na pauta - Está na abordagem conceitual.
 
@@ -36,11 +36,11 @@ Sustentabilidade é variável dependente da estrutura e do funcionamento do sist
 
 Quando tratada como variável independente, o que ocorre é alocação ineficiente de capital:
 
-· Investe-se em certificação antes de estabilidade operacional.
+- Investe-se em certificação antes de estabilidade operacional.
 
-· Comunica-se impacto antes de reduzir ineficiência.
+- Comunica-se impacto antes de reduzir ineficiência.
 
-· Busca-se selo antes de organizar processo.
+- Busca-se selo antes de organizar processo.
 
 O resultado é fragilidade estrutural disfarçada de conformidade.
 
@@ -54,7 +54,7 @@ E, na pecuária, essa lógica começa na base biofísica:
 
 Solo – Pastagem – Animal.
 
-1. O sistema bioeconômico: solo–pastagem–animal
+## 1. O sistema bioeconômico: solo–pastagem–animal
 
 A pecuária de corte não é apenas atividade produtiva.
 
@@ -146,7 +146,7 @@ Logo:
 
 Ignorar essa relação leva a políticas de mitigação que atacam sintomas, não causas estruturais.
 
-2. Gestão como estabilizador sistêmico
+## 2. Gestão como estabilizador sistêmico
 
 Sistemas biológicos são dinâmicos e não lineares.
 
@@ -196,7 +196,7 @@ Portanto:
 
 Esse desalinhamento gera distorções e fragilidade competitiva.
 
-3. Mensuração como aprendizado adaptativo
+## 3. Mensuração como aprendizado adaptativo
 
 Em sistemas complexos, sobrevivem aqueles que aprendem.
 

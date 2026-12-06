@@ -48,7 +48,7 @@ Mas aqui está o ponto-chave que precisa ser dito com clareza:
 
 > 👉 O problema não é a sustentabilidade. É a forma como ela é apresentada, estruturada e aplicada.
 
-Sustentabilidade não é um fim. É um meio.
+## Sustentabilidade não é um fim. É um meio.
 
 Outro erro recorrente é tratar sustentabilidade como objetivo final.
 
@@ -100,7 +100,7 @@ Esse tipo de abordagem gera confusão, sensação de improdutividade, desgaste o
 
 Funciona, sim. Mas apenas quando a sustentabilidade é pensada como parte do sistema de gestão e não como um adendo.
 
-Pensar diferente é parar de perguntar “o que fazer” e começar a perguntar “por quê”
+## Pensar diferente é parar de perguntar “o que fazer” e começar a perguntar “por quê”
 
 A maioria das abordagens tradicionais começa pelo o que fazer.
 
@@ -142,7 +142,7 @@ Ele permite identificar:
 
 Sem diagnóstico, qualquer plano de ação vira tentativa. Com diagnóstico, o plano vira estratégia.
 
-O plano de ação não complica. Ele organiza.
+## O plano de ação não complica. Ele organiza.
 
 Essa talvez seja a afirmação mais importante de todo o processo.
 
@@ -151,12 +151,9 @@ Plano de ação não é lista de tarefas. É hierarquização de decisões.
 Um plano bem estruturado responde, de forma objetiva, a quatro perguntas essenciais:
 
 1. O que realmente importa agora?
-
-1. O que pode esperar sem gerar risco?
-
-1. O que traz retorno técnico, econômico e ambiental ao mesmo tempo?
-
-1. O que simplesmente não faz sentido para este sistema específico?
+2. O que pode esperar sem gerar risco?
+3. O que traz retorno técnico, econômico e ambiental ao mesmo tempo?
+4. O que simplesmente não faz sentido para este sistema específico?
 
 Quando essas respostas estão claras, o produtor deixa de correr atrás de tudo. E passa a agir com foco.
 
@@ -174,7 +171,7 @@ Nada disso é moda ESG. Isso é agronomia, zootecnia e gestão bem executadas.
 
 A sustentabilidade apenas organiza esse conjunto, dá método, cria linguagem comum e permite mensuração consistente.
 
-O medo da mudança não é técnico. É cultural.
+## O medo da mudança não é técnico. É cultural.
 
 Outro ponto pouco dito com clareza: a principal barreira não é técnica.
 
@@ -192,7 +189,7 @@ Mas não mudar gera custo e esse custo costuma ser silencioso:
 
 - decisões cada vez mais reativas.
 
-Pensar diferente não é fazer tudo novo. É fazer melhor.
+## Pensar diferente não é fazer tudo novo. É fazer melhor.
 
 Pensar diferente não significa reinventar a fazenda do zero nem adotar toda nova tendência que surge.
 
@@ -214,7 +211,7 @@ Quando a sustentabilidade é tratada como vitrine, ela vira custo. Quando é tra
 
 Ela ajuda a negociar melhor, planejar melhor, produzir melhor e reduzir incertezas. E incerteza é, talvez, o maior inimigo de qualquer sistema produtivo.
 
-Conclusão: o simples não é superficial. É maduro.
+## Conclusão: o simples não é superficial. É maduro.
 
 Existe uma frase que sintetiza tudo:
 
