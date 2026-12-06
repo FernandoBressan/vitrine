@@ -23,5 +23,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 15 | `d36e9a3` | Como trabalho mais enxuta: sem efeitos repetidos, eixos em pílulas |
 | 16 | `3d27d61` | Como trabalho com partes recolhidas e mais compacta no celular |
 | 17 | `4361054` | Ajustes finos: sem foto vazia, mapa só com temas ativos, diagramas mais arejados |
+| 18 | `4244f98` | Cartas reais: 8 edições em português e a mais recente em inglês e espanhol |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
