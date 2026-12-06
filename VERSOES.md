@@ -34,6 +34,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 26 | `7736a53` | Traduções EN/ES lote 6 (10/ago, 13/jul, 06/jul, 15/jun 2025) + foto do Fernando na seção "Quem escreve" |
 | 27 | `cf977c0` | Traduções EN/ES lote 7 (11/jun, 01/jun, 25/mai, 18/mai 2025) + intertítulos e listas no PT |
 | 28 | `d23afc0` | Traduções EN/ES lote 8 (11/mai, 04/mai, 27/abr, 20/abr 2025) + ajustes no PT |
-| 29 | — | Novo visual da seção "Minha tese" (opção A, a equação) |
+| 29 | `e0ee0c0` | Novo visual da seção "Minha tese" (opção A, a equação) |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
