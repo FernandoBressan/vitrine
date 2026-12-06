@@ -18,9 +18,9 @@ No campo, o que se viu foi isso:
 
 - Cooperativas criando relatórios que ninguém lê.
 
-- Agronegócioindústrias falando em sustentabilidade, mas sem integrar o tema ao processo produtivo.
+- Agroindústrias falando em sustentabilidade, mas sem integrar o tema ao processo produtivo.
 
-O ESG foi uma porta. Mas o agronegócio, em grande parte, ainda está parado no batente. E é aqui que entra a GSE Gestão Sustentável Eficiente: um modelo que tira a sustentabilidade da vitrine e leva direto para a lavoura, para a logística, para a liderança da cooperativa, para a balança da agronegócioindústria.
+O ESG foi uma porta. Mas o agronegócio, em grande parte, ainda está parado no batente. E é aqui que entra a GSE Gestão Sustentável Eficiente: um modelo que tira a sustentabilidade da vitrine e leva direto para a lavoura, para a logística, para a liderança da cooperativa, para a balança da agroindústria.
 
 ## O que o ESG entregou (e onde ficou pelo caminho)
 
@@ -54,9 +54,9 @@ Transformar a sustentabilidade em gestão rural eficiente é outra conversa.
 
 É aí que entra a GSE como modelo de maturidade, não de imagem. A Gestão Sustentável Eficiente é o que acontece quando o produtor, o gestor da cooperativa ou o diretor da indústria entende que sustentabilidade é critério de produtividade, de rentabilidade, de competitividade.
 
-Do ESG ao GSE no agronegócio: o que muda na prática?
+## Do ESG ao GSE no agronegócio: o que muda na prática?
 
-## ESG tradicional no agronegócio
+### ESG tradicional no agronegócio
 
 - Ações simbólicas.
 
@@ -66,7 +66,7 @@ Do ESG ao GSE no agronegócio: o que muda na prática?
 
 - Falta de integração com planejamento agrícola ou pecuário.
 
-## GSE no agronegócio
+### GSE no agronegócio
 
 - Sustentabilidade integrada ao manejo, à gestão e à operação.
 
@@ -76,15 +76,15 @@ Do ESG ao GSE no agronegócio: o que muda na prática?
 
 - Inovação aplicada à produção e ao relacionamento com a comunidade.
 
-Os quatro pilares da GSE aplicados ao agronegócio
+## Os quatro pilares da GSE aplicados ao agronegócio
 
-1. Eficiência econômica e rentabilidade sustentável
+### 1. Eficiência econômica e rentabilidade sustentável
 
 Um manejo eficiente reduz desperdício, economiza insumos e melhora o rendimento. Sustentabilidade que não dá lucro, no campo, não se sustenta.
 
 👉 Exemplo: uso de sensores para irrigação inteligente; aplicação de bioinsumos que reduzem custos e impactos.
 
-2. Governança estratégica
+### 2. Governança estratégica
 
 Na cooperativa, na agroindústria ou na fazenda, governança é quem decide, como decide e com base em quê.
 
@@ -92,7 +92,7 @@ Se a decisão ignora o impacto, a sustentabilidade é só discurso.
 
 👉 Exemplo: comitês de gestão com foco em sustentabilidade, metas de ESG vinculadas à bonificação de gestores, auditoria transparente dos processos.
 
-3. Impacto ambiental com eficiência
+### 3. Impacto ambiental com eficiência
 
 Cumprir a legislação ambiental é o mínimo. O agronegócio precisa ir além: regenerar solo, reduzir emissões, reutilizar recursos.
 
@@ -100,15 +100,15 @@ Sustentabilidade ambiental com ganho produtivo.
 
 👉 Exemplo: Integração Lavoura-Pecuária-Floresta (ILPF), reaproveitamento de resíduos orgânicos para energia, gestão da pegada hídrica.
 
-4. Responsabilidade social com coerência
+### 4. Responsabilidade social com coerência
 
 A relação com colaboradores, comunidades e territórios é estratégica. Não é filantropia. É inteligência de longo prazo.
 
 👉 Exemplo: formação técnica de jovens rurais, inclusão de produtores familiares na cadeia, melhoria das condições de trabalho no campo.
 
-A transição do ESG ao GSE no agronegócio: como fazer?
+## A transição do ESG ao GSE no agronegócio: como fazer?
 
-> Essa jornada exige maturidade, vontade e método. Não é sobre parar tudo para fazer sustentabilidade é sobre fazer melhor o que já se faz.
+> Essa jornada exige maturidade, vontade e método. Não é sobre parar tudo para fazer sustentabilidade, é sobre fazer melhor o que já se faz.
 
 Quatro caminhos para essa evolução:
 
@@ -122,19 +122,19 @@ Quatro caminhos para essa evolução:
 
 ## Casos reais: duas histórias do campo
 
-## Caso 1 — ESG de fachada
+### Caso 1 — ESG de fachada
 
 Uma cooperativa agrícola criou um belo relatório de sustentabilidade, mas internamente nada mudou: ainda queimava resíduos, ainda descartava embalagens de forma inadequada, ainda fazia vista grossa para irregularidades na cadeia. Resultado?
 
 Reputação fragilizada e auditoria internacional suspensa.
 
-## Caso 2 — GSE no campo
+### Caso 2 — GSE no campo
 
 Um grupo de produtores no Centro-Oeste adotou práticas de agricultura regenerativa, investiu em tecnologia de monitoramento ambiental e estruturou uma governança que integra jovens da região ao negócio. Resultado?
 
 Acesso a novos mercados, crédito verde e aumento na produtividade com menos insumo.
 
-O que ainda trava o agronegócio na hora de amadurecer?
+## O que ainda trava o agronegócio na hora de amadurecer?
 
 - Medo de que sustentabilidade traga mais burocracia.
 

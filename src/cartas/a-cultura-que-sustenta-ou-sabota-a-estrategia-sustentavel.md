@@ -48,7 +48,7 @@ Esses pilares não florescem onde a cultura é cínica, reativa, apática ou sup
 
 Você quer saber se a cultura da sua empresa está sabotando a estratégia sustentável?
 
-Não olhe apenas para os discursos - Observe os comportamentos.
+Não olhe apenas para os discursos. Observe os comportamentos.
 
 - Sustentabilidade só aparece na reunião quando algum problema estoura?
 
@@ -72,7 +72,7 @@ Do outro lado, uma empresa de alimentos de médio porte nunca falou muito sobre 
 
 Resultado? Crescimento com propósito. Impacto real. Cultura viva.
 
-Sustentabilidade não se impõe. Se incorpora.
+## Sustentabilidade não se impõe. Se incorpora.
 
 Toda tentativa de implantar sustentabilidade sem mudar a cultura está fadada a virar mais um projeto que começa com empolgação e termina com frustração.
 

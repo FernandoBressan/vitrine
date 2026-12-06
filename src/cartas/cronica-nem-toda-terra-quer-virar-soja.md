@@ -14,7 +14,7 @@ Mas será mesmo?
 
 Talvez o solo não esteja pedindo por arado. Talvez ele esteja pedindo por respeito. Por manejo, nutrição e tempo.
 
-Há uma oportunidade oculta ou melhor, ofuscada pelo verde intenso das culturas: recuperar pastagens como sistemas produtivos de alta performance, tão rentáveis e sustentáveis quanto qualquer lavoura.
+Há uma oportunidade oculta, ou melhor, ofuscada pelo verde intenso das culturas: recuperar pastagens como sistemas produtivos de alta performance, tão rentáveis e sustentáveis quanto qualquer lavoura.
 
 Pastagens não são resíduos. São ativos estratégicos. Com manejo correto, rotação, adubação e genética, uma pastagem pode produzir carne como lavoura produz grãos. Mais: pode fixar carbono, reter água, preservar biodiversidade e manter famílias no campo sem endividamento com máquinas e insumos.
 
