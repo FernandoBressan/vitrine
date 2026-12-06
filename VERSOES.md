@@ -30,5 +30,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 22 | `d25698e` | Capas das 43 cartas no topo, na home e no compartilhamento |
 | 23 | `b72bb53` | Cartas importadas limpas + traduções EN/ES: 13 cartas (até 19/jul) |
 | 24 | `41d5fa6` | Traduções EN/ES: 17 cartas (até 22/fev/2026) |
+| 25 | `fc676c4` | Traduções EN/ES: 21 cartas (todo 2026 + 31/ago/2025) |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
