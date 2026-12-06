@@ -37,5 +37,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 29 | `e0ee0c0` | Novo visual da seção "Minha tese" (opção A, a equação) |
 | 30 | `93b6ceb` | Traduções EN/ES lote 9 (13/abr, 06/abr, 30/mar, 23/mar 2025) + intertítulos e listas no PT |
 | 31 | `2711b9a` | Traduções EN/ES lote 10 (16/mar, 09/mar, 02/mar 2025) + formatação no PT |
+| 32 | — | Traduções EN/ES lote 11 (23/fev, 16/fev, 09/fev 2025): as 43 cartas nos três idiomas |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.

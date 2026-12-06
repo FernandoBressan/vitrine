@@ -27,17 +27,17 @@ Apesar de seu crescimento global, o ESG enfrenta problemas que minam sua credibi
 
 Essas fragilidades deixam evidente a necessidade de um novo modelo que vá além do ESG tradicional e traga a sustentabilidade para o centro da eficiência empresarial.
 
-## GSE: A evolução do ESG
+## GSE: a evolução do ESG
 
 A Gestão Sustentável Eficiente (GSE) surge como um modelo inovador que une sustentabilidade e eficiência empresarial para garantir que as empresas prosperem de forma responsável e financeiramente sustentável. Diferente do ESG convencional, a GSE se baseia em quatro pilares fundamentais:
 
-1️- Eficiência Econômica e Rentabilidade Sustentável – Empresas precisam ser lucrativas e eficientes para manter iniciativas sustentáveis a longo prazo.
+1. **Eficiência econômica e rentabilidade sustentável** – Empresas precisam ser lucrativas e eficientes para manter iniciativas sustentáveis a longo prazo.
 
-2️ - Sustentabilidade Organizacional – Governança estratégica e processos estruturados garantem a resiliência e longevidade dos negócios.
+1. **Sustentabilidade organizacional** – Governança estratégica e processos estruturados garantem a resiliência e longevidade dos negócios.
 
-3️ - Impacto Ambiental Positivo com Eficiência – Uso inteligente de recursos naturais e inovação tecnológica reduzem impactos ambientais sem comprometer a viabilidade financeira.
+1. **Impacto ambiental positivo com eficiência** – Uso inteligente de recursos naturais e inovação tecnológica reduzem impactos ambientais sem comprometer a viabilidade financeira.
 
-4️ - Responsabilidade Social Estratégica – Investimento social planejado e alinhado à estratégia empresarial fortalece a reputação e gera valor real para a comunidade.
+1. **Responsabilidade social estratégica** – Investimento social planejado e alinhado à estratégia empresarial fortalece a reputação e gera valor real para a comunidade.
 
 > A GSE é a evolução natural do ESG, pois propõe um modelo em que a sustentabilidade não é um custo, e sim um diferencial competitivo. Ela coloca a eficiência operacional no centro da estratégia sustentável, garantindo impacto real e mensurável, em contraste com o ESG tradicional, que muitas vezes foca apenas em compliance.
 
