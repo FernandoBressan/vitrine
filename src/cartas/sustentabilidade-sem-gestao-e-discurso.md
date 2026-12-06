@@ -51,46 +51,6 @@ A tentativa de avançar em sustentabilidade sem maturidade gerencial gera desali
 
 > Sustentabilidade é consequência de eficiência estruturada
 
-Do ponto de vista técnico, sustentabilidade produtiva não é um atributo abstrato ou meramente reputacional. Ela está diretamente relacionada à eficiência no uso de recursos escassos e à capacidade do sistema produtivo de manter desempenho consistente ao longo do tempo, mesmo sob condições variáveis.
-
-Eficiência na conversão alimentar.
-
-Eficiência no uso da terra.
-
-Eficiência no manejo da pastagem.
-
-Eficiência na aplicação de insumos.
-
-Eficiência na alocação de capital.
-
-Esses elementos sempre foram pilares da boa produção. Contudo, no ambiente contemporâneo, deixaram de representar apenas competência técnica operacional e passaram a assumir natureza estratégica.
-
-Isso ocorre porque eficiência, hoje, é mensurável, comparável e auditável. Ela impacta diretamente:
-
-- intensidade de emissões por unidade produzida;
-
-- uso relativo de recursos naturais;
-
-- resiliência econômica frente à volatilidade;
-
-- capacidade de investimento em melhoria contínua;
-
-- competitividade em mercados mais exigentes.
-
-Em outras palavras, eficiência deixou de ser apenas desempenho interno e passou a ser variável estratégica externa.
-
-No entanto, eficiência só se sustenta quando está organizada. Sem estrutura gerencial, indicadores claros e disciplina de acompanhamento, a eficiência se torna episódica, dependente de esforço individual ou de condições favoráveis momentâneas.
-
-Sem estrutura organizacional, eficiência vira esforço isolado.
-
-Com estrutura, eficiência vira sistema.
-
-E quando eficiência se transforma em sistema, ela reduz desperdícios, estabiliza resultados, melhora previsibilidade e cria base objetiva para qualquer agenda sustentável.
-
-A sustentabilidade não nasce de boas intenções, nem de declarações formais. Ela emerge de eficiência sistematizada. E eficiência sistematizada exige método, disciplina operacional, controle de indicadores e gestão empresarial consolidada. Onde não há sistema, não há sustentabilidade duradoura há apenas iniciativas fragmentadas.
-
-> Sustentabilidade é consequência de eficiência estruturada
-
 Do ponto de vista técnico, sustentabilidade produtiva não é um atributo abstrato, reputacional ou meramente declaratório. Ela é resultado direto da eficiência na utilização de recursos escassos e da capacidade do sistema produtivo de sustentar desempenho consistente ao longo do tempo, mesmo sob condições ambientais, climáticas e econômicas variáveis.
 
 Sustentabilidade, portanto, não é um estado idealizado.
@@ -255,7 +215,7 @@ Nesse cenário, três efeitos recorrentes tendem a emergir.
 
 1. Perda de continuidade.
 
-2. Sem processos organizados, indicadores consolidados e disciplina gerencial, as iniciativas sustentáveis tornam-se dependentes de impulso inicial ou de apoio externo. Falta rotina. Falta integração ao sistema produtivo. Com o tempo, a agenda perde tração e se dissolve.
+Sem processos organizados, indicadores consolidados e disciplina gerencial, as iniciativas sustentáveis tornam-se dependentes de impulso inicial ou de apoio externo. Falta rotina. Falta integração ao sistema produtivo. Com o tempo, a agenda perde tração e se dissolve.
 
 2. Percepção de custo excessivo.
 
@@ -343,7 +303,7 @@ Esse processo segue uma lógica sequencial clara.
 
 1. Estruturação empresarial.
 
-2. A base começa com organização econômica e operacional. Controle de custos, definição de metas, indicadores técnicos consolidados, disciplina de acompanhamento e clareza estratégica formam o alicerce. Sem essa estrutura, qualquer iniciativa adicional tende a ser episódica.
+A base começa com organização econômica e operacional. Controle de custos, definição de metas, indicadores técnicos consolidados, disciplina de acompanhamento e clareza estratégica formam o alicerce. Sem essa estrutura, qualquer iniciativa adicional tende a ser episódica.
 
 2. Consolidação da eficiência.
 
