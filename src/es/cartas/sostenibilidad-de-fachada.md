@@ -5,7 +5,6 @@ date: 2025-03-30
 tema: esg
 chave: sustentabilidade-de-fachada
 imagem: sustentabilidade-de-fachada
-dataAproximada: true
 ---
 
 La sostenibilidad corporativa no puede ser solo un discurso lindo. Las empresas que quieren crecer de forma responsable necesitan comprobar sus impactos ambientales, sociales y económicos con métricas reales. Pero acá está el problema: muchas empresas adoptan el ESG sin saber si realmente están generando resultados.

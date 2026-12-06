@@ -294,6 +294,13 @@ a:hover { color: var(--verde-escuro); }
 .metodo-abertura__texto { margin: 24px 0 0; max-width: 680px; font-size: 20px; line-height: 1.55; color: var(--suave); }
 .metodo-abertura__citacao { margin: 28px 0 0; font-family: var(--fonte-titulo); font-style: italic; font-size: 24px; color: var(--verde); }
 .metodo-indice { margin-top: 36px; }
+.metodo-abertura__grade { display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, 360px); gap: 56px; align-items: center; }
+.metodo-abertura__foto { margin: 0; }
+.metodo-abertura__foto img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 25%; border-radius: var(--raio-g); }
+@media (max-width: 900px) {
+  .metodo-abertura__grade { grid-template-columns: 1fr; gap: 32px; }
+  .metodo-abertura__foto { max-width: 280px; }
+}
 .metodo-principio { display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start; }
 .metodo-principio__texto { flex: 999 1 520px; min-width: 0; }
 .metodo-principio__texto p { font-size: 17px; line-height: 1.7; color: var(--texto); max-width: 660px; }

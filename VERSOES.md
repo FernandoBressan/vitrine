@@ -43,5 +43,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 35 | `f6146da` | Formulário de assinatura ligado à Brevo (PT/EN/ES), política de privacidade atualizada |
 | 36 | `e49f5a7` | Trajetória: AEAMS 2024–2026, 11º Congresso Estadual de Profissionais e SIPBE/ebook (2025) |
 | 37 | `d4f96d2` | Trajetória: comissão eleitoral do Sistema Confea/Crea em MS (2026) |
+| 38 | — | Foto da palestra em "Como trabalho", frase removida em 01/fev, datas das 8 cartas confirmadas |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.

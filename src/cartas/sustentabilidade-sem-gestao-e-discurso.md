@@ -6,7 +6,6 @@ tema: gestao
 chave: sustentabilidade-sem-gestao-e-discurso
 imagem: sustentabilidade-sem-gestao-e-discurso
 linkedin: "https://www.linkedin.com/pulse/sustentabilidade-sem-gest%C3%A3o-%C3%A9-discurso-fernando-vin%C3%ADcius-bressan-1ln9f"
-dataAproximada: true
 ---
 
 O agronegócio brasileiro vive um momento de inflexão estrutural. A agenda da sustentabilidade deixou de ser periférica e passou a ocupar posição central nas discussões técnicas, financeiras e estratégicas do setor. Fala-se em ESG, gestão climática, inventário de emissões, rastreabilidade, governança, acesso a capital verde e risco sistêmico com uma naturalidade que não existia há uma década.

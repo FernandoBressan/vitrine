@@ -5,7 +5,6 @@ date: 2025-03-02
 tema: gestao
 chave: sustentabilidade-sem-dinheiro
 imagem: sustentabilidade-sem-dinheiro
-dataAproximada: true
 ---
 
 La sostenibilidad empresarial no puede ser solo un ideal: tiene que ser viable y eficiente. Muchas empresas adoptaron prácticas ESG creyendo que estaban invirtiendo en el futuro, pero se encontraron con un problema crítico: la sostenibilidad sin eficiencia financiera no se sostiene.

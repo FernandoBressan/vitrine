@@ -6,7 +6,6 @@ tema: gestao
 chave: sustentabilidade-e-consequencia-como-organizar-o-sistema-da-fazenda
 imagem: sustentabilidade-e-consequencia-como-organizar-o-sistema-da-fazenda
 linkedin: "https://www.linkedin.com/pulse/sustentabilidade-%C3%A9-consequ%C3%AAncia-como-organizar-o-sistema-bressan-fb07f"
-dataAproximada: true
 ---
 
 No artigo anterior “Sustentabilidade sem gestão é discurso” discutimos uma premissa simples, mas frequentemente ignorada: sustentabilidade não é um atributo que se adiciona ao sistema produtivo; ela emerge do funcionamento dele.

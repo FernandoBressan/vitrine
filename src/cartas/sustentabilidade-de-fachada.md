@@ -6,7 +6,6 @@ tema: esg
 chave: sustentabilidade-de-fachada
 imagem: sustentabilidade-de-fachada
 linkedin: "https://www.linkedin.com/pulse/sustentabilidade-de-fachada-fernando-vin%C3%ADcius-bressan-bxt9f"
-dataAproximada: true
 ---
 
 A sustentabilidade corporativa não pode ser apenas um discurso bonito. Empresas que querem crescer de forma responsável precisam comprovar seus impactos ambientais, sociais e econômicos com métricas reais. Mas aqui está o problema: muitas empresas adotam ESG sem saber se estão realmente gerando resultados.

@@ -5,7 +5,6 @@ date: 2025-03-02
 tema: gestao
 chave: sustentabilidade-sem-dinheiro
 imagem: sustentabilidade-sem-dinheiro
-dataAproximada: true
 ---
 
 Corporate sustainability cannot be just an ideal – it has to be viable and efficient. Many companies adopted ESG practices believing they were investing in the future, but ran into a critical problem: sustainability without financial efficiency does not sustain itself.

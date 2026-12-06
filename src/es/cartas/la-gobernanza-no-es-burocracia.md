@@ -5,7 +5,6 @@ date: 2025-03-09
 tema: gestao
 chave: governanca-nao-e-burocracia
 imagem: governanca-nao-e-burocracia
-dataAproximada: true
 ---
 
 Cuando se habla de gobernanza corporativa, muchas empresas ven el tema como una obligación burocrática, una lista de reglas que hay que seguir para evitar problemas regulatorios. Pero esa visión es un error estratégico.

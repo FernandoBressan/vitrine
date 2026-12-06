@@ -229,6 +229,4 @@ Quando a forma de pensar muda:
 
 No fim das contas, não estamos falando de regra. Estamos falando de escolha.
 
-E, como você mesmo defende:
-
 O futuro da produção sustentável começa hoje. Com cada decisão bem pensada.

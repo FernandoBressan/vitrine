@@ -5,7 +5,6 @@ date: 2025-03-09
 tema: gestao
 chave: governanca-nao-e-burocracia
 imagem: governanca-nao-e-burocracia
-dataAproximada: true
 ---
 
 When corporate governance comes up, many companies see it as a bureaucratic obligation, a list of rules to follow to avoid regulatory trouble. But that view is a strategic mistake.

@@ -5,7 +5,6 @@ date: 2025-03-23
 tema: gestao
 chave: empresas-que-nao-fizerem-isso-vao-ficar-para-tras
 imagem: empresas-que-nao-fizerem-isso-vao-ficar-para-tras
-dataAproximada: true
 ---
 
 La sostenibilidad ya no es una elección: es una necesidad para cualquier empresa que quiera seguir siendo competitiva en el futuro. El mercado está cambiando rápido, y los negocios que no se adapten a esta nueva realidad corren el riesgo de perder espacio, inversores y clientes.

@@ -6,7 +6,6 @@ tema: gestao
 chave: governanca-nao-e-burocracia
 imagem: governanca-nao-e-burocracia
 linkedin: "https://www.linkedin.com/pulse/governan%C3%A7a-n%C3%A3o-%C3%A9-burocracia-fernando-vin%C3%ADcius-bressan-wg9sf"
-dataAproximada: true
 ---
 
 Quando se fala em governança corporativa, muitas empresas enxergam o tema como uma obrigação burocrática, uma lista de regras a serem seguidas para evitar problemas regulatórios. Mas essa visão é um erro estratégico.

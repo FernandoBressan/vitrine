@@ -5,7 +5,6 @@ date: 2025-03-30
 tema: esg
 chave: sustentabilidade-de-fachada
 imagem: sustentabilidade-de-fachada
-dataAproximada: true
 ---
 
 Corporate sustainability cannot be just a nice speech. Companies that want to grow responsibly need to prove their environmental, social and economic impacts with real metrics. But here is the problem: many companies adopt ESG without knowing whether they are actually producing results.

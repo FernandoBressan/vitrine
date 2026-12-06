@@ -6,7 +6,6 @@ tema: gestao
 chave: sustentabilidade-sem-dinheiro
 imagem: sustentabilidade-sem-dinheiro
 linkedin: "https://www.linkedin.com/pulse/sustentabilidade-sem-dinheiro-fernando-vin%C3%ADcius-bressan-sb4sf"
-dataAproximada: true
 ---
 
 A sustentabilidade empresarial não pode ser apenas um ideal – ela precisa ser viável e eficiente. Muitas empresas adotaram práticas ESG acreditando que estavam investindo no futuro, mas acabaram se deparando com um problema crítico: sustentabilidade sem eficiência financeira não se sustenta.

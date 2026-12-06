@@ -204,6 +204,4 @@ Cuando cambia la manera de pensar:
 
 Al fin y al cabo, no hablamos de reglas. Hablamos de elección.
 
-Y, como usted mismo defiende:
-
 El futuro de la producción sostenible empieza hoy. Con cada decisión bien pensada.

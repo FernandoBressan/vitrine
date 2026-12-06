@@ -5,7 +5,6 @@ date: 2025-03-16
 tema: gestao
 chave: a-tecnologia-como-pilar-da-gestao-sustentavel-eficiente-gse
 imagem: a-tecnologia-como-pilar-da-gestao-sustentavel-eficiente-gse
-dataAproximada: true
 ---
 
 Los cuatro pilares de la GSE muestran cómo la tecnología puede ser una gran aliada de la sostenibilidad:

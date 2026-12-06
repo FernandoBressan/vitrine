@@ -5,7 +5,6 @@ date: 2025-03-23
 tema: gestao
 chave: empresas-que-nao-fizerem-isso-vao-ficar-para-tras
 imagem: empresas-que-nao-fizerem-isso-vao-ficar-para-tras
-dataAproximada: true
 ---
 
 Sustainability is no longer a choice – it is a necessity for any company that wants to stay competitive in the future. The market is changing fast, and businesses that do not adapt to this new reality risk losing ground, investors and customers.

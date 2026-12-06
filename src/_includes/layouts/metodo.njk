@@ -8,6 +8,8 @@ layout: layouts/base.njk
 
 <section class="hero-fundo" aria-label="{{ tx.paisagem.legenda }}">
 <div class="container metodo-abertura">
+<div class="metodo-abertura__grade">
+<div class="metodo-abertura__conteudo">
   <p class="kicker">{{ m.abertura.kicker }}</p>
   <h1 class="titulo-serif titulo-xl">{{ m.abertura.titulo }}</h1>
   <p class="metodo-abertura__texto">{{ m.abertura.texto }}</p>
@@ -19,6 +21,9 @@ layout: layouts/base.njk
     <a class="pilula" href="#ciclo">{{ m.indice[3] }}</a>
     <a class="pilula pilula--verde" href="#servicos">{{ m.indice[4] }}</a>
   </nav>
+</div>
+<figure class="metodo-abertura__foto"><img src="/assets/img/fernando-palestra-760.webp" srcset="/assets/img/fernando-palestra-420.webp 420w, /assets/img/fernando-palestra-760.webp 760w" sizes="(max-width: 900px) 70vw, 360px" width="760" height="1013" alt="{{ m.abertura.fotoAlt }}" fetchpriority="high"></figure>
+</div>
   <p class="hero__legenda">{{ tx.paisagem.legenda }}</p>
 </div>
 </section>

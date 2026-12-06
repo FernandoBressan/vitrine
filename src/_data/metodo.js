@@ -8,6 +8,7 @@ export default {
     indice: ["O princípio", "O problema", "Os três eixos", "O ciclo", "Formas de trabalhar"],
 
     abertura: {
+      fotoAlt: "Fernando Bressan falando ao microfone em uma palestra",
       kicker: "AGRONEGÓCIO DE BAIXA EMISSÃO",
       titulo: "Metodologia SIPBE",
       texto: "Produzir mais, com menos risco e mais eficiência. Baixa emissão não é meta ambiental: é consequência de um sistema produtivo bem organizado.",
@@ -181,6 +182,7 @@ export default {
     indice: ["The principle", "The problem", "The three pillars", "The cycle", "Ways to work together"],
 
     abertura: {
+      fotoAlt: "Fernando Bressan speaking at a talk",
       kicker: "LOW-EMISSION AGRIBUSINESS",
       titulo: "The SIPBE methodology",
       texto: "Produce more, with less risk and more efficiency. Low emissions are not an environmental target: they are the consequence of a well-organised production system.",
@@ -354,6 +356,7 @@ export default {
     indice: ["El principio", "El problema", "Los tres ejes", "El ciclo", "Formas de trabajar"],
 
     abertura: {
+      fotoAlt: "Fernando Bressan hablando en una conferencia",
       kicker: "AGRONEGOCIO DE BAJA EMISIÓN",
       titulo: "Metodología SIPBE",
       texto: "Producir más, con menos riesgo y más eficiencia. La baja emisión no es una meta ambiental: es la consecuencia de un sistema productivo bien organizado.",

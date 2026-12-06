@@ -204,6 +204,4 @@ When the way of thinking changes:
 
 In the end, we are not talking about rules. We are talking about choice.
 
-And, as you yourself argue:
-
 The future of sustainable production starts today. With every well-considered decision.

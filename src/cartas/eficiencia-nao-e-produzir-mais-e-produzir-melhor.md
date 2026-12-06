@@ -6,7 +6,6 @@ tema: pecuaria
 chave: eficiencia-nao-e-produzir-mais-e-produzir-melhor
 imagem: eficiencia-nao-e-produzir-mais-e-produzir-melhor
 linkedin: "https://www.linkedin.com/pulse/efici%C3%AAncia-n%C3%A3o-%C3%A9-produzir-mais-melhor-fernando-vin%C3%ADcius-bressan-uzdsf"
-dataAproximada: true
 ---
 
 No debate contemporâneo sobre sustentabilidade no agronegócio, uma confusão conceitual tem se tornado cada vez mais evidente: a tendência de tratar aumento de produção como sinônimo de melhoria do sistema produtivo.

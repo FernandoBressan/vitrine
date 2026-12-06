@@ -6,7 +6,6 @@ tema: gestao
 chave: empresas-que-nao-fizerem-isso-vao-ficar-para-tras
 imagem: empresas-que-nao-fizerem-isso-vao-ficar-para-tras
 linkedin: "https://www.linkedin.com/pulse/empresas-que-n%C3%A3o-fizerem-isso-v%C3%A3o-ficar-para-tr%C3%A1s-bressan-ay9xf"
-dataAproximada: true
 ---
 
 A sustentabilidade já não é mais uma escolha – é uma necessidade para qualquer empresa que deseja se manter competitiva no futuro. O mercado está mudando rapidamente, e negócios que não se adaptarem a essa nova realidade correm o risco de perder espaço, investidores e clientes.
