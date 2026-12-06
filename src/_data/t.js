@@ -55,7 +55,8 @@ export default {
 
     tese: {
       kicker: "MINHA TESE",
-      frase: "“Sustentabilidade sem eficiência é só intenção.”",
+      frase: "Sustentabilidade sem eficiência é só",
+      fraseDestaque: "intenção.",
       eixos: [
         { nome: "Gestão", desc: "Processos, indicadores e decisão" },
         { nome: "Produção", desc: "Solo, pasto, integração e ciclo curto" },
@@ -215,7 +216,8 @@ export default {
 
     tese: {
       kicker: "MY THESIS",
-      frase: "“Sustainability without efficiency is only intention.”",
+      frase: "Sustainability without efficiency is only",
+      fraseDestaque: "intention.",
       eixos: [
         { nome: "Management", desc: "Processes, indicators and decisions" },
         { nome: "Production", desc: "Soil, pasture, integration and short cycles" },
@@ -375,7 +377,8 @@ export default {
 
     tese: {
       kicker: "MI TESIS",
-      frase: "“Sostenibilidad sin eficiencia es solo intención.”",
+      frase: "Sostenibilidad sin eficiencia es solo",
+      fraseDestaque: "intención.",
       eixos: [
         { nome: "Gestión", desc: "Procesos, indicadores y decisiones" },
         { nome: "Producción", desc: "Suelo, pasto, integración y ciclo corto" },

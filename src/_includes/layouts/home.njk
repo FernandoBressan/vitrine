@@ -78,16 +78,16 @@ layout: layouts/base.njk
   </div>
 </section>
 
-<section id="tese" class="bloco bloco--verde">
+<section id="tese" class="bloco tese">
   <div class="container secao">
-    <p class="kicker kicker--claro">{{ tx.tese.kicker }}</p>
-    <p class="tese__frase">{{ tx.tese.frase }}</p>
-    <div class="tese__eixos">
-      {% for e in tx.tese.eixos %}
-      <div class="tese__eixo"><span class="tese__nome">{{ e.nome }}</span><span class="tese__desc">{{ e.desc }}</span></div>
-      {% endfor %}
-      <div class="tese__seta" aria-hidden="true">→</div>
-      <div class="tese__eixo tese__eixo--resultado"><span class="tese__nome">{{ tx.tese.resultado.nome }}</span><span class="tese__desc">{{ tx.tese.resultado.desc }}</span></div>
+    <p class="kicker tese__kicker">{{ tx.tese.kicker }}</p>
+    <p class="tese__frase">{{ tx.tese.frase }} <em>{{ tx.tese.fraseDestaque }}</em></p>
+    <div class="tese__equacao">
+      {%- for e in tx.tese.eixos %}
+      <div class="tese__termo"><span class="tese__num" aria-hidden="true">0{{ loop.index }}</span><span class="tese__nome">{{ e.nome }}</span><span class="tese__desc">{{ e.desc }}</span></div>
+      <span class="tese__op{% if loop.last %} tese__op--igual{% endif %}" aria-hidden="true">{% if loop.last %}={% else %}+{% endif %}</span>
+      {%- endfor %}
+      <div class="tese__resultado"><span class="tese__nome">{{ tx.tese.resultado.nome }}</span><span class="tese__desc">{{ tx.tese.resultado.desc }}</span></div>
     </div>
     <a class="tese__link" href="{{ metodo[lang].url }}">{{ tx.tese.sipbe }}</a>
   </div>
