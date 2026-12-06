@@ -95,7 +95,7 @@ layout: layouts/base.njk
 
 <section id="sobre" class="container secao sobre">
   <div class="sobre__foto">
-    {% if fotoSobre %}<img src="{{ fotoSobre }}" alt="{{ tx.sobre.fotoAlt }}">{% else %}<span>{{ tx.sobre.fotoPlaceholder }}</span>{% endif %}
+    <img src="/assets/img/fernando-campo-840.webp" srcset="/assets/img/fernando-campo-480.webp 480w, /assets/img/fernando-campo-840.webp 840w" sizes="(max-width: 760px) 100vw, 420px" width="840" height="1120" alt="{{ tx.sobre.fotoAlt }}" loading="lazy">
   </div>
   <div class="sobre__texto">
     <p class="kicker">{{ tx.sobre.kicker }}</p>

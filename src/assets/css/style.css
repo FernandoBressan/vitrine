@@ -172,7 +172,7 @@ a:hover { color: var(--verde-escuro); }
 /* Sobre */
 .sobre { display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start; }
 .sobre__foto { flex: 1 1 320px; max-width: 420px; aspect-ratio: 4 / 5; background: var(--creme-2); border-radius: 200px 200px 32px 32px; overflow: hidden; display: flex; align-items: center; justify-content: center; color: #6b6a63; font-size: 13px; }
-.sobre__foto img { width: 100%; height: 100%; object-fit: cover; }
+.sobre__foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 .sobre__texto { flex: 999 1 480px; min-width: 0; }
 .sobre__bio { margin: 20px 0 0; font-size: 17px; line-height: 1.7; color: var(--texto); }
 .numeros { margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
