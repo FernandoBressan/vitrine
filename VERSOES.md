@@ -40,6 +40,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 32 | `37fb25d` | Traduções EN/ES lote 11 (23/fev, 16/fev, 09/fev 2025): as 43 cartas nos três idiomas |
 | 33 | `96e5130` | "Minha trajetória" preenchida com datas do LinkedIn (CREA-MS, AEAMS, carreira) |
 | 34 | `299c781` | Trajetória com formação e mestrado (currículo 2026) e novo parágrafo em "Conheça o Fernando" |
-| 35 | — | Formulário de assinatura ligado à Brevo (PT/EN/ES), política de privacidade atualizada |
+| 35 | `f6146da` | Formulário de assinatura ligado à Brevo (PT/EN/ES), política de privacidade atualizada |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
