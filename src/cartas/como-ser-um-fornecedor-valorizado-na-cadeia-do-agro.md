@@ -4,6 +4,7 @@ resumo: "Mesmo sem mudar de endereço"
 date: 2025-07-13
 tema: mercado
 chave: como-ser-um-fornecedor-valorizado-na-cadeia-do-agro
+imagem: como-ser-um-fornecedor-valorizado-na-cadeia-do-agro
 linkedin: "https://www.linkedin.com/pulse/como-ser-um-fornecedor-valorizado-na-cadeia-do-agro-bressan-2tc6f"
 ---
 

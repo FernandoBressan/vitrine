@@ -4,6 +4,7 @@ resumo: "A sustentabilidade no agro passou a ocupar posição central nas agenda
 date: 2026-02-15
 tema: gestao
 chave: sustentabilidade-como-fenomeno-emergente-do-sistema-produtivo
+imagem: sustentabilidade-como-fenomeno-emergente-do-sistema-produtivo
 linkedin: "https://www.linkedin.com/pulse/sustentabilidade-como-fen%C3%B4meno-emergente-do-sistema-bressan-nbmdf"
 ---
 

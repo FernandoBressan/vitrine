@@ -4,6 +4,7 @@ resumo: "E como se preparar para ela"
 date: 2025-04-13
 tema: esg
 chave: a-proxima-grande-tendencia-dos-negocios-sustentaveis
+imagem: a-proxima-grande-tendencia-dos-negocios-sustentaveis
 linkedin: "https://www.linkedin.com/pulse/pr%C3%B3xima-grande-tend%C3%AAncia-dos-neg%C3%B3cios-sustent%C3%A1veis-bressan-9njzf"
 ---
 

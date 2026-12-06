@@ -4,6 +4,7 @@ resumo: "O erro fatal que está levando empresas ao fracasso"
 date: 2025-03-02
 tema: gestao
 chave: sustentabilidade-sem-dinheiro
+imagem: sustentabilidade-sem-dinheiro
 linkedin: "https://www.linkedin.com/pulse/sustentabilidade-sem-dinheiro-fernando-vin%C3%ADcius-bressan-sb4sf"
 dataAproximada: true
 ---

@@ -4,6 +4,7 @@ resumo: "O maior risco não é a próxima barreira comercial. É perceber tarde 
 date: 2026-11-01
 tema: mercado
 chave: o-agro-brasileiro-nao-pode-continuar-esperando
+imagem: o-agro-brasileiro-nao-pode-continuar-esperando
 linkedin: "https://pt.linkedin.com/pulse/o-agro-brasileiro-n%C3%A3o-pode-continuar-esperando-bressan-pj19f"
 ---
 

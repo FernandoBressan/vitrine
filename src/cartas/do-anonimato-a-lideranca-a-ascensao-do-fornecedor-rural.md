@@ -4,6 +4,7 @@ resumo: "O agro mudou. E quem está no campo não pode mais se esconder atrás d
 date: 2025-08-10
 tema: mercado
 chave: do-anonimato-a-lideranca-a-ascensao-do-fornecedor-rural
+imagem: do-anonimato-a-lideranca-a-ascensao-do-fornecedor-rural
 linkedin: "https://www.linkedin.com/pulse/do-anonimato-%C3%A0-lideran%C3%A7a-ascens%C3%A3o-fornecedor-rural-bressan-g7fvf"
 ---
 

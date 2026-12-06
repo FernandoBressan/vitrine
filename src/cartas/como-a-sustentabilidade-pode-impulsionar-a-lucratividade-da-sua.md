@@ -4,6 +4,7 @@ resumo: "Muitas empresas ainda acreditam que sustentabilidade é um custo, um fa
 date: 2025-04-06
 tema: gestao
 chave: como-a-sustentabilidade-pode-impulsionar-a-lucratividade-da-sua
+imagem: como-a-sustentabilidade-pode-impulsionar-a-lucratividade-da-sua
 linkedin: "https://www.linkedin.com/pulse/como-sustentabilidade-pode-impulsionar-lucratividade-da-bressan-vj9rf"
 ---
 

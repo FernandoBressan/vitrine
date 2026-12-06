@@ -4,6 +4,7 @@ resumo: "Por que começar pela emissão pode comprometer a sustentabilidade do s
 date: 2026-04-07
 tema: pecuaria
 chave: carbono-nao-e-estrategia-e-consequencia
+imagem: carbono-nao-e-estrategia-e-consequencia
 linkedin: "https://www.linkedin.com/pulse/carbono-n%C3%A3o-%C3%A9-estrat%C3%A9gia-consequ%C3%AAncia-fernando-vin%C3%ADcius-bressan-hpn2f"
 ---
 

@@ -4,6 +4,7 @@ resumo: "We have already discussed the potential, the science, carbon, markets a
 date: 2026-11-15
 tema: lideranca
 chave: a-4a-safra-quem-esta-disposto-a-construir
+imagem: a-4a-safra-quem-esta-disposto-a-construir
 ---
 
 ## After so much discussion, what are we actually doing?

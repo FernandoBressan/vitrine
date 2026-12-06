@@ -126,7 +126,7 @@ a:hover { color: var(--verde-escuro); }
 /* Carta da semana */
 .semana { display: flex; flex-wrap: wrap; gap: 64px; padding-top: 80px; padding-bottom: 80px; }
 .semana__destaque { flex: 999 1 560px; min-width: 0; }
-.semana__foto { width: 100%; aspect-ratio: 16 / 8; object-fit: cover; border-radius: var(--raio-m); }
+.semana__foto { display: block; width: 100%; height: auto; margin-bottom: 20px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--raio-m); }
 .semana__foto--vazia { background: var(--creme-2); display: flex; align-items: center; justify-content: center; color: #6b6a63; font-size: 13px; }
 .semana__titulo { font-size: clamp(30px, 3.2vw, 40px); line-height: 1.12; }
 .semana__titulo a { color: var(--tinta); text-decoration: none; }
@@ -238,7 +238,7 @@ a:hover { color: var(--verde-escuro); }
 .carta__meta { margin-top: 32px; padding: 18px 0; border-top: 1px solid var(--linha); border-bottom: 1px solid var(--linha); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: var(--cinza); }
 .carta__compartilhar { display: flex; flex-wrap: wrap; gap: 16px; }
 .carta__compartilhar a, .carta__compartilhar button { color: var(--cinza); font: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
-.carta__imagem { margin-top: 40px; border-radius: var(--raio-m); }
+.carta__imagem { display: block; width: 100%; max-width: 760px; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin: 40px auto 0; border-radius: var(--raio-m); }
 .carta__corpo { margin-top: 40px; font-family: var(--fonte-titulo); font-size: 21px; line-height: 1.7; color: #262b25; }
 .carta__corpo p { margin: 0 0 26px; }
 .carta__corpo h2 { margin: 48px 0 18px; font-weight: 600; font-size: 27px; line-height: 1.25; color: var(--tinta); }

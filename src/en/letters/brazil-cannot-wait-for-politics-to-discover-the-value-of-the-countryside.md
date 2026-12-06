@@ -4,6 +4,7 @@ resumo: "We have the law. But where are the pathways to turn conservation into v
 date: 2026-11-08
 tema: mercado
 chave: o-brasil-nao-pode-esperar-que-a-politica-descubra-o-valor-do-campo
+imagem: o-brasil-nao-pode-esperar-que-a-politica-descubra-o-valor-do-campo
 ---
 
 Brazil has made progress on environmental legislation. Now it needs to turn rules, regulation and legal certainty into real opportunities. And Mato Grosso do Sul cannot just sit and wait.

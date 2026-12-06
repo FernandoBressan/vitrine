@@ -4,6 +4,7 @@ resumo: "Como alinhar estratégia, cultura e impacto para transformar sustentabi
 date: 2025-05-11
 tema: gestao
 chave: lucro-com-proposito-onde-esta-o-ponto-de-equilibrio-parte-2
+imagem: lucro-com-proposito-onde-esta-o-ponto-de-equilibrio-parte-2
 linkedin: "https://www.linkedin.com/pulse/lucro-com-prop%C3%B3sito-onde-est%C3%A1-o-ponto-de-equil%C3%ADbrio-bressan-knsof"
 ---
 

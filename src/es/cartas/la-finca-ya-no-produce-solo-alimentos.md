@@ -4,6 +4,7 @@ resumo: "El próximo salto del agro puede empezar cuando aprendamos a ver todo l
 date: 2026-10-11
 tema: gestao
 chave: a-fazenda-nao-produz-mais-apenas-alimentos
+imagem: a-fazenda-nao-produz-mais-apenas-alimentos
 ---
 
 ¿Cuánto produce una finca?

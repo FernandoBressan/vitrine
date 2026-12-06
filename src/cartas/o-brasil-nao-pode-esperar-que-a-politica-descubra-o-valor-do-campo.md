@@ -4,6 +4,7 @@ resumo: "Temos a lei. Mas onde estão os caminhos para transformar conservação
 date: 2026-11-08
 tema: mercado
 chave: o-brasil-nao-pode-esperar-que-a-politica-descubra-o-valor-do-campo
+imagem: o-brasil-nao-pode-esperar-que-a-politica-descubra-o-valor-do-campo
 linkedin: "https://pt.linkedin.com/pulse/o-brasil-n%C3%A3o-pode-esperar-que-pol%C3%ADtica-descubra-valor-bressan-lp8af"
 ---
 

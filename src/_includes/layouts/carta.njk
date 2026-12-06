@@ -20,7 +20,7 @@ layout: layouts/base.njk
     </div>
   </div>
 
-  {% if imagem %}<img class="carta__imagem" src="{{ imagem }}" alt="{{ imagemAlt or '' }}">{% endif %}
+  {% if imagem %}<img class="carta__imagem" src="/assets/img/cartas/{{ imagem }}-1280.webp" srcset="/assets/img/cartas/{{ imagem }}-720.webp 720w, /assets/img/cartas/{{ imagem }}-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 760px" width="1280" height="720" alt="" fetchpriority="high">{% endif %}
 
   <div class="carta__corpo">
     {{ content | safe }}

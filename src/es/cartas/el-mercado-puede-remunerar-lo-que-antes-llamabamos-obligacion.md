@@ -4,6 +4,7 @@ resumo: "¿Y si conservar mejor también pudiera significar producir valor? ¿Y 
 date: 2026-10-25
 tema: esg
 chave: o-mercado-pode-remunerar-aquilo-que-antes-chamavamos-de-obrigacao
+imagem: o-mercado-pode-remunerar-aquilo-que-antes-chamavamos-de-obrigacao
 ---
 
 Imaginemos dos fincas vecinas. Ambas tienen áreas productivas, recursos naturales, obligaciones ambientales y los desafíos de quien necesita producir y mantener una actividad económicamente viable. En una, el productor invierte en la recuperación de pasturas, la protección del suelo, el manejo eficiente del agua y tecnologías capaces de reducir desperdicios. En la otra, el propietario cumple las exigencias legales, pero no realiza inversiones adicionales significativas. Al final del año, supongamos que ambas venden productos similares, a los mismos precios. La primera puede haber obtenido ganancias productivas, pero parte de los beneficios ambientales que generó quizás no encuentre un reconocimiento económico específico.

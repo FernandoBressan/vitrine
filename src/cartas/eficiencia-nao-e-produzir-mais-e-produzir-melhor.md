@@ -4,6 +4,7 @@ resumo: "Por que a eficiência produtiva se tornou o verdadeiro indicador de sus
 date: 2026-03-08
 tema: pecuaria
 chave: eficiencia-nao-e-produzir-mais-e-produzir-melhor
+imagem: eficiencia-nao-e-produzir-mais-e-produzir-melhor
 linkedin: "https://www.linkedin.com/pulse/efici%C3%AAncia-n%C3%A3o-%C3%A9-produzir-mais-melhor-fernando-vin%C3%ADcius-bressan-uzdsf"
 dataAproximada: true
 ---

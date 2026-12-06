@@ -4,6 +4,7 @@ resumo: "What if conserving better could also mean producing value? What if we h
 date: 2026-10-25
 tema: esg
 chave: o-mercado-pode-remunerar-aquilo-que-antes-chamavamos-de-obrigacao
+imagem: o-mercado-pode-remunerar-aquilo-que-antes-chamavamos-de-obrigacao
 ---
 
 Imagine two neighbouring farms. Both have productive land, natural resources, environmental obligations and the challenges of anyone who needs to produce and keep a business economically viable. On one, the producer invests in pasture recovery, soil protection, efficient water management and technologies that reduce waste. On the other, the owner meets the legal requirements but makes no significant additional investment. At the end of the year, suppose both sell similar products at the same prices. The first may have gained in productivity, but part of the environmental benefits it generated may find no specific economic recognition.

@@ -4,6 +4,7 @@ resumo: "Tem semanas que parecem pancada."
 date: 2025-08-31
 tema: lideranca
 chave: governe-o-que-e-seu-ou-o-que-esta
+imagem: governe-o-que-e-seu-ou-o-que-esta
 linkedin: "https://www.linkedin.com/pulse/governe-o-que-%C3%A9-seu-ou-est%C3%A1-fora-vai-governar-voc%C3%AA-bressan-uv2nf"
 ---
 

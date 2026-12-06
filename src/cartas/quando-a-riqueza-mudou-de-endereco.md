@@ -4,6 +4,7 @@ resumo: "Por que o século XXI pode transformar Mato Grosso do Sul em um dos ter
 date: 2026-07-19
 tema: mercado
 chave: quando-a-riqueza-mudou-de-endereco
+imagem: quando-a-riqueza-mudou-de-endereco
 linkedin: "https://www.linkedin.com/pulse/quando-riqueza-mudou-de-endere%C3%A7o-fernando-vin%C3%ADcius-bressan-e4zdf"
 ---
 

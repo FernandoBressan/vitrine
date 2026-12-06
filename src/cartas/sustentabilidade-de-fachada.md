@@ -4,6 +4,7 @@ resumo: "Descubra como medir o impacto real das suas ações"
 date: 2025-03-30
 tema: esg
 chave: sustentabilidade-de-fachada
+imagem: sustentabilidade-de-fachada
 linkedin: "https://www.linkedin.com/pulse/sustentabilidade-de-fachada-fernando-vin%C3%ADcius-bressan-bxt9f"
 dataAproximada: true
 ---

@@ -4,6 +4,7 @@ resumo: "Sua empresa tem cultura sustentável ou só discursos sustentáveis?"
 date: 2025-05-18
 tema: lideranca
 chave: a-cultura-que-sustenta-ou-sabota-a-estrategia-sustentavel
+imagem: a-cultura-que-sustenta-ou-sabota-a-estrategia-sustentavel
 linkedin: "https://www.linkedin.com/pulse/cultura-que-sustenta-ou-sabota-estrat%C3%A9gia-sustent%C3%A1vel-bressan-cbisf"
 ---
 

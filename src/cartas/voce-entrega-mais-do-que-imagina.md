@@ -4,6 +4,7 @@ resumo: "Sabe aquela história de que o produtor só produz?"
 date: 2025-07-06
 tema: mercado
 chave: voce-entrega-mais-do-que-imagina
+imagem: voce-entrega-mais-do-que-imagina
 linkedin: "https://www.linkedin.com/pulse/voc%C3%AA-entrega-mais-do-que-imagina-fernando-vin%C3%ADcius-bressan-ml6yf"
 ---
 

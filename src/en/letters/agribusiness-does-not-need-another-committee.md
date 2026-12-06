@@ -4,6 +4,7 @@ resumo: "The future of agribusiness will not be defined by how many meetings we 
 date: 2026-11-22
 tema: lideranca
 chave: o-agro-nao-precisa-de-mais-uma-comissao
+imagem: o-agro-nao-precisa-de-mais-uma-comissao
 ---
 
 ## When discussing the future becomes easier than building it

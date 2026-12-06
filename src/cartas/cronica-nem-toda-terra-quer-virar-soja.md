@@ -4,6 +4,7 @@ resumo: "Dizem que o futuro da produtividade está em converter pasto em lavoura
 date: 2025-06-11
 tema: solo
 chave: cronica-nem-toda-terra-quer-virar-soja
+imagem: cronica-nem-toda-terra-quer-virar-soja
 linkedin: "https://www.linkedin.com/pulse/cr%C3%B3nica-nem-toda-terra-quer-virar-soja-fernando-vin%C3%ADcius-bressan-uok6f"
 ---
 

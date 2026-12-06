@@ -4,6 +4,7 @@ resumo: "O futuro do agronegócio não será definido pela quantidade de reuniõ
 date: 2026-11-22
 tema: lideranca
 chave: o-agro-nao-precisa-de-mais-uma-comissao
+imagem: o-agro-nao-precisa-de-mais-uma-comissao
 linkedin: "https://pt.linkedin.com/pulse/o-agro-n%C3%A3o-precisa-de-mais-uma-comiss%C3%A3o-gente-fazendo-bressan-bgp1f"
 ---
 

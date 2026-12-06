@@ -25,7 +25,7 @@ layout: layouts/base.njk
     <article class="semana__destaque">
       <p class="kicker">{{ tx.semana.kicker }}</p>
       {% if recente.data.imagem %}
-      <img class="semana__foto" src="{{ recente.data.imagem }}" alt="{{ recente.data.imagemAlt or '' }}">
+      <a href="{{ recente.url }}" tabindex="-1" aria-hidden="true"><img class="semana__foto" src="/assets/img/cartas/{{ recente.data.imagem }}-1280.webp" srcset="/assets/img/cartas/{{ recente.data.imagem }}-720.webp 720w, /assets/img/cartas/{{ recente.data.imagem }}-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 780px" width="1280" height="720" alt="" loading="lazy"></a>
       {% endif %}
       <p class="meta">{{ recente.date | dataLonga(lang) }} · {{ tx.temas[recente.data.tema].nome }} · {{ recente.content | minutosLeitura }} {{ tx.semana.min }}</p>
       <h2 class="titulo-serif semana__titulo"><a href="{{ recente.url }}">{{ recente.data.title }}</a></h2>

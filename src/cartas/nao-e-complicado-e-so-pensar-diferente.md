@@ -4,6 +4,7 @@ resumo: "Sustentabilidade começa na forma de enxergar, não na burocracia."
 date: 2026-02-01
 tema: esg
 chave: nao-e-complicado-e-so-pensar-diferente
+imagem: nao-e-complicado-e-so-pensar-diferente
 linkedin: "https://www.linkedin.com/pulse/n%C3%A3o-%C3%A9-complicado-s%C3%B3-pensar-diferente-fernando-vin%C3%ADcius-bressan-4vprf"
 ---
 

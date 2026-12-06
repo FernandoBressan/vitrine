@@ -4,6 +4,7 @@ resumo: "Nem Toda Terra Quer Virar Soja"
 date: 2025-06-15
 tema: pecuaria
 chave: por-que-recuperar-pastagens-como-lavouras-de-carne-pode
+imagem: por-que-recuperar-pastagens-como-lavouras-de-carne-pode
 linkedin: "https://www.linkedin.com/pulse/por-que-recuperar-pastagens-como-lavouras-de-carne-pode-bressan-t3cyf"
 ---
 

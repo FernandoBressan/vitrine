@@ -4,6 +4,7 @@ resumo: "Ya hablamos del potencial, la ciencia, el carbono, los mercados y la le
 date: 2026-11-15
 tema: lideranca
 chave: a-4a-safra-quem-esta-disposto-a-construir
+imagem: a-4a-safra-quem-esta-disposto-a-construir
 ---
 
 ## Después de tantas discusiones, ¿qué estamos haciendo?

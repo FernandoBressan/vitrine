@@ -4,6 +4,7 @@ resumo: "ESG foi a porta de entrada. GSE é o caminho completo — também para 
 date: 2025-05-25
 tema: esg
 chave: do-esg-ao-gse-no-agronegocio-a-jornada-que
+imagem: do-esg-ao-gse-no-agronegocio-a-jornada-que
 linkedin: "https://www.linkedin.com/pulse/do-esg-ao-gse-agroneg%C3%B3cio-jornada-que-o-campo-tamb%C3%A9m-precisa-bressan-8wdof"
 ---
 

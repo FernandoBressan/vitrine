@@ -4,6 +4,7 @@ resumo: "A vantagem que o Brasil ainda não aprendeu a contabilizar."
 date: 2026-10-05
 tema: solo
 chave: a-4a-safra
+imagem: a-4a-safra
 linkedin: "https://pt.linkedin.com/pulse/4%C2%AA-safra-fernando-vin%C3%ADcius-bressan-cvs9f"
 ---
 

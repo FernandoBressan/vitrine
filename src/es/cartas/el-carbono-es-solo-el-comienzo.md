@@ -4,6 +4,7 @@ resumo: "Si empezamos a reconocer el valor ambiental de la producción, ¿por qu
 date: 2026-10-18
 tema: esg
 chave: o-carbono-e-so-o-comeco
+imagem: o-carbono-e-so-o-comeco
 ---
 
 ## La primera riqueza que aprendimos a medir

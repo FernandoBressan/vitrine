@@ -4,6 +4,7 @@ resumo: "E se conservar melhor puder também significar produzir valor? E se est
 date: 2026-10-25
 tema: esg
 chave: o-mercado-pode-remunerar-aquilo-que-antes-chamavamos-de-obrigacao
+imagem: o-mercado-pode-remunerar-aquilo-que-antes-chamavamos-de-obrigacao
 linkedin: "https://pt.linkedin.com/pulse/o-mercado-pode-remunerar-aquilo-que-antes-cham%C3%A1vamos-de-bressan-klplf"
 ---
 

@@ -4,6 +4,7 @@ resumo: "Por que a nova economia não busca apenas recursos naturais, mas ecossi
 date: 2026-07-26
 tema: esg
 chave: o-territorio-que-o-mundo-comecou-a-procurar-e
+imagem: o-territorio-que-o-mundo-comecou-a-procurar-e
 linkedin: "https://www.linkedin.com/pulse/o-territ%C3%B3rio-que-mundo-come%C3%A7ou-procurar-e-se-esse-j%C3%A1-bressan-tio2f"
 ---
 

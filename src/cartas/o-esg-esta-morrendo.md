@@ -5,6 +5,7 @@ date: 2025-02-09
 tema: esg
 numero: "1"
 chave: o-esg-esta-morrendo
+imagem: o-esg-esta-morrendo
 linkedin: "https://www.linkedin.com/pulse/o-esg-est%C3%A1-morrendo-fernando-vin%C3%ADcius-bressan-oyvof"
 ---
 

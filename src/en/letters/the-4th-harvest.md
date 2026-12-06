@@ -4,6 +4,7 @@ resumo: "The advantage Brazil has not yet learned to account for."
 date: 2026-10-05
 tema: solo
 chave: a-4a-safra
+imagem: a-4a-safra
 ---
 
 There is something curious about the way Brazil learned to see its own wealth. We can follow almost daily how many tonnes of soy we will harvest, how big the second maize crop will be, how much beef, sugar, ethanol or pulp we will produce. We turned hectares, tonnes, arrobas and bags into a kind of national language. We know when the rain came late, when productivity rose, when a harvest will break records and when our exports beat expectations. We built an extraordinary ability to measure what we productively take from the land. But perhaps we are entering a time when a growing share of a territory's value will lie precisely in what we have not yet fully learned to measure, recognise and turn into prosperity.

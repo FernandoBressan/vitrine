@@ -4,6 +4,7 @@ resumo: "O conhecimento, as pessoas e a capacidade de transformar potencial em f
 date: 2026-08-09
 tema: lideranca
 chave: o-ativo-mais-valioso-nunca-foi-a-terra
+imagem: o-ativo-mais-valioso-nunca-foi-a-terra
 linkedin: "https://www.linkedin.com/pulse/o-ativo-mais-valioso-nunca-foi-terra-fernando-vin%C3%ADcius-bressan-kuiof"
 ---
 

@@ -4,6 +4,7 @@ resumo: "O próximo salto do agro pode começar quando aprendermos a enxergar tu
 date: 2026-10-11
 tema: gestao
 chave: a-fazenda-nao-produz-mais-apenas-alimentos
+imagem: a-fazenda-nao-produz-mais-apenas-alimentos
 linkedin: "https://pt.linkedin.com/pulse/fazenda-n%C3%A3o-produz-mais-apenas-alimentos-fernando-vin%C3%ADcius-bressan-q6quf"
 ---
 

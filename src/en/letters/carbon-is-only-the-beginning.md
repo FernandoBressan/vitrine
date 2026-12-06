@@ -4,6 +4,7 @@ resumo: "If we are starting to recognise the environmental value of production, 
 date: 2026-10-18
 tema: esg
 chave: o-carbono-e-so-o-comeco
+imagem: o-carbono-e-so-o-comeco
 ---
 
 ## The first kind of wealth we learned to measure

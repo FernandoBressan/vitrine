@@ -4,6 +4,7 @@ resumo: "Quando a engenharia se afasta da realidade"
 date: 2026-01-25
 tema: pecuaria
 chave: a-pecuaria-como-sistema-de-engenharia-e-nao-como
+imagem: a-pecuaria-como-sistema-de-engenharia-e-nao-como
 linkedin: "https://www.linkedin.com/pulse/pecu%C3%A1ria-como-sistema-de-engenharia-e-n%C3%A3o-exce%C3%A7%C3%A3o-bressan-6fbmf"
 ---
 

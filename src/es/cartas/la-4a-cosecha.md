@@ -4,6 +4,7 @@ resumo: "La ventaja que Brasil todavía no aprendió a contabilizar."
 date: 2026-10-05
 tema: solo
 chave: a-4a-safra
+imagem: a-4a-safra
 ---
 
 Hay algo curioso en la manera en que Brasil aprendió a ver su propia riqueza. Somos capaces de seguir casi a diario cuántas toneladas de soja cosecharemos, de qué tamaño será la segunda cosecha de maíz, cuánto produciremos de carne, azúcar, etanol o celulosa. Convertimos hectáreas, toneladas, arrobas y bolsas en una especie de lenguaje nacional. Sabemos cuándo se atrasó la lluvia, cuándo aumentó la productividad, cuándo una cosecha será récord y cuándo nuestras exportaciones superaron las expectativas. Construimos una capacidad extraordinaria de medir lo que extraemos productivamente de la tierra. Pero quizás estemos entrando en una época en la que una parte creciente del valor de un territorio estará justamente en lo que todavía no aprendimos del todo a medir, reconocer y convertir en prosperidad.

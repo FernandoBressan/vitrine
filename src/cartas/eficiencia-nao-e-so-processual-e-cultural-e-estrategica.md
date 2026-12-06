@@ -4,6 +4,7 @@ resumo: "Sua empresa mede eficiência apenas em planilhas ou também na forma co
 date: 2025-06-01
 tema: lideranca
 chave: eficiencia-nao-e-so-processual-e-cultural-e-estrategica
+imagem: eficiencia-nao-e-so-processual-e-cultural-e-estrategica
 linkedin: "https://www.linkedin.com/pulse/efici%C3%AAncia-n%C3%A3o-%C3%A9-s%C3%B3-processual-cultural-e-estrat%C3%A9gica-bressan-wttkf"
 ---
 

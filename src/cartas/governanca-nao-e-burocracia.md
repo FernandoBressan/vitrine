@@ -4,6 +4,7 @@ resumo: "Como transformar compliance em vantagem competitiva"
 date: 2025-03-09
 tema: gestao
 chave: governanca-nao-e-burocracia
+imagem: governanca-nao-e-burocracia
 linkedin: "https://www.linkedin.com/pulse/governan%C3%A7a-n%C3%A3o-%C3%A9-burocracia-fernando-vin%C3%ADcius-bressan-wg9sf"
 dataAproximada: true
 ---

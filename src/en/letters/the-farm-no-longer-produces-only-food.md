@@ -4,6 +4,7 @@ resumo: "The next leap in agribusiness may begin when we learn to see everything
 date: 2026-10-11
 tema: gestao
 chave: a-fazenda-nao-produz-mais-apenas-alimentos
+imagem: a-fazenda-nao-produz-mais-apenas-alimentos
 ---
 
 How much does a farm produce?

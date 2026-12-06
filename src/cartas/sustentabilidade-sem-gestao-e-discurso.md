@@ -4,6 +4,7 @@ resumo: "A organização da propriedade rural como pré-condição para competit
 date: 2026-02-22
 tema: gestao
 chave: sustentabilidade-sem-gestao-e-discurso
+imagem: sustentabilidade-sem-gestao-e-discurso
 linkedin: "https://www.linkedin.com/pulse/sustentabilidade-sem-gest%C3%A3o-%C3%A9-discurso-fernando-vin%C3%ADcius-bressan-1ln9f"
 dataAproximada: true
 ---

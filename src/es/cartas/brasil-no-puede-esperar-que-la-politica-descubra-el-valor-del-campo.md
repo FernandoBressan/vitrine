@@ -4,6 +4,7 @@ resumo: "Tenemos la ley. Pero ¿dónde están los caminos para convertir la cons
 date: 2026-11-08
 tema: mercado
 chave: o-brasil-nao-pode-esperar-que-a-politica-descubra-o-valor-do-campo
+imagem: o-brasil-nao-pode-esperar-que-a-politica-descubra-o-valor-do-campo
 ---
 
 Brasil avanzó en la legislación ambiental. Ahora necesita convertir normas, reglamentación y seguridad jurídica en oportunidades reales. Y Mato Grosso do Sul no puede quedarse solo esperando.

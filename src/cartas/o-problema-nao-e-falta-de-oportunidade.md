@@ -4,6 +4,7 @@ resumo: "Se Mato Grosso do Sul tem território, produção, investimentos e merc
 date: 2026-08-16
 tema: mercado
 chave: o-problema-nao-e-falta-de-oportunidade
+imagem: o-problema-nao-e-falta-de-oportunidade
 linkedin: "https://www.linkedin.com/pulse/o-problema-n%C3%A3o-%C3%A9-falta-de-oportunidade-fernando-vin%C3%ADcius-bressan-1utff"
 ---
 

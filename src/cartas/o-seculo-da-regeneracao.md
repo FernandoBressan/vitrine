@@ -4,6 +4,7 @@ resumo: "Por que a próxima revolução econômica não será construída sobre 
 date: 2026-08-02
 tema: solo
 chave: o-seculo-da-regeneracao
+imagem: o-seculo-da-regeneracao
 linkedin: "https://www.linkedin.com/pulse/o-s%C3%A9culo-da-regenera%C3%A7%C3%A3o-fernando-vin%C3%ADcius-bressan-fj9bf"
 ---
 

@@ -5,6 +5,7 @@ date: 2025-04-20
 tema: gestao
 numero: "11"
 chave: o-custo-invisivel-de-nao-mudar
+imagem: o-custo-invisivel-de-nao-mudar
 linkedin: "https://www.linkedin.com/pulse/artigo11-o-custo-invis%C3%ADvel-de-n%C3%A3o-mudar-fernando-vin%C3%ADcius-bressan-dlgif"
 ---
 

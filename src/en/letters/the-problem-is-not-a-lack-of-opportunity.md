@@ -4,6 +4,7 @@ resumo: "If Mato Grosso do Sul has territory, production, investment and markets
 date: 2026-08-16
 tema: mercado
 chave: o-problema-nao-e-falta-de-oportunidade
+imagem: o-problema-nao-e-falta-de-oportunidade
 ---
 
 There is a question that has started to bother me after everything we have written in the last few Letters. And it may be more important than all the questions we have asked so far. Having looked at the transformation of the world economy, understood the shift in the value of territories, recognised Mato Grosso do Sul's strategic position, discussed regeneration as one of the great agendas of the 21st century and, finally, realised that no territory is transformed without people able to turn knowledge into reality, we inevitably arrive at a more uncomfortable question: if Mato Grosso do Sul has so many conditions to occupy a far more relevant position in Brazil and the world, why is there still such a large gap between what we are and what we could be?

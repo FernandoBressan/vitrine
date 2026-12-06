@@ -4,6 +4,7 @@ resumo: "O segredo para empresas que querem durar décadas"
 date: 2025-02-23
 tema: esg
 chave: o-que-ninguem-te-disse-sobre-sustentabilidade
+imagem: o-que-ninguem-te-disse-sobre-sustentabilidade
 linkedin: "https://www.linkedin.com/pulse/o-que-ningu%C3%A9m-te-disse-sobre-sustentabilidade-bressan-cagmf"
 ---
 

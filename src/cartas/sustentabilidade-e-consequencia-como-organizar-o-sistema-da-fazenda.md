@@ -4,6 +4,7 @@ resumo: "Da premissa à prática: organizando o sistema produtivo"
 date: 2026-03-01
 tema: gestao
 chave: sustentabilidade-e-consequencia-como-organizar-o-sistema-da-fazenda
+imagem: sustentabilidade-e-consequencia-como-organizar-o-sistema-da-fazenda
 linkedin: "https://www.linkedin.com/pulse/sustentabilidade-%C3%A9-consequ%C3%AAncia-como-organizar-o-sistema-bressan-fb07f"
 dataAproximada: true
 ---

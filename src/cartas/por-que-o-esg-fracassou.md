@@ -4,6 +4,7 @@ resumo: "A verdade por trás dos desafios e a solução que ninguém te contou"
 date: 2025-02-16
 tema: esg
 chave: por-que-o-esg-fracassou
+imagem: por-que-o-esg-fracassou
 linkedin: "https://www.linkedin.com/pulse/por-que-o-esg-fracassou-fernando-vin%C3%ADcius-bressan-bvdaf"
 ---
 

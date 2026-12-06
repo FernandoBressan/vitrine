@@ -4,6 +4,7 @@ resumo: "Já discutimos o potencial, a ciência, o carbono, os mercados e a legi
 date: 2026-11-15
 tema: lideranca
 chave: a-4a-safra-quem-esta-disposto-a-construir
+imagem: a-4a-safra-quem-esta-disposto-a-construir
 linkedin: "https://pt.linkedin.com/pulse/4%C2%AA-safra-quem-est%C3%A1-disposto-construir-fernando-vin%C3%ADcius-bressan-0wmef"
 ---
 

@@ -4,6 +4,7 @@ resumo: "Por que a reputação do agro e dos negócios depende de uma transforma
 date: 2025-04-27
 tema: lideranca
 chave: a-cultura-que-sabota-a-sustentabilidade-e-o-custo
+imagem: a-cultura-que-sabota-a-sustentabilidade-e-o-custo
 linkedin: "https://www.linkedin.com/pulse/cultura-que-sabota-sustentabilidade-e-o-custo-de-sem-bressan-wchhf"
 ---
 

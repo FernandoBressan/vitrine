@@ -4,6 +4,7 @@ resumo: "Se estamos começando a reconhecer o valor ambiental da produção, por
 date: 2026-10-18
 tema: esg
 chave: o-carbono-e-so-o-comeco
+imagem: o-carbono-e-so-o-comeco
 linkedin: "https://pt.linkedin.com/pulse/o-carbono-%C3%A9-s%C3%B3-come%C3%A7o-fernando-vin%C3%ADcius-bressan-ezfbf"
 ---
 
