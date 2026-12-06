@@ -24,11 +24,9 @@ A Governança Ética se expressa por decisões com clareza, cultura viva, lidera
 
 Essa estrutura permite uma organização operar com clareza, foco e coerência, sem sacrificar sua viabilidade econômica. Pelo contrário: ela transforma a sustentabilidade em ativo competitivo.
 
-Casos concretos: quando lucro e impacto andam juntos
+## Casos concretos: quando lucro e impacto andam juntos
 
 Vamos sair do campo das ideias e ir para a prática. A GSE não é teoria de PowerPoint — é lógica aplicada. Veja alguns exemplos:
-
-Uma fazenda de ciclo completo com ILPF Ao integrar lavoura, pecuária e floresta, essa propriedade aumentou o ganho de peso por hectare, melhorou a qualidade do solo, sequestrou carbono e diversificou sua fonte de renda. Resultado: aumento de produtividade e elegibilidade para mercados de crédito de carbono e selos verdes. Lucro com intenção. Uma agroindústria com rastreabilidade digital Ao implementar sensores e blockchain em sua linha de produção, reduziu perdas, otimizou processos, aumentou a transparência com o consumidor e fortaleceu sua reputação junto ao varejo. Governança + eficiência + impacto reputacional. Uma cooperativa que desenvolveu cultura organizacional com base na Ethos Investiu em formação de lideranças alinhadas ao propósito, criou códigos vivos de cultura e implantou metas de impacto social vinculadas aos resultados financeiros. Resultado: engajamento real das equipes, inovação e menor rotatividade de talentos.
 
 1. Uma fazenda de ciclo completo com ILPF Ao integrar lavoura, pecuária e floresta, essa propriedade aumentou o ganho de peso por hectare, melhorou a qualidade do solo, sequestrou carbono e diversificou sua fonte de renda. Resultado: aumento de produtividade e elegibilidade para mercados de crédito de carbono e selos verdes. Lucro com intenção.
 
@@ -38,7 +36,7 @@ Uma fazenda de ciclo completo com ILPF Ao integrar lavoura, pecuária e floresta
 
 Não são exceções. São sinais. O ponto de equilíbrio entre lucro e propósito está na gestão que sabe o que está fazendo.
 
-O papel da Metodologia Ethos: unir identidade, prática e performance
+## O papel da Metodologia Ethos: unir identidade, prática e performance
 
 A GSE encontra sua expressão mais refinada quando aplicada junto à Metodologia Ethos, que estrutura a gestão sustentável com base em três eixos vivos: Propósito, Prática e Performance.
 
@@ -62,7 +60,7 @@ A liderança viva é aquela que gera resultado sem se desconectar do impacto que
 
 E isso exige coragem. Exige parar de terceirizar a sustentabilidade para o RH ou para um comitê ESG. Exige colocá-la no centro da estratégia, como um vetor de diferenciação.
 
-A nova fronteira da competitividade
+## A nova fronteira da competitividade
 
 No fim das contas, o que diferencia as empresas que vão prosperar nos próximos anos não será apenas o que elas vendem, mas o que elas representam.
 

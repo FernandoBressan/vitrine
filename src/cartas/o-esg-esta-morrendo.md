@@ -13,11 +13,9 @@ Nos últimos anos, o ESG (Ambiental, Social e Governança) se consolidou como um
 
 Diante desse cenário, surge a Gestão Sustentável Eficiente (GSE), um novo conceito que propõe integrar sustentabilidade à eficiência operacional e financeira. Mas, afinal, por que o ESG está perdendo força? E como a GSE pode transformar o futuro dos negócios sustentáveis? Vamos explorar isso agora.
 
-Os desafios que comprometem o ESG
+## Os desafios que comprometem o ESG
 
 Apesar de seu crescimento global, o ESG enfrenta problemas que minam sua credibilidade e eficiência:
-
-Greenwashing e práticas superficiais: muitas empresas adotam discursos sustentáveis sem implementar mudanças estruturais reais. Falta de métricas claras: a ausência de padronização dificulta a comparação entre empresas e setores, gerando dúvidas sobre a eficácia das ações ESG. Baixo retorno financeiro direto: muitas organizações ainda enxergam o ESG como um custo adicional, sem impacto imediato na lucratividade. Crise de confiança dos investidores: a queda de investimentos ESG e a falta de transparência nos fundos sustentáveis geram incerteza no mercado.
 
 - Greenwashing e práticas superficiais: muitas empresas adotam discursos sustentáveis sem implementar mudanças estruturais reais.
 
@@ -29,7 +27,7 @@ Greenwashing e práticas superficiais: muitas empresas adotam discursos sustent�
 
 Essas fragilidades deixam evidente a necessidade de um novo modelo que vá além do ESG tradicional e traga a sustentabilidade para o centro da eficiência empresarial.
 
-GSE: A evolução do ESG
+## GSE: A evolução do ESG
 
 A Gestão Sustentável Eficiente (GSE) surge como um modelo inovador que une sustentabilidade e eficiência empresarial para garantir que as empresas prosperem de forma responsável e financeiramente sustentável. Diferente do ESG convencional, a GSE se baseia em quatro pilares fundamentais:
 
@@ -45,7 +43,7 @@ A Gestão Sustentável Eficiente (GSE) surge como um modelo inovador que une sus
 
 Com essa abordagem, a GSE atende às exigências do mercado por transparência e métricas claras, tornando a sustentabilidade um fator estratégico para o crescimento empresarial.
 
-O futuro da sustentabilidade nos negócios
+## O futuro da sustentabilidade nos negócios
 
 O ESG pode não estar morrendo completamente, mas é evidente que precisa evoluir. A Gestão Sustentável Eficiente surge como essa evolução, oferecendo um caminho estruturado para empresas que desejam alinhar sustentabilidade, eficiência e crescimento econômico.
 

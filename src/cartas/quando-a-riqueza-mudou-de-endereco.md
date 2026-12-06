@@ -52,8 +52,6 @@ Onde produzir custa menos?
 
 Hoje, outras perguntas ocupam esse espaço:
 
-Quem produzirá alimentos para quase dez bilhões de pessoas? Quem garantirá segurança hídrica? Quem fornecerá biomassa para substituir matérias-primas fósseis? Quem produzirá energia renovável em escala? Quem conseguirá reduzir emissões sem comprometer produtividade? Quem reunirá estabilidade institucional, logística, ciência e capacidade produtiva para responder a todas essas demandas simultaneamente?
-
 - Quem produzirá alimentos para quase dez bilhões de pessoas?
 
 - Quem garantirá segurança hídrica?
@@ -71,8 +69,6 @@ Observe a profundidade dessa mudança, não estamos discutindo apenas novas tecn
 ## II. O fim da economia da extração
 
 Durante aproximadamente duzentos anos, a economia mundial foi construída sobre uma lógica relativamente simples.
-
-Extrair. Transformar. Consumir. Descartar.
 
 - Extrair.
 

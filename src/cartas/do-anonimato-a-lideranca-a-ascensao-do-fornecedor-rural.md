@@ -32,15 +32,13 @@ Hoje, o fornecedor rural deixou de ser um elo secundário e virou peça-chave da
 
 O futuro da pecuária e da agricultura é sustentável. E começa hoje, com cada escolha que fazemos.
 
-Da vantagem competitiva à seleção natural no agro
+## Da vantagem competitiva à seleção natural no agro
 
 Agora que entendemos que o fornecedor rural é protagonista, vem o próximo capítulo: O jogo ficou mais difícil. E só vai ficar mais difícil.
 
 Porque a régua subiu. E não é o governo, nem o banco, nem o frigorífico que estão “pegando no pé”. É o mercado inteiro se protegendo e selecionando quem fica e quem sai.
 
 Quer um exemplo? O comprador não está mais perguntando “quanto custa a sua arroba?”. Ele está perguntando:
-
-De onde veio esse boi? Qual a origem do milho da sua ração? O que você faz com as embalagens de defensivo? Qual é o seu manejo para evitar degradação de pasto?
 
 - De onde veio esse boi?
 

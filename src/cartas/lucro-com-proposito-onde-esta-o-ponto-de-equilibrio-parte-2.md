@@ -34,8 +34,6 @@ No centro dessa lógica, está a cultura. Porque não existe estratégia vencedo
 
 A GSE traduz esse modo de existir em três pilares:
 
-Governança ética, com liderança consciente, decisões com clareza, códigos vivos e cultura coerente; Eficiência produtiva, com processos otimizados, gestão baseada em dados e rentabilidade conectada ao propósito; Impacto positivo, com indicadores reais de transformação social e ambiental, integrados à lógica do negócio.
-
 - Governança ética, com liderança consciente, decisões com clareza, códigos vivos e cultura coerente;
 
 - Eficiência produtiva, com processos otimizados, gestão baseada em dados e rentabilidade conectada ao propósito;

@@ -34,8 +34,6 @@ Observe um mapa da América do Sul mas não olhe para as fronteiras e esqueça p
 
 Observe os fluxos:
 
-Fluxos de alimentos. Fluxos de energia. Fluxos de investimentos. Fluxos logísticos. Fluxos de conhecimento.
-
 - Fluxos de alimentos.
 
 - Fluxos de energia.
@@ -46,7 +44,7 @@ Fluxos de alimentos. Fluxos de energia. Fluxos de investimentos. Fluxos logísti
 
 - Fluxos de conhecimento.
 
-Perceba como Mato Grosso do Sul ocupa uma posição singular
+## Perceba como Mato Grosso do Sul ocupa uma posição singular
 
 Localizado no centro do continente, o estado conecta o Brasil aos mercados do Cone Sul e ganha nova relevância com a consolidação da Rota Bioceânica, um corredor que aproxima a produção regional dos portos do Pacífico e encurta caminhos para os mercados asiáticos.
 
@@ -68,8 +66,6 @@ Uma das maiores concentrações de florestas plantadas do planeta, responsável 
 
 Com ajuda de:
 
-Universidades. Centros de pesquisa. Empresas de tecnologia. Profissionais altamente especializados.
-
 - Universidades.
 
 - Centros de pesquisa.
@@ -87,8 +83,6 @@ Existe uma diferença enorme entre possuir recursos naturais e possuir um sistem
 Recursos podem ser encontrados em muitos lugares, mas sistemas são construídos.
 
 Quando:
-
-Quando uma lavoura conversa com a pecuária. Quando a pecuária conversa com a floresta. Quando a floresta abastece a indústria. Quando a indústria impulsiona a inovação. Quando a inovação retorna ao campo na forma de genética, agricultura de precisão, inteligência artificial, biotecnologia e novos modelos de gestão.
 
 - Quando uma lavoura conversa com a pecuária.
 
@@ -117,8 +111,6 @@ Mas a capacidade de integrar tudo isso em um único sistema produtivo e essa int
 Durante muito tempo, medir produtividade era relativamente simples. Produzia-se mais logo, era melhor, mas hoje essa lógica tornou-se insuficiente. A produtividade do século XXI será medida pela capacidade de produzir mais valor utilizando menos recursos.
 
 Medidas como:
-
-Menos água por tonelada. Menos emissões por hectare. Mais carbono armazenado. Mais energia renovável. Mais rastreabilidade. Mais inteligência incorporada ao processo produtivo. Mais integração entre setores.
 
 - Menos água por tonelada.
 
@@ -166,7 +158,7 @@ Talvez a verdadeira transformação que ainda nos falta não seja econômica, ne
 
 > Precisamos mudar a narrativa. Porque nenhum território ocupa posição de liderança apenas por aquilo que produz. Os grandes territórios da História tornam-se referências pela história que sabem contar sobre si mesmos. E talvez tenha chegado a hora de Mato Grosso do Sul começar a contar a sua.
 
-Um último pensamento
+## Um último pensamento
 
 Ao longo desta edição, procurei defender uma ideia simples: a nova economia não procura apenas recursos naturais. Ela procura territórios capazes de integrar conhecimento, produção, inovação e capacidade de adaptação.
 

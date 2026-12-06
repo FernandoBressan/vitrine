@@ -16,7 +16,7 @@ Essa ideia, vendida como solução técnica e ambiental, muitas vezes ignora uma
 
 Sim, lavouras. Porque uma pastagem bem manejada, tecnificada, nutrida e respeitada, é tão produtiva e sofisticada quanto qualquer área de soja. E mais: pode ser mais resiliente, mais rentável e mais regenerativa.
 
-A oportunidade que poucos estão vendo
+## A oportunidade que poucos estão vendo
 
 O Decreto nº 11.815/2023, que criou o Programa Nacional de Conversão de Pastagens Degradadas, não determina que essas áreas virem lavouras de grãos. O texto é claro: a conversão pode ocorrer para qualquer sistema agropecuário ou florestal sustentável. Isso inclui, evidentemente, a intensificação pecuária e a recuperação produtiva das pastagens.
 
@@ -24,7 +24,7 @@ Ainda assim, o senso comum do mercado segue promovendo uma dicotomia: pasto ruim
 
 Em muitas regiões, recuperar o pasto, fortalecer a base forrageira, integrar com sistemas silvipastoris ou lavouras sazonais pode oferecer melhor margem, menor risco e maior resiliência ambiental.
 
-O pasto como lavoura: visão estratégica
+## O pasto como lavoura: visão estratégica
 
 Quando aplicamos a Metodologia GSE que organiza a sustentabilidade com foco em governança ética, eficiência produtiva e impacto positivo fica claro que o problema não está no uso da terra, mas na forma como a usamos.
 
@@ -38,8 +38,6 @@ Existe um mito persistente de que a pecuária é ineficiente, arcaica, predatór
 
 Veja só:
 
-Pastagens bem manejadas podem superar 20 arrobas/ha/ano; Sistemas integrados podem fixar mais carbono no solo do que lavouras convencionais; O retorno econômico por hectare pode ser maior em áreas com menor risco climático e menor investimento inicial; A permanência da família no campo e a geração de empregos locais são significativamente maiores em sistemas pecuários bem conduzidos.
-
 - Pastagens bem manejadas podem superar 20 arrobas/ha/ano;
 
 - Sistemas integrados podem fixar mais carbono no solo do que lavouras convencionais;
@@ -50,7 +48,7 @@ Pastagens bem manejadas podem superar 20 arrobas/ha/ano; Sistemas integrados pod
 
 E mais: há demanda crescente por carne de baixo carbono, rastreada, regenerativa. O mercado já não busca apenas volume, mas valor.
 
-Nem todo hectare precisa mudar de vocação
+## Nem todo hectare precisa mudar de vocação
 
 Transformar tudo em soja é uma ideia linear num mundo que exige soluções circulares. A verdadeira estratégia está na adequação — não na padronização.
 

@@ -32,8 +32,6 @@ Essa percepção não surgiu por acaso. Ela foi construída ao longo do tempo po
 
 Entre os principais fatores, destacam-se:
 
-excesso de relatórios que não orientam a tomada de decisão; exigências mal explicadas, tratadas como fim e não como meio; métricas isoladas, sem relação com desempenho produtivo; discursos que falam mais com auditor do que com produtor.
-
 - excesso de relatórios que não orientam a tomada de decisão;
 
 - exigências mal explicadas, tratadas como fim e não como meio;
@@ -61,8 +59,6 @@ Não.
 Você não precisa ser sustentável como rótulo. Você precisa ser eficiente, resiliente e competitivo ao longo do tempo.
 
 Na prática, o produtor precisa:
-
-produzir melhor com os recursos disponíveis; reduzir riscos produtivos, climáticos e regulatórios; aumentar eficiência técnica e econômica; garantir longevidade do sistema produtivo; manter acesso a mercado, crédito e capital.
 
 - produzir melhor com os recursos disponíveis;
 
@@ -92,8 +88,6 @@ O que complica é tentar fazer sustentabilidade sem gestão.
 
 Isso se manifesta de várias formas:
 
-medir emissões sem compreender os gargalos produtivos; discutir carbono sem domínio de manejo e fluxo de nutrientes; implantar ações pontuais, desconectadas de uma estratégia maior; acumular indicadores sem critério claro de prioridade ou uso.
-
 - medir emissões sem compreender os gargalos produtivos;
 
 - discutir carbono sem domínio de manejo e fluxo de nutrientes;
@@ -116,8 +110,6 @@ O problema é que decisões sustentáveis não começam na ação. Elas começam
 
 Antes de qualquer ação, existem perguntas fundamentais:
 
-Onde meu sistema é menos eficiente do que poderia ser? Quais riscos operacionais, ambientais ou econômicos carrego hoje? O que, se não for ajustado, compromete minha competitividade no médio prazo? Onde pequenos ajustes geram ganhos técnicos, econômicos e ambientais relevantes?
-
 - Onde meu sistema é menos eficiente do que poderia ser?
 
 - Quais riscos operacionais, ambientais ou econômicos carrego hoje?
@@ -128,7 +120,7 @@ Onde meu sistema é menos eficiente do que poderia ser? Quais riscos operacionai
 
 Quando essas perguntas são respondidas com clareza, o plano de ação deixa de ser complexo. Ele se torna consequência lógica.
 
-O papel do diagnóstico: clareza, não julgamento
+## O papel do diagnóstico: clareza, não julgamento
 
 Aqui entra um ponto sensível: o diagnóstico.
 
@@ -139,8 +131,6 @@ Ele existe para organizar a realidade do sistema produtivo.
 Diagnóstico é mapa. Não é sentença.
 
 Ele permite identificar:
-
-onde o sistema está hoje; quais são os pontos fortes já consolidados; onde estão os gargalos críticos; e onde faz sentido agir primeiro.
 
 - onde o sistema está hoje;
 
@@ -160,8 +150,6 @@ Plano de ação não é lista de tarefas. É hierarquização de decisões.
 
 Um plano bem estruturado responde, de forma objetiva, a quatro perguntas essenciais:
 
-O que realmente importa agora? O que pode esperar sem gerar risco? O que traz retorno técnico, econômico e ambiental ao mesmo tempo? O que simplesmente não faz sentido para este sistema específico?
-
 1. O que realmente importa agora?
 
 1. O que pode esperar sem gerar risco?
@@ -174,7 +162,7 @@ Quando essas respostas estão claras, o produtor deixa de correr atrás de tudo.
 
 Menos dispersão. Mais coerência. Mais eficiência decisória.
 
-Sustentabilidade aplicada é eficiência disfarçada
+## Sustentabilidade aplicada é eficiência disfarçada
 
 Aqui vai uma provocação necessária:
 
@@ -196,8 +184,6 @@ Mudar a forma de pensar exige abandonar hábitos, questionar práticas consolida
 
 Mas não mudar gera custo e esse custo costuma ser silencioso:
 
-perda de competitividade; dificuldade crescente de acesso a mercado; maior vulnerabilidade climática; decisões cada vez mais reativas.
-
 - perda de competitividade;
 
 - dificuldade crescente de acesso a mercado;
@@ -211,8 +197,6 @@ Pensar diferente não é fazer tudo novo. É fazer melhor.
 Pensar diferente não significa reinventar a fazenda do zero nem adotar toda nova tendência que surge.
 
 Significa:
-
-olhar com atenção para o que já existe; entender o que funciona; ajustar o que não funciona; estruturar decisões com critério técnico e estratégico.
 
 - olhar com atenção para o que já existe;
 
@@ -239,8 +223,6 @@ O simples não é raso. É o que foi bem pensado.
 Sustentabilidade não precisa ser complicada. Ela precisa ser bem enxergada.
 
 Quando a forma de pensar muda:
-
-o diagnóstico ganha sentido, o plano de ação ganha foco, e a sustentabilidade deixa de ser peso para virar direção.
 
 - o diagnóstico ganha sentido,
 

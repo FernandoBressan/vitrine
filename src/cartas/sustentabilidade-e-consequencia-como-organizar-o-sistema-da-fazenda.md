@@ -27,8 +27,6 @@ Isso implica reconhecer que solo, pastagem, animal, clima e gestão formam um co
 
 Quando essa lógica sistêmica é ignorada, surgem sintomas bastante conhecidos por produtores e técnicos:
 
-pastagens que perdem vigor produtivo ao longo dos anos; aumento progressivo da dependência de insumos externos para manter a produção; ciclos produtivos mais longos, com animais permanecendo mais tempo no sistema; instabilidade produtiva entre anos climáticos distintos; margens econômicas progressivamente mais pressionadas.
-
 - pastagens que perdem vigor produtivo ao longo dos anos;
 
 - aumento progressivo da dependência de insumos externos para manter a produção;
@@ -45,7 +43,7 @@ Não se trata de um problema moral ou ambiental. Trata-se de um problema de enge
 
 A boa notícia é que sistemas produtivos podem ser reorganizados. E o primeiro passo para isso não é investir em novas tecnologias, mas compreender o funcionamento do próprio sistema.
 
-O primeiro passo: enxergar a fazenda como um sistema
+## O primeiro passo: enxergar a fazenda como um sistema
 
 Grande parte das propriedades rurais ainda é gerida de forma fragmentada: o manejo da pastagem é tratado separadamente da gestão do rebanho; o solo é lembrado apenas quando surgem problemas produtivos; e decisões estratégicas são tomadas sem considerar as interações entre os componentes do sistema.
 
@@ -67,8 +65,6 @@ Gestão:
 
 Quando o sistema está bem-organizado, estabelece-se um ciclo virtuoso de funcionamento:
 
-maior vigor e persistência das pastagens; maior produção anual de biomassa forrageira; maior taxa de conversão dessa biomassa em produto animal; redução do tempo de permanência do animal no sistema; aumento da produtividade por área.
-
 - maior vigor e persistência das pastagens;
 
 - maior produção anual de biomassa forrageira;
@@ -85,7 +81,7 @@ Esses efeitos ambientais não surgem por intenção ambiental deliberada.
 
 Eles surgem como consequência direta da eficiência produtiva do sistema.
 
-O segundo passo: compreender os indicadores que revelam o funcionamento do sistema
+## O segundo passo: compreender os indicadores que revelam o funcionamento do sistema
 
 Antes de qualquer investimento em tecnologia ou mudança estrutural, o produtor precisa compreender como seu sistema está funcionando. E isso pode ser revelado por alguns indicadores fundamentais.
 
@@ -113,7 +109,7 @@ Quando a pastagem perde vigor produtivo, todo o sistema passa a operar em condi�
 
 Esses três indicadores, analisados de forma integrada, dizem muito mais sobre sustentabilidade do que qualquer selo ou certificação externa.
 
-O terceiro passo: reorganizar as decisões em torno do sistema
+## O terceiro passo: reorganizar as decisões em torno do sistema
 
 Uma vez compreendido o funcionamento da propriedade, a lógica de tomada de decisão muda profundamente.
 
@@ -127,8 +123,6 @@ Tecnologias deixam de ser vistas como soluções universais e passam a ser avali
 
 Alguns exemplos ilustram bem essa mudança de abordagem:
 
-aprimorar o manejo do pastejo pode gerar ganhos produtivos superiores aos obtidos com aumento de insumos; ajustar a carga animal pode restabelecer o equilíbrio entre oferta e demanda de forragem antes de qualquer processo de intensificação; planejar a oferta de forragem ao longo do ano reduz riscos operacionais e estabiliza o desempenho produtivo.
-
 - aprimorar o manejo do pastejo pode gerar ganhos produtivos superiores aos obtidos com aumento de insumos;
 
 - ajustar a carga animal pode restabelecer o equilíbrio entre oferta e demanda de forragem antes de qualquer processo de intensificação;
@@ -137,11 +131,9 @@ aprimorar o manejo do pastejo pode gerar ganhos produtivos superiores aos obtido
 
 Quando decisões passam a ser tomadas com base na lógica do sistema, tecnologias deixam de representar apostas e passam a desempenhar o papel que realmente deveriam ter: instrumentos para melhorar o funcionamento do sistema produtivo.
 
-O papel da sustentabilidade nesse processo
+## O papel da sustentabilidade nesse processo
 
 À medida que o sistema produtivo se torna mais organizado e eficiente, uma série de efeitos passa a ocorrer naturalmente:
-
-maior cobertura e proteção do solo; maior produção e renovação de biomassa vegetal; aumento da produtividade por unidade de área; redução do tempo de permanência dos animais no sistema; menor intensidade de emissão por unidade de produto.
 
 - maior cobertura e proteção do solo;
 

@@ -24,8 +24,6 @@ Sob uma ótica técnica, a pecuária é um sistema dinâmico complexo. Solo, pla
 
 Por isso, a pecuária é:
 
-altamente dependente de decisões humanas; sensível a erros de manejo; vulnerável a simplificações excessivas; resistente a soluções universais.
-
 - altamente dependente de decisões humanas;
 
 - sensível a erros de manejo;

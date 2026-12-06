@@ -67,8 +67,6 @@ Esses elementos sempre foram pilares da boa produção. Contudo, no ambiente con
 
 Isso ocorre porque eficiência, hoje, é mensurável, comparável e auditável. Ela impacta diretamente:
 
-intensidade de emissões por unidade produzida; uso relativo de recursos naturais; resiliência econômica frente à volatilidade; capacidade de investimento em melhoria contínua; competitividade em mercados mais exigentes.
-
 - intensidade de emissões por unidade produzida;
 
 - uso relativo de recursos naturais;
@@ -113,8 +111,6 @@ Esses elementos sempre foram fundamentos da boa produção agropecuária. No ent
 
 Isso ocorre porque eficiência, hoje, não é apenas percebida ela é mensurável, comparável, auditável e rastreável. Ela impacta diretamente:
 
-a intensidade de emissões por unidade produzida; o uso relativo de recursos naturais por hectare ou por arroba; a exposição econômica à volatilidade de insumos e preços; a capacidade de reinvestimento em tecnologia e inovação; o posicionamento competitivo em mercados cada vez mais seletivos.
-
 - a intensidade de emissões por unidade produzida;
 
 - o uso relativo de recursos naturais por hectare ou por arroba;
@@ -128,8 +124,6 @@ a intensidade de emissões por unidade produzida; o uso relativo de recursos nat
 Em outras palavras, eficiência deixou de ser apenas desempenho interno e passou a ser variável estratégica externa.
 
 Um sistema produtivo mais eficiente tende, por definição, a:
-
-emitir menos por unidade produzida; desperdiçar menos recursos; apresentar maior margem operacional; suportar melhor choques de mercado; ter maior capacidade de adaptação.
 
 - emitir menos por unidade produzida;
 
@@ -165,8 +159,6 @@ Existe uma tendência recorrente de tratar sustentabilidade como agenda paralela
 
 Sem resultado econômico consistente:
 
-não há investimento contínuo em tecnologia; não há capacidade de absorver volatilidade de preços ou insumos; não há margem para adequações ambientais ou regulatórias; não há capacidade de financiar transições produtivas; não há resiliência financeira frente a choques externos.
-
 - não há investimento contínuo em tecnologia;
 
 - não há capacidade de absorver volatilidade de preços ou insumos;
@@ -188,8 +180,6 @@ Um sistema produtivo que opera com margens comprimidas ou instáveis tende a pri
 A sustentabilidade, nesse contexto, perde horizonte estratégico e passa a ser percebida como custo adicional.
 
 Por outro lado, propriedades com margens estruturadas operam em condição distinta. Elas conseguem:
-
-reinvestir em melhoria genética e tecnológica; aperfeiçoar manejo e eficiência operacional; incorporar práticas de mitigação ambiental; estruturar governança; desenvolver planejamento de médio e longo prazo; absorver variações climáticas ou de mercado sem comprometer continuidade.
 
 - reinvestir em melhoria genética e tecnológica;
 
@@ -219,8 +209,6 @@ Rentabilidade não é antagonista da sustentabilidade; é sua condição estrutu
 
 A propriedade rural contemporânea não pode mais ser compreendida apenas como unidade produtiva. Ela é uma organização econômica complexa que administra simultaneamente diferentes tipos de capital:
 
-capital biológico (rebanho, solo, pastagem); capital natural (recursos hídricos, biodiversidade, estoque de carbono); capital humano (mão de obra, conhecimento técnico, liderança); capital financeiro (fluxo de caixa, crédito, investimentos, estrutura de custos).
-
 - capital biológico (rebanho, solo, pastagem);
 
 - capital natural (recursos hídricos, biodiversidade, estoque de carbono);
@@ -236,8 +224,6 @@ Essa combinação torna a propriedade rural um sistema aberto, interdependente e
 Em sistemas com essas características, a ausência de organização não gera apenas ineficiência operacional gera risco estrutural.
 
 A complexidade crescente do ambiente produtivo exige:
-
-visão estratégica de médio e longo prazo; processos padronizados que reduzam variabilidade interna; controle de desempenho com base em indicadores confiáveis; mecanismos mínimos de governança; disciplina na execução e revisão de decisões.
 
 - visão estratégica de médio e longo prazo;
 
@@ -311,8 +297,6 @@ Mas seu impacto vai além da operação.
 
 Quando a propriedade está organizada, decisões deixam de ser reativas e passam a ser orientadas por critério técnico e econômico. O gestor passa a compreender:
 
-onde realmente ganha margem; onde perde eficiência; quais riscos são aceitáveis; quais investimentos geram retorno sistêmico; quais ajustes reduzem vulnerabilidade.
-
 - onde realmente ganha margem;
 
 - onde perde eficiência;
@@ -328,8 +312,6 @@ Essa clareza aumenta a capacidade de adaptação.
 E adaptação é o verdadeiro diferencial competitivo em ambientes voláteis.
 
 Em um cenário marcado por:
-
-instabilidade climática; volatilidade de preços; pressão regulatória crescente; exigências de mercado cada vez mais sofisticadas;
 
 - instabilidade climática;
 
@@ -414,8 +396,6 @@ Custa resiliência diante da volatilidade.
 A base empresarial da propriedade rural não é detalhe administrativo. É condição estrutural para competitividade, resiliência e longevidade. É o elemento que transforma intenção em método e método em resultado.
 
 Quando a estrutura está consolidada, três movimentos acontecem de forma quase natural:
-
-a eficiência deixa de ser pontual e passa a ser sistêmica; o risco deixa de ser apenas enfrentado e passa a ser gerenciado; a sustentabilidade deixa de ser exigência externa e passa a ser vantagem interna.
 
 - a eficiência deixa de ser pontual e passa a ser sistêmica;
 

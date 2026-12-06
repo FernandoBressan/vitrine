@@ -45,8 +45,6 @@ Hoje, em diversas cadeias, a sustentabilidade é medida por métricas que expres
 
 Entre os indicadores mais utilizados estão:
 
-emissões de gases de efeito estufa por quilograma produzido; consumo de água por unidade de produto; uso de terra por tonelada produzida; consumo energético por unidade de produção.
-
 - emissões de gases de efeito estufa por quilograma produzido;
 
 - consumo de água por unidade de produto;
@@ -73,8 +71,6 @@ Com o avanço do conhecimento técnico e do manejo produtivo, tornou-se evidente
 
 Ganhos de eficiência podem ocorrer em diversas dimensões:
 
-melhoria da taxa de ganho de peso; maior taxa de lotação por hectare; melhor conversão alimentar; manejo mais eficiente das pastagens; melhor aproveitamento do potencial genético dos animais.
-
 - melhoria da taxa de ganho de peso;
 
 - maior taxa de lotação por hectare;
@@ -92,8 +88,6 @@ O efeito sistêmico é significativo.
 Quando o animal ganha peso mais rapidamente, ele permanece menos tempo no sistema produtivo. Quando a pastagem é manejada de forma mais eficiente, a mesma área suporta maior produção. Quando a conversão alimentar melhora, menos insumo é necessário para gerar o mesmo resultado.
 
 Essas melhorias têm consequências diretas:
-
-redução das emissões por arroba produzida; maior produção por hectare; menor pressão por abertura de novas áreas; maior estabilidade econômica do sistema.
 
 - redução das emissões por arroba produzida;
 
@@ -117,8 +111,6 @@ Em momentos de preços favoráveis, essa fragilidade pode permanecer oculta. Con
 
 Sistemas eficientes, por outro lado, apresentam características distintas:
 
-Eles operam com menor custo relativo de produção. Possuem maior margem operacional. Absorvem melhor oscilações de mercado. Mantêm maior capacidade de investimento ao longo do tempo.
-
 - Eles operam com menor custo relativo de produção.
 
 - Possuem maior margem operacional.
@@ -140,8 +132,6 @@ A sustentabilidade de um sistema produtivo depende, em grande medida, de sua cap
 Sistemas produtivos ineficientes tendem a consumir mais recursos, gerar maior pressão ambiental e apresentar maior vulnerabilidade econômica. Nessas condições, qualquer agenda de sustentabilidade se torna difícil de sustentar.
 
 Por outro lado, sistemas eficientes apresentam características que favorecem diretamente a sustentabilidade:
-
-menor intensidade de uso de recursos; maior estabilidade produtiva; maior capacidade de investimento em melhoria contínua; menor vulnerabilidade a choques externos.
 
 - menor intensidade de uso de recursos;
 

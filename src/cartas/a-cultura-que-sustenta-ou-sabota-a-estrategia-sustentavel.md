@@ -28,13 +28,11 @@ O problema é que a maioria das empresas tenta implantar uma estratégia sustent
 
 Cultura é isso: o solo. É o ambiente onde as ideias crescem, os projetos se desenvolvem e as estratégias se tornam realidade. E quando esse solo é tóxico, resistente ou indiferente, até a melhor proposta de sustentabilidade morre sufocada.
 
-A GSE como reflexo de uma cultura madura
+## A GSE como reflexo de uma cultura madura
 
 O que propomos com a GSE – Gestão Sustentável Eficiente – é um modelo que não depende apenas de planilhas e metas. Ele exige uma mudança cultural. Na GSE, sustentabilidade não é um departamento. É critério de decisão. Não é custo. É investimento. Não é marketing. É estratégia.
 
 Os quatro pilares da GSE só se sustentam quando a cultura os permite:
-
-Eficiência econômica: exige uma cultura que não veja lucro e impacto como opostos, mas como aliados. Governança estratégica: requer líderes que pensem no longo prazo e aceitem tomar decisões com base em dados e valores, não apenas pressão. Impacto ambiental com eficiência: demanda operações que integrem sustentabilidade aos processos. Responsabilidade social com coerência: depende de um ambiente onde o compromisso com a sociedade não seja uma campanha, mas uma prática cotidiana.
 
 1. Eficiência econômica: exige uma cultura que não veja lucro e impacto como opostos, mas como aliados.
 
@@ -46,13 +44,11 @@ Eficiência econômica: exige uma cultura que não veja lucro e impacto como opo
 
 Esses pilares não florescem onde a cultura é cínica, reativa, apática ou superficial.
 
-Cultura que sabota: os sinais estão nos detalhes
+## Cultura que sabota: os sinais estão nos detalhes
 
 Você quer saber se a cultura da sua empresa está sabotando a estratégia sustentável?
 
 Não olhe apenas para os discursos - Observe os comportamentos.
-
-Sustentabilidade só aparece na reunião quando algum problema estoura? As metas ambientais e sociais estão vinculadas a bonificação da liderança? Projetos com impacto positivo têm a mesma prioridade dos projetos comerciais? A área de sustentabilidade tem poder de influência real nas decisões estratégicas?
 
 - Sustentabilidade só aparece na reunião quando algum problema estoura?
 
@@ -66,7 +62,7 @@ Se a resposta for "não" para a maioria dessas perguntas, não importa quantos r
 
 A cultura está dizendo que sustentabilidade ainda é perfumaria.
 
-Casos que ensinam: o contraste entre cultura e discurso
+## Casos que ensinam: o contraste entre cultura e discurso
 
 Uma grande empresa de energia anunciou metas agressivas de redução de carbono. Apareceu em rankings, eventos e relatórios. Mas internamente, continuava premiando executivos por volume de produção. Nenhuma decisão estratégica foi revista. Nenhum critério de sustentabilidade foi incorporado aos contratos com fornecedores.
 
@@ -82,13 +78,11 @@ Toda tentativa de implantar sustentabilidade sem mudar a cultura está fadada a 
 
 E o motivo é simples: cultura não muda com discurso. Muda com exemplo. Com decisões coerentes. Com coragem de sustentar o certo, mesmo quando o fácil seria seguir no piloto automático.
 
-Liderança é o espelho da cultura
+## Liderança é o espelho da cultura
 
 Nada muda sem a liderança mudar primeiro. Não adianta exigir engajamento da equipe se a alta gestão continua reproduzindo os mesmos padrões.
 
 Líderes que querem uma cultura sustentável precisam:
-
-Tomar decisões com base em propósito e não apenas em meta trimestral; Ouvir o contraditório e dar espaço ao desconforto produtivo; Criar sistemas de reconhecimento que premiem a coerência, não a conveniência; Integrar indicadores de impacto aos modelos de gestão e de avaliação.
 
 - Tomar decisões com base em propósito e não apenas em meta trimestral;
 
@@ -100,11 +94,9 @@ Tomar decisões com base em propósito e não apenas em meta trimestral; Ouvir o
 
 Liderança é o ponto de partida. É onde a cultura nasce ou morre.
 
-O custo invisível da cultura que não muda
+## O custo invisível da cultura que não muda
 
 Empresas com cultura resistente à transformação não estão apenas atrasadas. Estão comprometendo seu futuro.
-
-Perdem talentos que buscam empresas com propósito. Afastam investidores que querem impacto real. Sofrem com processos ineficientes, modelos engessados e reputações frágeis.
 
 - Perdem talentos que buscam empresas com propósito.
 

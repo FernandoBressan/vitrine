@@ -60,8 +60,6 @@ A adoção de práticas como integração lavoura-pecuária, recuperação de pa
 
 Como mostram estudos recentes, sistemas integrados podem:
 
-Reduzir as emissões por tonelada de carne Aumentar a produtividade por hectare Antecipar o abate e melhorar a eficiência do sistema
-
 - Reduzir as emissões por tonelada de carne
 
 - Aumentar a produtividade por hectare

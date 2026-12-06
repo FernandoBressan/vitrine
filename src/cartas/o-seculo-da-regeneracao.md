@@ -20,8 +20,6 @@ Durante quase trezentos anos, a humanidade construiu riqueza ampliando sua capac
 
 Extraíamos:
 
-Mais minério. Mais petróleo. Mais madeira. Mais energia. Mais alimentos.
-
 - Mais minério.
 
 - Mais petróleo.
@@ -50,8 +48,6 @@ Essa é a essência da bioeconomia de não substituir um produto por outro. Mas 
 
 Existe uma razão pela qual uma floresta permanece de pé durante milhares de anos, ela não desperdiça, não produz resíduos permanentes, não depende de uma única espécie.
 
-Tudo circula. Tudo retorna. Tudo gera valor para outro organismo.
-
 - Tudo circula.
 
 - Tudo retorna.
@@ -63,8 +59,6 @@ Durante muito tempo, nossa economia ignorou essa lógica nos produzíamos em lin
 Agora começamos a perceber que os sistemas mais eficientes da Terra sempre funcionaram de outra forma, eles funcionaram em ciclos e talvez seja exatamente isso que esteja acontecendo no campo brasileiro.
 
 Lavoura, pecuária, floresta, bioenergia, biometano, bioinsumos, recuperação de áreas degradadas, agricultura regenerativa e indústria deixam de ser setores separados. Passam a formar um único organismo produtivo.
-
-Quanto maior a integração…maior a eficiência. Quanto maior a eficiência…menor o desperdício. Quanto menor o desperdício…maior a competitividade.
 
 - Quanto maior a integração…maior a eficiência.
 
@@ -83,8 +77,6 @@ Territórios onde seja possível demonstrar que é viável produzir alimentos, e
 > É aqui que Mato Grosso do Sul ganha uma dimensão que ultrapassa suas fronteiras.
 
 O estado reúne características que dificilmente aparecem concentradas em um único território:
-
-Uma agropecuária altamente tecnificada. Uma das maiores plataformas de florestas plantadas do planeta. Expansão da bioenergia. Avanço da indústria de base florestal. Integração crescente entre ciência, universidades e empresas. Disponibilidade territorial. Localização estratégica. Estabilidade institucional. Capacidade de inovação.
 
 - Uma agropecuária altamente tecnificada.
 
@@ -128,8 +120,6 @@ Talvez a pergunta da próxima geração seja outra:
 
 Essa mudança parece sutil e na verdade, ela altera completamente o papel da engenharia.
 
-Da agronomia. Da zootecnia. Da biologia. Da economia. Da administração. Da ciência.
-
 - Da agronomia.
 
 - Da zootecnia.
@@ -154,8 +144,6 @@ Nossa maior contribuição talvez seja mostrar que competitividade e conservaç�
 
 Essa narrativa é muito maior do que Mato Grosso do Sul:
 
-Ela interessa ao Brasil. Ela interessa aos países que dependem de segurança alimentar. Ela interessa aos investidores que procuram ativos de longo prazo. Ela interessa às próximas gerações.
-
 - Ela interessa ao Brasil.
 
 - Ela interessa aos países que dependem de segurança alimentar.
@@ -165,8 +153,6 @@ Ela interessa ao Brasil. Ela interessa aos países que dependem de segurança al
 - Ela interessa às próximas gerações.
 
 ## Epílogo
-
-Talvez, daqui a cinquenta anos, quando historiadores tentarem explicar como a humanidade atravessou a transição entre a economia fóssil e a bioeconomia, eles não falem apenas das grandes empresas de tecnologia. Talvez também falem dos territórios que compreenderam, antes dos demais, que riqueza não era apenas aquilo que se extraía da natureza. Mas aquilo que se aprendia a regenerar. Talvez descubram que alguns dos laboratórios dessa transformação estavam longe dos centros financeiros, longe das capitais mais populosas, longe das manchetes. Talvez descubram que um deles ficava no coração da América do Sul.
 
 - Talvez, daqui a cinquenta anos, quando historiadores tentarem explicar como a humanidade atravessou a transição entre a economia fóssil e a bioeconomia, eles não falem apenas das grandes empresas de tecnologia.
 

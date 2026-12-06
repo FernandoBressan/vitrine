@@ -29,7 +29,7 @@ Empresas que seguem operando com a lógica da eficiência linear, do compliance 
 
 Mas essa integração não acontece por acaso. Ela exige um modelo de gestão que vá além da estética ESG — e que consiga transformar boas intenções em cultura, em números, em decisões e em resultado. É aqui que entra a GSE — Gestão Sustentável Eficiente.
 
-O que a GSE revela sobre esse cenário
+## O que a GSE revela sobre esse cenário
 
 A GSE — Gestão Sustentável Eficiente — é mais do que um modelo de gestão. É um espelho estratégico para as lideranças do agora. Ela revela um paradoxo que muitos ainda evitam encarar:
 
@@ -45,7 +45,7 @@ Na prática, isso significa três coisas. Primeiro, que a governança precisa de
 
 O custo de não adotar essa abordagem é alto. Ele aparece na forma de processos ineficientes que continuam sendo bancados por uma cultura resistente a mudanças. Aparece na perda de talentos que buscam propósito, mas encontram estruturas organizacionais que ainda operam por hierarquia, medo e conformismo. Aparece em investidores que olham para os relatórios ESG e enxergam apenas superfície. Aparece nas oportunidades de novos mercados que são capturadas por empresas menores, mais ágeis, mais conscientes — e mais corajosas.
 
-As perguntas que precisam entrar no board
+## As perguntas que precisam entrar no board
 
 É aqui que o debate ganha densidade. Porque o custo da inércia não aparece nos relatórios mensais — ele aparece nos horizontes estratégicos que vão se encurtando.
 

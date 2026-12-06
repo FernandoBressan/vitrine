@@ -14,8 +14,6 @@ O ESG chegou como promessa de equilíbrio: cuidar do meio ambiente, respeitar a 
 
 No campo, o que se viu foi isso:
 
-Propriedades fazendo o mínimo para cumprir exigência de certificação. Cooperativas criando relatórios que ninguém lê. Agronegócioindústrias falando em sustentabilidade, mas sem integrar o tema ao processo produtivo.
-
 - Propriedades fazendo o mínimo para cumprir exigência de certificação.
 
 - Cooperativas criando relatórios que ninguém lê.
@@ -24,15 +22,13 @@ Propriedades fazendo o mínimo para cumprir exigência de certificação. Cooper
 
 O ESG foi uma porta. Mas o agronegócio, em grande parte, ainda está parado no batente. E é aqui que entra a GSE Gestão Sustentável Eficiente: um modelo que tira a sustentabilidade da vitrine e leva direto para a lavoura, para a logística, para a liderança da cooperativa, para a balança da agronegócioindústria.
 
-O que o ESG entregou (e onde ficou pelo caminho)
+## O que o ESG entregou (e onde ficou pelo caminho)
 
 Vamos ser justos: o ESG trouxe o agronegócio para a mesa dos investidores e do mercado internacional. Estimulou debates, forçou algumas mudanças, abriu espaço para inovação.
 
 Mas parou por aí.
 
 Muitos produtores e empresas do agronegócio ainda veem o ESG como uma obrigação algo para “mostrar para fora”, não para aplicar “por dentro”. Resultado?
-
-Boas práticas sem continuidade. Relatórios que não orientam decisão. Ações ambientais ou sociais desconectadas da lógica de produção.
 
 - Boas práticas sem continuidade.
 
@@ -42,11 +38,9 @@ Boas práticas sem continuidade. Relatórios que não orientam decisão. Ações
 
 O ESG virou, para muita gente no campo, mais um item burocrático. E isso é um problema — porque o agronegócio brasileiro, mais do que qualquer outro setor, precisa aliar sustentabilidade, produtividade e eficiência.
 
-A diferença entre sinalizar e transformar no campo
+## A diferença entre sinalizar e transformar no campo
 
 Sinalizar sustentabilidade no agronegócio é fácil:
-
-Plantar árvores nas margens do rio. Participar de programas de boas práticas. Apoiar projetos sociais na região.
 
 - Plantar árvores nas margens do rio.
 
@@ -62,9 +56,7 @@ Transformar a sustentabilidade em gestão rural eficiente é outra conversa.
 
 Do ESG ao GSE no agronegócio: o que muda na prática?
 
-ESG tradicional no agronegócio
-
-Ações simbólicas. Relatórios para exportadores e investidores. Sustentabilidade vista como custo. Falta de integração com planejamento agrícola ou pecuário.
+## ESG tradicional no agronegócio
 
 - Ações simbólicas.
 
@@ -74,9 +66,7 @@ Ações simbólicas. Relatórios para exportadores e investidores. Sustentabilid
 
 - Falta de integração com planejamento agrícola ou pecuário.
 
-GSE no agronegócio
-
-Sustentabilidade integrada ao manejo, à gestão e à operação. Indicadores reais de impacto e retorno. Eficiência econômica com redução de desperdícios. Inovação aplicada à produção e ao relacionamento com a comunidade.
+## GSE no agronegócio
 
 - Sustentabilidade integrada ao manejo, à gestão e à operação.
 
@@ -122,8 +112,6 @@ A transição do ESG ao GSE no agronegócio: como fazer?
 
 Quatro caminhos para essa evolução:
 
-Cultura — o líder rural precisa dar o exemplo. A fazenda aprende por repetição. Gestão — indicadores simples, mas reais. O que não se mede, não se melhora. Operação — processos otimizados, metas claras, decisões integradas. Governança — mais visão, menos improviso. Mais critério, menos pressa.
-
 1. Cultura — o líder rural precisa dar o exemplo. A fazenda aprende por repetição.
 
 1. Gestão — indicadores simples, mas reais. O que não se mede, não se melhora.
@@ -132,23 +120,21 @@ Cultura — o líder rural precisa dar o exemplo. A fazenda aprende por repetiç
 
 1. Governança — mais visão, menos improviso. Mais critério, menos pressa.
 
-Casos reais: duas histórias do campo
+## Casos reais: duas histórias do campo
 
-Caso 1 — ESG de fachada
+## Caso 1 — ESG de fachada
 
 Uma cooperativa agrícola criou um belo relatório de sustentabilidade, mas internamente nada mudou: ainda queimava resíduos, ainda descartava embalagens de forma inadequada, ainda fazia vista grossa para irregularidades na cadeia. Resultado?
 
 Reputação fragilizada e auditoria internacional suspensa.
 
-Caso 2 — GSE no campo
+## Caso 2 — GSE no campo
 
 Um grupo de produtores no Centro-Oeste adotou práticas de agricultura regenerativa, investiu em tecnologia de monitoramento ambiental e estruturou uma governança que integra jovens da região ao negócio. Resultado?
 
 Acesso a novos mercados, crédito verde e aumento na produtividade com menos insumo.
 
 O que ainda trava o agronegócio na hora de amadurecer?
-
-Medo de que sustentabilidade traga mais burocracia. Falta de acesso a informação técnica confiável. Cultura reativa: só muda quando há crise. Visão de curto prazo: foco só na próxima safra. Falta de liderança disposta a sair da zona de conforto.
 
 - Medo de que sustentabilidade traga mais burocracia.
 
@@ -173,4 +159,3 @@ E quem entende isso agora, colhe os frutos antes.
 Não só os da lavoura mas também os da reputação, da eficiência e da competitividade.
 
 > O seu negócio rural vai parar no discurso — ou vai conduzir a próxima geração do agronegócio sustentável?
-

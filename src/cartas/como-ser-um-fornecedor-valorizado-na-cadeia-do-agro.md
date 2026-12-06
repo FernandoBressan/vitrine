@@ -20,8 +20,6 @@ Vamos direto ao ponto.
 
 Hoje, grandes frigoríficos, tradings, cooperativas e agroindústrias avaliam critérios mínimos para manter (ou começar) relações de fornecimento. Entre os mais comuns:
 
-Regularidade no CAR e na documentação ambiental Propriedade livre de embargo e sem sobreposição com terras protegidas Boas condições de trabalho (nada de informalidade ou risco de trabalho análogo à escravidão) Nota fiscal da produção e rastreabilidade mínima Compromissos com bem-estar animal, manejo consciente e redução de impacto
-
 - Regularidade no CAR e na documentação ambiental
 
 - Propriedade livre de embargo e sem sobreposição com terras protegidas
@@ -40,8 +38,6 @@ Você não precisa virar uma fazenda modelo de um dia para o outro. Mas precisa 
 
 Algumas perguntas simples já ajudam:
 
-Sua documentação ambiental e trabalhista está em ordem? Você tem registro das aplicações e uso de insumos? As pessoas que trabalham com você têm boas condições? Você consegue rastrear a origem do seu produto até a porteira?
-
 - Sua documentação ambiental e trabalhista está em ordem?
 
 - Você tem registro das aplicações e uso de insumos?
@@ -55,8 +51,6 @@ Esse é o primeiro passo para mostrar que você leva sua atividade a sério.
 ## 3. Comece por ações de baixo custo e alto impacto
 
 Você não precisa começar com grandes investimentos. Veja alguns exemplos de práticas simples e valorizadas:
-
-Manter o CAR atualizado Formalizar contratos com funcionários e diaristas Registrar as atividades em caderno ou planilha (uso de insumos, vendas, datas) Garantir sombra, água e alimentação adequada para os animais Proteger nascentes e evitar desmatamentos novos
 
 - Manter o CAR atualizado
 
@@ -74,8 +68,6 @@ Quem compra quer fornecedor organizado. E organização começa no detalhe.
 
 Você pode estar fazendo muita coisa boa — mas se não comunicar, ninguém vai perceber.
 
-Tenha fotos e registros das boas práticas Compartilhe com seu técnico ou comprador Participe de programas de monitoramento ou bonificação Pergunte ao frigorífico ou cooperativa o que eles valorizam
-
 - Tenha fotos e registros das boas práticas
 
 - Compartilhe com seu técnico ou comprador
@@ -89,8 +81,6 @@ Ser fornecedor responsável também é saber mostrar seu valor.
 ## 5. Use isso a seu favor na negociação
 
 Produtores organizados, regularizados e alinhados às boas práticas têm vantagem. E isso pode ser usado:
-
-Para negociar melhores prazos Para acessar mercados diferenciados (inclusive exportação) Para participar de programas de carbono, sustentabilidade ou certificações Para evitar exclusão de listas de compras ou plataformas de monitoramento
 
 - Para negociar melhores prazos
 

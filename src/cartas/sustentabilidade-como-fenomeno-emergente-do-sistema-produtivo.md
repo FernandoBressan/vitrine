@@ -78,8 +78,6 @@ Temos um loop sistêmico fechado.
 
 Quando o solo apresenta:
 
-Baixa fertilidade Compactação Redução de matéria orgânica
-
 - Baixa fertilidade
 
 - Compactação
@@ -90,8 +88,6 @@ O potencial fotossintético do sistema diminui.
 
 Menor produção de matéria seca implica:
 
-Redução da capacidade de suporte Superpastejo Alongamento do ciclo produtivo
-
 - Redução da capacidade de suporte
 
 - Superpastejo
@@ -99,8 +95,6 @@ Redução da capacidade de suporte Superpastejo Alongamento do ciclo produtivo
 - Alongamento do ciclo produtivo
 
 O alongamento do ciclo eleva:
-
-Emissão absoluta Emissão relativa (kg CO₂e/kg) Custo estrutural por unidade
 
 - Emissão absoluta
 
@@ -120,15 +114,13 @@ Emissão é consequência da eficiência biológica marginal do sistema.
 
 Não da intenção ambiental.
 
-Eficiência marginal e intensidade de emissão
+## Eficiência marginal e intensidade de emissão
 
 Sob a ótica microeconômica, eficiência deve ser analisada na margem.
 
 Eficiência marginal é a capacidade de gerar incremento adicional de produto com incremento proporcionalmente menor de insumo.
 
 Na pecuária, isso significa:
-
-Elevar GMD sem expandir área Reduzir idade ao abate mantendo estabilidade de custo Aumentar arrobas por hectare com racionalização de insumos
 
 - Elevar GMD sem expandir área
 
@@ -137,8 +129,6 @@ Elevar GMD sem expandir área Reduzir idade ao abate mantendo estabilidade de cu
 - Aumentar arrobas por hectare com racionalização de insumos
 
 Sistemas com maior eficiência marginal:
-
-Reduzem tempo de permanência Reduzem capital imobilizado por ciclo Reduzem emissão acumulada
 
 - Reduzem tempo de permanência
 
@@ -166,8 +156,6 @@ Gestão atua como mecanismo de governança e amortecimento de variáveis crític
 
 Ela organiza:
 
-Planejamento técnico-financeiro Política de lotação compatível com capacidade de suporte Controle de custo por arroba Fluxo de caixa intertemporal Estratégia de reinvestimento
-
 - Planejamento técnico-financeiro
 
 - Política de lotação compatível com capacidade de suporte
@@ -179,8 +167,6 @@ Planejamento técnico-financeiro Política de lotação compatível com capacida
 - Estratégia de reinvestimento
 
 Sem gestão estruturada, o sistema entra em espiral de:
-
-Subinvestimento Degradação progressiva Volatilidade de margem Aumento de risco sistêmico
 
 - Subinvestimento
 
@@ -222,9 +208,7 @@ Sem feedback, não há ajuste adaptativo.
 
 Na pecuária, mensuração robusta precisa integrar quatro dimensões:
 
-Biológica
-
-Produção de matéria seca Capacidade de suporte GMD Idade ao abate
+## Biológica
 
 - Produção de matéria seca
 
@@ -234,9 +218,7 @@ Produção de matéria seca Capacidade de suporte GMD Idade ao abate
 
 - Idade ao abate
 
-Econômica
-
-Custo operacional efetivo Margem por hectare Retorno sobre capital investido
+## Econômica
 
 - Custo operacional efetivo
 
@@ -244,9 +226,7 @@ Custo operacional efetivo Margem por hectare Retorno sobre capital investido
 
 - Retorno sobre capital investido
 
-Ambiental
-
-Intensidade de emissão Eficiência no uso de insumos Indicadores de conservação
+## Ambiental
 
 - Intensidade de emissão
 
@@ -254,9 +234,7 @@ Intensidade de emissão Eficiência no uso de insumos Indicadores de conservaç�
 
 - Indicadores de conservação
 
-Organizacional
-
-Estrutura de governança Formalização de processos Rastreabilidade
+## Organizacional
 
 - Estrutura de governança
 
@@ -272,7 +250,7 @@ Remunera consistência.
 
 E consistência é produto de sistema mensurável.
 
-A inversão que fragiliza o agro
+## A inversão que fragiliza o agro
 
 O erro recorrente é começar pelo topo da estrutura:
 
@@ -290,8 +268,6 @@ Sistema → Gestão → Mensuração → Posicionamento.
 
 Quando essa ordem é respeitada:
 
-A margem se estabiliza O risco sistêmico diminui A intensidade de emissão reduz A competitividade aumenta
-
 - A margem se estabiliza
 
 - O risco sistêmico diminui
@@ -304,7 +280,7 @@ Sustentabilidade deixa de ser obrigação normativa.
 
 Torna-se consequência operacional.
 
-Estrutura antes de discurso
+## Estrutura antes de discurso
 
 Sustentabilidade não é virtude moral nem atributo declaratório; é propriedade emergente de um sistema tecnicamente organizado. Ela começa na fertilidade do solo, passa pela eficiência da pastagem, consolida-se no desempenho animal, sustenta-se na margem intertemporal e só se legitima quando validada por mensuração multidimensional.
 

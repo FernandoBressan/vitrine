@@ -18,8 +18,6 @@ Existem regiões pobres em recursos naturais que construíram algumas das econom
 
 É aqui que Mato Grosso do Sul revela seu ativo mais importante.
 
-Não é a terra. Nem o clima. Nem a água.
-
 - Não é a terra.
 
 - Nem o clima.
@@ -28,11 +26,9 @@ Não é a terra. Nem o clima. Nem a água.
 
 É a capacidade das pessoas de transformar potencial em realidade.
 
-A obra invisível de uma geração
+## A obra invisível de uma geração
 
 Quando observamos uma lavoura pronta para a colheita, é fácil enxergar apenas o resultado e raramente percebemos as décadas que antecederam aquele momento.
-
-Existe ciência em cada semente. Existe pesquisa em cada cultivar adaptada ao Cerrado. Existe engenharia em cada máquina que cruza o campo. Existe genética em cada rebanho. Existe gestão em cada decisão tomada antes mesmo do plantio. Existe uma enorme quantidade de conhecimento acumulado em cada hectare que produz.
 
 - Existe ciência em cada semente.
 
@@ -52,13 +48,11 @@ Ao longo de poucas décadas, milhares de pesquisadores, professores, extensionis
 
 Essa talvez seja a maior obra coletiva da história recente de Mato Grosso do Sul. E curiosamente, quase nunca falamos dela.
 
-O conhecimento também se planta
+## O conhecimento também se planta
 
 Há uma imagem que gosto de imaginar, todos os anos, quando um produtor deposita uma semente no solo, ele não está plantando apenas uma cultura ele está plantando décadas de conhecimento científico.
 
 Dentro daquela semente existe o trabalho silencioso de pesquisadores que passaram anos desenvolvendo materiais mais resistentes, existem estudos sobre:
-
-Fertilidade do solo. Modelos climáticos. Melhoramento genético. Fitopatologia. Entomologia. Nutrição vegetal. Mecanização. Economia. Gestão de risco.
 
 - Fertilidade do solo.
 
@@ -82,8 +76,6 @@ E cada safra é muito mais do que um ciclo agrícola, ela representa a materiali
 
 Na realidade, exportamos conhecimento incorporado:
 
-Exportamos tecnologia tropical. Exportamos inovação aplicada. Exportamos inteligência produtiva.
-
 - Exportamos tecnologia tropical.
 
 - Exportamos inovação aplicada.
@@ -92,13 +84,11 @@ Exportamos tecnologia tropical. Exportamos inovação aplicada. Exportamos intel
 
 A matéria-prima cruza oceanos, mas o verdadeiro valor está naquilo que não pode ser visto e o conhecimento que tornou essa produção possível.
 
-O espírito do Cerrado
+## O espírito do Cerrado
 
 Existe uma característica comum entre as sociedades que transformaram profundamente seus territórios e todas desenvolveram uma cultura de adaptação.
 
-O Cerrado nunca ofereceu respostas prontas
-
-Exigiu aprendizado. Exigiu persistência. Exigiu humildade para reconhecer limites e coragem para superá-los.
+O Cerrado nunca ofereceu respostas prontas.
 
 - Exigiu aprendizado.
 
@@ -112,11 +102,9 @@ Essa capacidade de inovar diante da dificuldade talvez seja uma das maiores cont
 
 Cada avanço obtido aqui representa muito mais do que aumento de produtividade e representa uma demonstração de que conhecimento, quando aplicado com inteligência, é capaz de transformar paisagens inteiras.
 
-A próxima fronteira não será tecnológica
+## A próxima fronteira não será tecnológica
 
-É comum ouvir que o futuro dependerá
-
-Da inteligência artificial. Da robótica. Da automação. Da biotecnologia.
+É comum ouvir que o futuro dependerá:
 
 - Da inteligência artificial.
 
@@ -134,7 +122,7 @@ Agrônomos dialogando com cientistas de dados, engenheiros trabalhando ao lado d
 
 O futuro pertence menos aos especialistas isolados e mais às pessoas capazes de conectar conhecimentos e talvez essa seja a competência mais valiosa da próxima geração.
 
-O legado que não aparece nas estatísticas
+## O legado que não aparece nas estatísticas
 
 Quando analisamos indicadores econômicos, observamos toneladas produzidas, hectares cultivados, exportações, investimentos.
 
@@ -145,8 +133,6 @@ Também não mede a dedicação de um pesquisador que passou anos buscando uma s
 Muito menos registra o esforço silencioso de professores que formaram gerações de profissionais responsáveis por transformar o campo brasileiro.
 
 O verdadeiro patrimônio de Mato Grosso do Sul não cabe em um relatório econômico.
-
-Ele vive nas pessoas. Na cultura de trabalho. Na disposição para inovar. Na capacidade de cooperar. Na confiança construída ao longo de décadas.
 
 - Ele vive nas pessoas.
 
@@ -160,7 +146,7 @@ Ele vive nas pessoas. Na cultura de trabalho. Na disposição para inovar. Na ca
 
 São esses ativos invisíveis que tornam qualquer território realmente competitivo.
 
-O futuro será construído por quem souber aprender
+## O futuro será construído por quem souber aprender
 
 Existe uma última reflexão que talvez seja a mais importante de todas.
 
