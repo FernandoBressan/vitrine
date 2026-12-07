@@ -20,7 +20,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon-64.png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+{% if semIndice %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">{% endif %}
 <link rel="alternate" hreflang="pt-BR" href="{{ site.url }}{{ collections.all | traducao(chave, 'pt', '/') }}">
 <link rel="alternate" hreflang="en" href="{{ site.url }}{{ collections.all | traducao(chave, 'en', '/en/') }}">
 <link rel="alternate" hreflang="es" href="{{ site.url }}{{ collections.all | traducao(chave, 'es', '/es/') }}">

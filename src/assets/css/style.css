@@ -509,3 +509,11 @@ a:hover { color: var(--verde-escuro); }
   .v-sub { display: none; }
   .v-nome { font-size: 30px; }
 }
+
+/* Página 404 */
+.pagina-404 { padding-top: 96px; padding-bottom: 120px; max-width: 820px; }
+.pagina-404__texto { margin: 20px 0 0; font-size: 19px; color: var(--suave); }
+.pagina-404__acoes { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; }
+.pagina-404__recente { margin-top: 40px; font-size: 16px; }
+.pagina-404__idiomas { margin: 8px 0 0; font-size: 14px; color: var(--suave); }
+.pagina-404__recente + .pagina-404__idiomas { margin-top: 28px; }

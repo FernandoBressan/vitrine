@@ -1,0 +1,22 @@
+---
+layout: layouts/base.njk
+title: Página não encontrada
+permalink: /404.html
+semIndice: true
+eleventyExcludeFromCollections: true
+---
+{%- set recente = collections.cartas_pt | first -%}
+<section class="container secao pagina-404">
+  <p class="kicker">ERRO 404</p>
+  <h1 class="titulo-serif titulo-xl">Esta página não existe, ou mudou de endereço.</h1>
+  <p class="pagina-404__texto">O link pode estar errado ou a página foi movida. Os caminhos abaixo levam ao que está no ar.</p>
+  <div class="pagina-404__acoes">
+    <a class="botao botao--verde" href="/">Ir para o início</a>
+    <a class="botao botao--contorno" href="/cartas/">Ver todas as cartas</a>
+  </div>
+  {% if recente %}
+  <p class="pagina-404__recente">A carta mais recente: <a href="{{ recente.url }}">{{ recente.data.title }}</a></p>
+  {% endif %}
+  <p class="pagina-404__idiomas" lang="en">Page not found. <a href="/en/">Go to the English home page</a>.</p>
+  <p class="pagina-404__idiomas" lang="es">Página no encontrada. <a href="/es/">Ir al inicio en español</a>.</p>
+</section>
