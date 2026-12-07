@@ -56,6 +56,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 48 | `4ca7f10` | Correção: link de inscrição aponta para a Carta de Domingo (não para Pecuária Sustentável) |
 | 49 | `e9aa067` | Série Pecuária Sustentável: 14 artigos da newsletter do LinkedIn no acervo (PT), com etiqueta e kicker próprios; não entram na contagem da Carta de Domingo |
 | 50 | `2e987f3` | Pecuária Sustentável EN/ES, lote 1 (5 de 14) |
-| 51 | `pendente` | Pecuária Sustentável EN/ES, lote 2 (10 de 14) |
+| 51 | `fd3b809` | Pecuária Sustentável EN/ES, lote 2 (10 de 14) |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
