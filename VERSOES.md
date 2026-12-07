@@ -52,5 +52,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 44 | `aeac4db` | Novo texto em "Conheça o Fernando" (PT, com EN/ES ajustados) |
 | 45 | `48482b2` | Trajetória: "Criador da metodologia SIPBE e autor do ebook" e espaço entre ano e texto |
 | 46 | `7b2eaf7` | Trajetória: "gerente de sementes" na TOTALPEC e Famasul sem as cadeias |
+| 47 | — | Link "Assinar no LinkedIn" com o endereço de inscrição da newsletter |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.

@@ -22,7 +22,7 @@ export default {
   ],
 
   // Carta de Domingo no LinkedIn (link da newsletter)
-  cartaLinkedin: "https://www.linkedin.com/newsletters/a-carta-de-domingo-7294334299615432704",
+  cartaLinkedin: "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7288616050483453952",
 
   // Brevo: endereço "action" do formulário de inscrição (Brevo > Formulários > código para incorporar)
   // Não é segredo: é o mesmo endereço que aparece no código público do formulário.
