@@ -53,5 +53,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 45 | `48482b2` | Trajetória: "Criador da metodologia SIPBE e autor do ebook" e espaço entre ano e texto |
 | 46 | `7b2eaf7` | Trajetória: "gerente de sementes" na TOTALPEC e Famasul sem as cadeias |
 | 47 | `66a918a` | Link "Assinar no LinkedIn" com o endereço de inscrição da newsletter |
+| 48 | — | Correção: link de inscrição aponta para a Carta de Domingo (não para Pecuária Sustentável) |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
