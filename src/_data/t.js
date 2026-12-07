@@ -86,7 +86,7 @@ export default {
         ] },
         { titulo: "Carreira e projetos", itens: [
           { ano: "Desde 2025", texto: "Autor da Carta de Domingo, newsletter semanal sobre gestão e sustentabilidade no agro" },
-          { ano: "2025", texto: "Cria a metodologia SIPBE e publica o ebook sobre gestão estrutural de fazendas" },
+          { ano: "2025", texto: "Criador da metodologia SIPBE e autor do ebook sobre gestão estrutural de fazendas" },
           { ano: "Desde 2023", texto: "Consultor em gestão sustentável e, desde 2024, em gestão estratégica no agronegócio pela Co_labore Educação Empresarial" },
           { ano: "2022–2023", texto: "Consultor técnico estadual do Sistema Famasul, com inteligência de mercado para avicultura e suinocultura" },
           { ano: "2017–2022", texto: "Gestão comercial de sementes: gerente nacional na TOTALPEC (Bolívia), supervisor de vendas na Germipasto e supervisor regional na Sementes Bonamigo" },
@@ -264,7 +264,7 @@ export default {
         ] },
         { titulo: "Career and projects", itens: [
           { ano: "Since 2025", texto: "Author of the Sunday Letter, a weekly newsletter on management and sustainability in agriculture" },
-          { ano: "2025", texto: "Creates the SIPBE methodology and publishes an ebook on farm structural management" },
+          { ano: "2025", texto: "Creator of the SIPBE methodology and author of an ebook on farm structural management" },
           { ano: "Since 2023", texto: "Consultant in sustainable management and, since 2024, in strategic agribusiness management with Co_labore Educação Empresarial" },
           { ano: "2022–2023", texto: "State technical consultant at Sistema Famasul, providing market intelligence for the poultry and pork chains" },
           { ano: "2017–2022", texto: "Commercial management in seeds: national manager at TOTALPEC (Bolivia), sales supervisor at Germipasto and regional supervisor at Sementes Bonamigo" },
@@ -442,7 +442,7 @@ export default {
         ] },
         { titulo: "Carrera y proyectos", itens: [
           { ano: "Desde 2025", texto: "Autor de la Carta del Domingo, boletín semanal sobre gestión y sostenibilidad en el agro" },
-          { ano: "2025", texto: "Crea la metodología SIPBE y publica el ebook sobre gestión estructural de fincas" },
+          { ano: "2025", texto: "Creador de la metodología SIPBE y autor del ebook sobre gestión estructural de fincas" },
           { ano: "Desde 2023", texto: "Consultor en gestión sostenible y, desde 2024, en gestión estratégica del agronegocio en Co_labore Educação Empresarial" },
           { ano: "2022–2023", texto: "Consultor técnico estatal del Sistema Famasul, con inteligencia de mercado para las cadenas avícola y porcina" },
           { ano: "2017–2022", texto: "Gestión comercial de semillas: gerente nacional en TOTALPEC (Bolivia), supervisor de ventas en Germipasto y supervisor regional en Sementes Bonamigo" },

@@ -116,7 +116,7 @@ layout: layouts/base.njk
         {% for g in tx.sobre.marcos %}
         <h3 class="marcos__grupo">{{ g.titulo }}</h3>
         <ol class="marcos">
-          {% for m in g.itens %}<li><span class="marcos__ano">{{ m.ano }}</span><span>{{ m.texto }}</span></li>{% endfor %}
+          {% for m in g.itens %}<li><span class="marcos__ano">{{ m.ano }}</span> <span>{{ m.texto }}</span></li>{% endfor %}
         </ol>
         {% endfor %}
       </details>
