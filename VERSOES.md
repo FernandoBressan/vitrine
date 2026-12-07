@@ -54,6 +54,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 46 | `7b2eaf7` | Trajetória: "gerente de sementes" na TOTALPEC e Famasul sem as cadeias |
 | 47 | `66a918a` | Link "Assinar no LinkedIn" com o endereço de inscrição da newsletter |
 | 48 | `4ca7f10` | Correção: link de inscrição aponta para a Carta de Domingo (não para Pecuária Sustentável) |
-| 49 | `pendente` | Série Pecuária Sustentável: 14 artigos da newsletter do LinkedIn no acervo (PT), com etiqueta e kicker próprios; não entram na contagem da Carta de Domingo |
+| 49 | `e9aa067` | Série Pecuária Sustentável: 14 artigos da newsletter do LinkedIn no acervo (PT), com etiqueta e kicker próprios; não entram na contagem da Carta de Domingo |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
