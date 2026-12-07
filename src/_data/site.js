@@ -30,12 +30,19 @@ export default {
     action: "https://53d98084.sibforms.com/serve/MUIFAEcR6pzMDZ1GRkFlIvpfa0zEbkZEp0NorGLJXHlDk1GhsibyeqosmJK_AEqZS9yTXvwSST92Zeyzc1Ar7nDtwWhfp_TUayO8JPDSkCg2VWhmF6tWluzDW8saHSwUUkX-OZ5hqT2MryvKl2ichkrCbLSnanbjJc2U1OU93bz6MCTWM7IDb-E2DnubGmFsF29qFnYDFhhGGn-jww==",
   },
 
+  // Cartas mostradas em "Cartas sobre o método" (página Como trabalho), pela chave
+  cartasMetodo: [
+    "sustentabilidade-e-consequencia-como-organizar-o-sistema-da-fazenda",
+    "a-pecuaria-como-sistema-de-engenharia-e-nao-como",
+    "carbono-nao-e-estrategia-e-consequencia",
+  ],
+
   // Números da seção "Quem escreve"
   numeros: {
     // deixe "" para esconder um número
     anos: "20",
     assinantes: "",
-    cartas: "",
+    cartas: "auto", // "auto" conta as cartas publicadas
     palestras: "",
   },
 

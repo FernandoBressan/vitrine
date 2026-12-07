@@ -47,5 +47,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 39 | `4824c06` | Lançamento: site no ar em https://fernandobressan.com.br (GitHub Pages, domínio próprio, HTTPS) |
 | 40 | `87ac552` | Publicação automática: ações do GitHub atualizadas (checkout v7, setup-node v7, upload-pages-artifact v5, deploy-pages v5) |
 | 41 | `073da84` | Mapa do site (sitemap.xml), robots.txt e página 404 própria |
+| 42 | — | "A carta mais recente", "Conheça o Fernando" aberto, trajetória agrupada, 43 cartas, cartas sobre o método, título padronizado, imagens comprimidas |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.

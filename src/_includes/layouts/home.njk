@@ -103,19 +103,22 @@ layout: layouts/base.njk
     <p class="sobre__bio">{{ tx.sobre.bio }}</p>
     <div class="numeros">
       {%- for chaveNum in ['anos', 'assinantes', 'cartas', 'palestras'] %}{% if site.numeros[chaveNum] %}
-      <div class="numero"><span class="numero__valor">{{ site.numeros[chaveNum] }}</span><span>{{ tx.sobre.numeros[chaveNum] }}</span></div>
+      <div class="numero"><span class="numero__valor">{{ cartas.length if site.numeros[chaveNum] == "auto" else site.numeros[chaveNum] }}</span><span>{{ tx.sobre.numeros[chaveNum] }}</span></div>
       {%- endif %}{% endfor %}
     </div>
     <div class="sanfona">
       <details name="sobre" open>
-        <summary>{{ tx.sobre.trajetoria }}</summary>
-        <ol class="marcos">
-          {% for m in tx.sobre.marcos %}<li><span class="marcos__ano">{{ m.ano }}</span><span>{{ m.texto }}</span></li>{% endfor %}
-        </ol>
-      </details>
-      <details name="sobre">
         <summary>{{ tx.sobre.conheca }}</summary>
         <div class="sanfona__texto">{% for p in tx.sobre.conhecaTexto %}<p>{{ p }}</p>{% endfor %}</div>
+      </details>
+      <details name="sobre">
+        <summary>{{ tx.sobre.trajetoria }}</summary>
+        {% for g in tx.sobre.marcos %}
+        <h3 class="marcos__grupo">{{ g.titulo }}</h3>
+        <ol class="marcos">
+          {% for m in g.itens %}<li><span class="marcos__ano">{{ m.ano }}</span><span>{{ m.texto }}</span></li>{% endfor %}
+        </ol>
+        {% endfor %}
       </details>
       <details name="sobre">
         <summary>{{ tx.sobre.redes }}</summary>

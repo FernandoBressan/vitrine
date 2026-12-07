@@ -1,5 +1,5 @@
 ---
-title: "Sustentabilidade é Consequência, Como Organizar o Sistema da Fazenda?"
+title: "Sustentabilidade é consequência: como organizar o sistema da fazenda?"
 resumo: "Da premissa à prática: organizando o sistema produtivo"
 date: 2026-03-01
 tema: gestao

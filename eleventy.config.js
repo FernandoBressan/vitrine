@@ -45,6 +45,11 @@ export default function (eleventyConfig) {
     (cartas || []).filter((c) => c.data.tema === tema)
   );
 
+  // Cartas escolhidas por chave, na ordem da lista (as que faltarem são ignoradas)
+  eleventyConfig.addFilter("porChaves", (cartas, chaves) =>
+    (chaves || []).map((k) => (cartas || []).find((c) => c.data.chave === k)).filter(Boolean)
+  );
+
   // Outras cartas do mesmo tema (para "cartas relacionadas")
   eleventyConfig.addFilter("relacionadas", (cartas, url, tema, max = 3) => {
     const outras = (cartas || []).filter((c) => c.url !== url);

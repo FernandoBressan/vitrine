@@ -204,9 +204,10 @@ a:hover { color: var(--verde-escuro); }
 .sanfona__texto p { margin: 0 0 14px; }
 .sanfona__texto p:last-child { margin-bottom: 0; }
 .sanfona .pilulas { padding-top: 14px; border-top: 1px solid #eeeae3; }
-.marcos { list-style: none; padding: 0; }
+.marcos { list-style: none; padding: 0; margin: 0 0 8px; }
+.marcos__grupo { margin: 22px 0 4px; font: 600 12px/1.4 var(--fonte-texto); letter-spacing: .12em; text-transform: uppercase; color: var(--suave); }
 .marcos li { display: flex; gap: 20px; padding: 14px 0; border-top: 1px solid #eeeae3; font-size: 15px; line-height: 1.55; color: var(--texto); }
-.marcos__ano { flex: 0 0 84px; font-size: 13px; font-weight: 600; color: var(--terra); padding-top: 2px; }
+.marcos__ano { flex: 0 0 92px; font-size: 13px; font-weight: 600; color: var(--terra); padding-top: 2px; }
 
 /* Como trabalho */
 .trabalho { display: flex; flex-wrap: wrap; gap: 48px; padding-top: 32px; }

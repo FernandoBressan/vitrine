@@ -216,7 +216,7 @@ layout: layouts/base.njk
     <p class="kicker kicker--cinza">{{ m.leiaMais.kicker }}</p>
     <h2 class="titulo-serif titulo-m">{{ m.leiaMais.titulo }}</h2>
     <div class="relacionadas__grade">
-      {% for c in cartas.slice(0, 3) %}
+      {% set escolhidas = cartas | porChaves(site.cartasMetodo) %}{% for c in (escolhidas if escolhidas.length else cartas.slice(0, 3)) %}
       <a class="cartao" href="{{ c.url }}"><span class="cartao__meta">{{ tx.temas[c.data.tema].nome }} · {{ c.date | dataCurta(lang) }}</span><span class="cartao__titulo">{{ c.data.title }}</span></a>
       {% endfor %}
     </div>
