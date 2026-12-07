@@ -1,0 +1,61 @@
+{#- Dados estruturados (schema.org) para o Google: quem é o autor e o que é cada carta -#}
+{%- set pessoaId = site.url + "/#pessoa" -%}
+{%- set redesUrls = [] -%}
+{%- for r in site.redes %}{% if r.url %}{% set redesUrls = (redesUrls.push(r.url), redesUrls) %}{% endif %}{% endfor -%}
+{%- if chave == "inicio" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": {{ pessoaId | dump | safe }},
+      "name": {{ site.nome | dump | safe }},
+      "url": {{ (site.url + "/") | dump | safe }},
+      "image": {{ (site.url + "/assets/img/fernando-campo-840.webp") | dump | safe }},
+      "jobTitle": {{ ("Engenheiro agrônomo e zootecnista" if lang == "pt" else ("Agronomist and animal scientist" if lang == "en" else "Ingeniero agrónomo y zootecnista")) | dump | safe }},
+      "description": {{ tx.descricao | dump | safe }},
+      "address": { "@type": "PostalAddress", "addressLocality": "Campo Grande", "addressRegion": "MS", "addressCountry": "BR" },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "UNOESTE" },
+        { "@type": "CollegeOrUniversity", "name": "Anhanguera Uniderp" },
+        { "@type": "CollegeOrUniversity", "name": "UEMS" }
+      ],
+      "memberOf": [
+        { "@type": "Organization", "name": "CREA-MS" },
+        { "@type": "Organization", "name": "AEAMS" }
+      ],
+      "knowsAbout": ["Gestão de fazendas", "Pecuária de baixa emissão", "ESG no agronegócio", "Sustentabilidade", "Metodologia SIPBE", "Pastagens", "Gestão comercial"],
+      "sameAs": {{ redesUrls | dump | safe }}
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ (site.url + "/#site") | dump | safe }},
+      "url": {{ (site.url + "/") | dump | safe }},
+      "name": {{ site.nome | dump | safe }},
+      "inLanguage": ["pt-BR", "en", "es"],
+      "publisher": { "@id": {{ pessoaId | dump | safe }} }
+    }
+  ]
+}
+</script>
+{%- elif tema %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ title | dump | safe }},
+  "description": {{ (resumo or tx.descricao) | dump | safe }},
+  "datePublished": {{ page.date | isoDate | dump | safe }},
+  "inLanguage": {{ tx.locale | dump | safe }},
+  "url": {{ (site.url + page.url) | dump | safe }},
+  "mainEntityOfPage": {{ (site.url + page.url) | dump | safe }},
+  {%- if imagem %}
+  "image": {{ (site.url + "/assets/img/cartas/" + imagem + "-og.jpg") | dump | safe }},
+  {%- endif %}
+  "isPartOf": { "@type": "Blog", "name": {{ tx.nomeCarta | dump | safe }}, "url": {{ (site.url + tx.acervoUrl) | dump | safe }} },
+  "author": { "@type": "Person", "@id": {{ pessoaId | dump | safe }}, "name": {{ site.nome | dump | safe }}, "url": {{ (site.url + "/") | dump | safe }} },
+  "publisher": { "@type": "Person", "@id": {{ pessoaId | dump | safe }}, "name": {{ site.nome | dump | safe }} }
+}
+</script>
+{%- endif %}

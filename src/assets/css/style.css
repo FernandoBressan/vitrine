@@ -264,6 +264,8 @@ a:hover { color: var(--verde-escuro); }
 .carta__corpo em:first-child { font-size: 14px; font-family: var(--fonte-texto); color: var(--terra); }
 .carta__ponte { margin-top: 48px; padding: 28px 32px; background: var(--verde-claro); border-radius: var(--raio-m); font-size: 15px; line-height: 1.6; color: var(--texto); }
 .carta__ponte a { font-weight: 600; }
+.carta__ponte p { margin: 0; }
+.carta__ponte-tema { margin-top: 10px !important; font-size: 14px; }
 
 .relacionadas { background: var(--creme); margin: 56px 16px 0; border-radius: var(--raio-g); padding: 64px 0; }
 .relacionadas__grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }

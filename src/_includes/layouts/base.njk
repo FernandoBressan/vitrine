@@ -5,10 +5,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if title %}{{ title }} · {% endif %}{{ site.nome }}</title>
-<meta name="description" content="{{ resumo or tx.descricao }}">
+<title>{% if chave == "inicio" %}{{ tx.tituloInicio }}{% elif title %}{{ title }} · {{ site.nome }}{% else %}{{ site.nome }}{% endif %}</title>
+<meta name="description" content="{{ descricao or resumo or tx.descricao }}">
 <meta property="og:title" content="{{ title or site.nome }}">
-<meta property="og:description" content="{{ resumo or tx.descricao }}">
+<meta property="og:description" content="{{ descricao or resumo or tx.descricao }}">
 <meta property="og:type" content="{% if tema %}article{% else %}website{% endif %}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
 {% if imagem %}<meta property="og:image" content="{{ site.url }}/assets/img/cartas/{{ imagem }}-og.jpg">
@@ -28,6 +28,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/style.css">
+{% include "dados-estruturados.njk" %}
 <script src="/assets/js/main.js" defer></script>
 </head>
 <body>

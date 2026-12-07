@@ -48,5 +48,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 40 | `87ac552` | Publicação automática: ações do GitHub atualizadas (checkout v7, setup-node v7, upload-pages-artifact v5, deploy-pages v5) |
 | 41 | `073da84` | Mapa do site (sitemap.xml), robots.txt e página 404 própria |
 | 42 | `b4f0402` | "A carta mais recente", "Conheça o Fernando" aberto, trajetória agrupada, 43 cartas, cartas sobre o método, título padronizado, imagens comprimidas |
+| 43 | — | SEO: títulos e descrições únicos, dados estruturados (Person, WebSite, BlogPosting) e links internos nas cartas |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.

@@ -27,7 +27,10 @@ layout: layouts/base.njk
   </div>
 
   {% if tx.carta.pontes[tema] %}
-  <aside class="carta__ponte">{{ tx.carta.pontes[tema] | safe }}</aside>
+  <aside class="carta__ponte">
+    <p>{{ tx.carta.pontes[tema] | safe }}</p>
+    <p class="carta__ponte-tema"><a href="{{ tx.acervoUrl }}?tema={{ tema }}">{{ tx.temas[tema].nome }}: {{ tx.mapa.todasDoTema | lower }}</a></p>
+  </aside>
   {% endif %}
 </article>
 
