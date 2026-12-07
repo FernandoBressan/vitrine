@@ -45,6 +45,9 @@ export default function (eleventyConfig) {
     (cartas || []).filter((c) => c.data.tema === tema)
   );
 
+  // Só as Cartas de Domingo (sem as séries como Pecuária Sustentável)
+  eleventyConfig.addFilter("semSerie", (cartas) => (cartas || []).filter((c) => !c.data.serie));
+
   // Cartas escolhidas por chave, na ordem da lista (as que faltarem são ignoradas)
   eleventyConfig.addFilter("porChaves", (cartas, chaves) =>
     (chaves || []).map((k) => (cartas || []).find((c) => c.data.chave === k)).filter(Boolean)

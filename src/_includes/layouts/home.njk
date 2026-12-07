@@ -103,7 +103,7 @@ layout: layouts/base.njk
     <p class="sobre__bio">{{ tx.sobre.bio }}</p>
     <div class="numeros">
       {%- for chaveNum in ['anos', 'assinantes', 'cartas', 'palestras'] %}{% if site.numeros[chaveNum] %}
-      <div class="numero"><span class="numero__valor">{{ cartas.length if site.numeros[chaveNum] == "auto" else site.numeros[chaveNum] }}</span><span>{{ tx.sobre.numeros[chaveNum] }}</span></div>
+      <div class="numero"><span class="numero__valor">{{ (cartas | semSerie).length if site.numeros[chaveNum] == "auto" else site.numeros[chaveNum] }}</span><span>{{ tx.sobre.numeros[chaveNum] }}</span></div>
       {%- endif %}{% endfor %}
     </div>
     <div class="sanfona">

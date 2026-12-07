@@ -143,6 +143,7 @@ export default {
       redes: "REDES",
     },
 
+    series: { pecuaria: { kicker: "PECUÁRIA SUSTENTÁVEL", nome: "Pecuária Sustentável" } },
     carta: {
       kicker: "CARTA DE DOMINGO",
       voltar: "← Todas as cartas",
@@ -321,6 +322,7 @@ export default {
       redes: "SOCIAL",
     },
 
+    series: { pecuaria: { kicker: "SUSTAINABLE LIVESTOCK", nome: "Sustainable Livestock" } },
     carta: {
       kicker: "SUNDAY LETTER",
       voltar: "← All letters",
@@ -499,6 +501,7 @@ export default {
       redes: "REDES",
     },
 
+    series: { pecuaria: { kicker: "GANADERÍA SOSTENIBLE", nome: "Ganadería Sostenible" } },
     carta: {
       kicker: "CARTA DEL DOMINGO",
       voltar: "← Todas las cartas",

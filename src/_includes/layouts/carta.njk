@@ -7,7 +7,7 @@ layout: layouts/base.njk
 <article class="carta">
   <div class="carta__cabeca">
     <a class="pilula" href="{{ tx.acervoUrl }}">{{ tx.carta.voltar }}</a>
-    <p class="kicker carta__kicker">{{ tx.carta.kicker }}{% if numero %} · Nº {{ numero }}{% endif %} · {{ tx.temas[tema].nome | upper }}</p>
+    <p class="kicker carta__kicker">{{ tx.series[serie].kicker if serie else tx.carta.kicker }}{% if numero %} · Nº {{ numero }}{% endif %} · {{ tx.temas[tema].nome | upper }}</p>
     <h1 class="carta__titulo">{{ title }}</h1>
     {% if resumo %}<p class="carta__fina">{{ resumo }}</p>{% endif %}
     <div class="carta__meta">

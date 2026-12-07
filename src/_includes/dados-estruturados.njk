@@ -53,7 +53,7 @@
   {%- if imagem %}
   "image": {{ (site.url + "/assets/img/cartas/" + imagem + "-og.jpg") | dump | safe }},
   {%- endif %}
-  "isPartOf": { "@type": "Blog", "name": {{ tx.nomeCarta | dump | safe }}, "url": {{ (site.url + tx.acervoUrl) | dump | safe }} },
+  "isPartOf": { "@type": "Blog", "name": {{ (tx.series[serie].nome if serie else tx.nomeCarta) | dump | safe }}, "url": {{ (site.url + tx.acervoUrl) | dump | safe }} },
   "author": { "@type": "Person", "@id": {{ pessoaId | dump | safe }}, "name": {{ site.nome | dump | safe }}, "url": {{ (site.url + "/") | dump | safe }} },
   "publisher": { "@type": "Person", "@id": {{ pessoaId | dump | safe }}, "name": {{ site.nome | dump | safe }} }
 }

@@ -520,3 +520,5 @@ a:hover { color: var(--verde-escuro); }
 .pagina-404__recente { margin-top: 40px; font-size: 16px; }
 .pagina-404__idiomas { margin: 8px 0 0; font-size: 14px; color: var(--suave); }
 .pagina-404__recente + .pagina-404__idiomas { margin-top: 28px; }
+
+.etiqueta--serie { background: #f4e6dc; color: #7a3f17; }

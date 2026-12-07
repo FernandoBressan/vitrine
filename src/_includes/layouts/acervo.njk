@@ -28,7 +28,7 @@ layout: layouts/base.njk
       <a href="{{ c.url }}">
         <span class="acervo__data">{{ c.date | dataCurta(lang) }}{% if c.data.numero %} · Nº {{ c.data.numero }}{% endif %}</span>
         <span class="acervo__titulo">{{ c.data.title }}</span>
-        <span class="etiqueta">{{ tx.temas[c.data.tema].nome }}</span>
+        <span class="etiqueta">{{ tx.temas[c.data.tema].nome }}</span>{% if c.data.serie %} <span class="etiqueta etiqueta--serie">{{ tx.series[c.data.serie].nome }}</span>{% endif %}
       </a>
     </li>
     {% endfor %}
