@@ -58,6 +58,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 50 | `2e987f3` | Pecuária Sustentável EN/ES, lote 1 (5 de 14) |
 | 51 | `fd3b809` | Pecuária Sustentável EN/ES, lote 2 (10 de 14) |
 | 52 | `c78e85f` | Pecuária Sustentável EN/ES, lote 3 (14 de 14, série completa nos três idiomas) |
-| 53 | `pendente` | Nova carta: Por que não falar de sustentabilidade? (08/12/2026), PT/EN/ES com capa |
+| 53 | `8c34d43` | Nova carta: Por que não falar de sustentabilidade? (08/12/2026), PT/EN/ES com capa |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
