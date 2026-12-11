@@ -93,7 +93,10 @@ a:hover { color: var(--verde-escuro); }
 .metodo-principio__lado { flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px; }
 .sipbe-cartao { margin: 0; background: #fff; border: 1px solid var(--linha); border-radius: var(--raio-m); padding: 28px 32px; display: flex; justify-content: center; }
 .sipbe-cartao img { width: 100%; max-width: 300px; height: auto; }
-.menu { display: flex; flex-wrap: wrap; align-items: center; gap: 26px; font-size: 14px; }
+.menu { display: flex; flex-wrap: nowrap; align-items: center; gap: 24px; font-size: 14px; white-space: nowrap; }
+.menu > .menu__destaque { padding: 8px 16px; border: 1.5px solid var(--verde); border-radius: 999px; color: var(--verde); font-weight: 600; }
+.menu > .menu__destaque:hover, .menu > .menu__destaque[aria-current] { background: var(--verde); color: #fff; }
+.menu .idiomas { margin-left: 2px; }
 .menu > a { color: var(--tinta); text-decoration: none; }
 .menu > a:hover { color: var(--verde); }
 .idiomas { display: inline-flex; gap: 4px; padding: 4px; border: 1px solid #e3ded5; border-radius: 999px; font-size: 12px; letter-spacing: .06em; }
@@ -477,15 +480,21 @@ a:hover { color: var(--verde-escuro); }
   .virada__peca { font-size: 17px; padding: 10px 18px; }
 }
 
-/* Celular */
-@media (max-width: 760px) {
-  .container { padding-left: 20px; padding-right: 20px; }
+/* Menu recolhido (telas médias e celular) */
+@media (max-width: 1080px) {
   .menu-botao { display: inline-flex; }
-  .marca__logo { height: 40px; }
   .menu { display: none; width: 100%; flex-direction: column; align-items: flex-start; gap: 4px; padding: 8px 0 12px; }
   .menu.aberto { display: flex; }
   .menu > a { padding: 10px 0; font-size: 16px; }
+  .menu > .menu__destaque { margin-top: 8px; padding: 10px 20px; }
   .idiomas { margin-top: 8px; }
+  .menu .idiomas { margin-left: 0; }
+}
+
+/* Celular */
+@media (max-width: 760px) {
+  .container { padding-left: 20px; padding-right: 20px; }
+  .marca__logo { height: 40px; }
   .bloco, .contato, .relacionadas { margin-left: 10px; margin-right: 10px; border-radius: var(--raio-m); }
   .contato { border-radius: var(--raio-m) var(--raio-m) 0 0; }
   .hero { padding-top: 44px; padding-bottom: 44px; }
