@@ -21,15 +21,16 @@
 <link rel="icon" type="image/png" sizes="64x64" href="/assets/img/favicon-64.png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 {% if semIndice %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">{% endif %}
-<link rel="alternate" hreflang="pt-BR" href="{{ site.url }}{{ collections.all | traducao(chave, 'pt', '/') }}">
+{% if not soPt %}<link rel="alternate" hreflang="pt-BR" href="{{ site.url }}{{ collections.all | traducao(chave, 'pt', '/') }}">
 <link rel="alternate" hreflang="en" href="{{ site.url }}{{ collections.all | traducao(chave, 'en', '/en/') }}">
-<link rel="alternate" hreflang="es" href="{{ site.url }}{{ collections.all | traducao(chave, 'es', '/es/') }}">
+<link rel="alternate" hreflang="es" href="{{ site.url }}{{ collections.all | traducao(chave, 'es', '/es/') }}">{% endif %}
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://*.sibforms.com; form-action 'self' https://*.sibforms.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/style.css">
 {% include "dados-estruturados.njk" %}
 <script src="/assets/js/main.js" defer></script>
+{% if scriptExtra %}<script src="{{ scriptExtra }}" defer></script>{% endif %}
 </head>
 <body>
 <a class="skip" href="#conteudo">{{ tx.pularConteudo }}</a>
@@ -46,6 +47,7 @@
       <a href="{{ home }}#tese">{{ tx.menu.tese }}</a>
       <a href="{{ home }}#sobre">{{ tx.menu.sobre }}</a>
       <a href="{{ metodo[lang].url }}">{{ tx.menu.trabalho }}</a>
+      {% if lang == "pt" %}<a href="/diagnostico/">Diagnóstico</a>{% endif %}
       <a href="#contato">{{ tx.menu.contato }}</a>
       <span class="idiomas" aria-label="Idioma / Language / Idioma">
         <a href="{{ collections.all | traducao(chave, 'pt', '/') }}" hreflang="pt-BR" lang="pt-BR" {% if lang == 'pt' %}aria-current="true"{% endif %}>PT</a>

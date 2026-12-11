@@ -26,6 +26,13 @@ layout: layouts/base.njk
     {{ content | safe }}
   </div>
 
+  {% if lang == "pt" and tema == "esg" %}
+  <aside class="carta__diag">
+    <p class="kicker">DIAGNÓSTICO GRATUITO</p>
+    <p>Em que ponto está a sustentabilidade do seu negócio? Responda 9 perguntas e veja sua nota, seu nível e por onde começar.</p>
+    <a class="botao botao--verde" href="/diagnostico/">Fazer o Mini Diagnóstico GSE</a>
+  </aside>
+  {% endif %}
   {% if tx.carta.pontes[tema] %}
   <aside class="carta__ponte">
     <p>{{ tx.carta.pontes[tema] | safe }}</p>

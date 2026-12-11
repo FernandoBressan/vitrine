@@ -1,0 +1,75 @@
+---
+descricao: "Mini Diagnóstico GSE gratuito: 9 perguntas para avaliar a sustentabilidade estratégica da sua empresa ou propriedade rural em governança ética, eficiência produtiva e impacto positivo. Resultado na hora."
+layout: layouts/base.njk
+title: Mini Diagnóstico GSE
+chave: diagnostico
+lang: pt
+permalink: /diagnostico/
+soPt: true
+scriptExtra: /assets/js/diagnostico.js
+---
+{%- set d = diagnostico -%}
+<section class="diag container" data-diag>
+
+  <div class="diag__tela" data-tela="intro">
+    <p class="kicker">DIAGNÓSTICO GRATUITO</p>
+    <h1 class="titulo-serif titulo-xl diag__titulo">A sustentabilidade do seu negócio sustenta resultados ou só enfeita relatórios?</h1>
+    <p class="diag__lead">O Mini Diagnóstico GSE avalia sua empresa ou propriedade rural em 3 pilares: governança ética, eficiência produtiva e impacto positivo. São {{ d.perguntas.length }} perguntas. No fim, você vê sua nota, seu nível e por onde começar.</p>
+    <ul class="diag__fatos"><li>Menos de 5 minutos</li><li>Resultado na hora</li><li>Sem cadastro para começar</li></ul>
+    <button class="botao botao--verde" type="button" data-comecar>Começar o diagnóstico</button>
+    <noscript><p class="diag__aviso">O diagnóstico precisa de JavaScript ativado no navegador.</p></noscript>
+    <div class="diag__pilares">
+      {%- for p in d.pilares %}
+      <div><strong>{{ p.nome }}</strong><span>{{ p.apoio }}</span></div>
+      {%- endfor %}
+    </div>
+  </div>
+
+  <div class="diag__tela" data-tela="pergunta" hidden>
+    <div class="diag__progresso"><span data-prog-txt></span><div class="diag__trilho"><i data-prog-bar></i></div></div>
+    <p class="kicker" data-q-pilar></p>
+    <h2 class="titulo-serif diag__pergunta" data-q-texto tabindex="-1"></h2>
+    <ul class="diag__opcoes" data-q-opcoes></ul>
+    <div class="diag__nav">
+      <button class="botao botao--contorno" type="button" data-voltar>Voltar</button>
+      <button class="botao botao--verde" type="button" data-seguir disabled>Próxima</button>
+    </div>
+  </div>
+
+  <div class="diag__tela" data-tela="resultado" hidden>
+    <p class="kicker">SEU RESULTADO</p>
+    <div class="diag__laudo">
+      <div class="diag__cab">
+        <div class="diag__nota" data-r-nota><div><b data-r-num tabindex="-1">0</b><small>de 100</small></div></div>
+        <div><h2 class="titulo-serif diag__nivel" data-r-nivel></h2><p data-r-texto></p></div>
+      </div>
+      <div class="diag__barras" data-r-barras></div>
+      <p class="diag__forte" data-r-forte></p>
+      <h3 class="titulo-serif">Por onde começar</h3>
+      <ol class="diag__plano" data-r-plano></ol>
+    </div>
+
+    <div class="diag__conversa" data-r-conversa hidden>
+      <p>Quer conversar sobre o seu resultado? Eu ajudo a escolher o primeiro passo.</p>
+      <a class="botao botao--verde" href="#contato" data-wa="{{ site.contato.whatsapp | reverso }}" data-wa-texto="{{ d.whatsappTexto }}" target="_blank" rel="noopener">Conversar no WhatsApp</a>
+    </div>
+
+    <div class="diag__captura">
+      <h3 class="titulo-serif">Continue evoluindo em cada pilar</h3>
+      <p>Assine a Carta de Domingo: um texto por semana sobre gestão e sustentabilidade no agro, com caminhos práticos para cada passo do seu plano. Sem spam: você sai da lista quando quiser.</p>
+      <form class="diag__form" method="post" action="{{ site.brevo.action }}" data-diag-form>
+        <label class="diag__campo">E-mail<input type="email" name="EMAIL" required autocomplete="email"></label>
+        <input type="hidden" name="locale" value="pt">
+        <input type="hidden" name="email_address_check" value="">
+        <div class="sr-only" aria-hidden="true"><label>Não preencha<input type="text" name="site_url" tabindex="-1" autocomplete="off" data-mel></label></div>
+        <label class="diag__lgpd"><input type="checkbox" required data-consent><span>Concordo com a <a href="/privacidade/">Política de Privacidade</a> e autorizo o uso do meu e-mail para receber a Carta de Domingo.</span></label>
+        <button class="botao botao--verde" type="submit">Assinar a Carta</button>
+        <p class="diag__msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <button class="botao botao--contorno diag__refazer" type="button" data-refazer>Refazer o diagnóstico</button>
+  </div>
+
+</section>
+<script type="application/json" id="diag-dados">{{ d | dump | safe }}</script>
