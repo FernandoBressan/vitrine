@@ -49,6 +49,17 @@ scriptExtra: /assets/js/diagnostico.js
       <ol class="diag__plano" data-r-plano></ol>
     </div>
 
+    <div class="diag__guardar">
+      <h3 class="titulo-serif">Guarde ou compartilhe seu resultado</h3>
+      <div class="diag__guardar-botoes">
+        <button class="botao botao--verde" type="button" data-compartilhar hidden>Compartilhar imagem</button>
+        <button class="botao botao--contorno" type="button" data-baixar-img>Baixar imagem</button>
+        <button class="botao botao--contorno" type="button" data-baixar-pdf>Baixar PDF</button>
+        <a class="botao botao--contorno" href="#" data-whats-link target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+      </div>
+      <p class="diag__guardar-msg" role="status" aria-live="polite"></p>
+    </div>
+
     <div class="diag__conversa" data-r-conversa hidden>
       <p>Quer conversar sobre o seu resultado? Eu ajudo a escolher o primeiro passo.</p>
       <a class="botao botao--verde" href="#contato" data-wa="{{ site.contato.whatsapp | reverso }}" data-wa-texto="{{ d.whatsappTexto }}" target="_blank" rel="noopener">Conversar no WhatsApp</a>

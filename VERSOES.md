@@ -60,5 +60,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 52 | `c78e85f` | Pecuária Sustentável EN/ES, lote 3 (14 de 14, série completa nos três idiomas) |
 | 53 | `8c34d43` | Nova carta: Por que não falar de sustentabilidade? (08/12/2026), PT/EN/ES com capa |
 | 54 | `59d6995` | Mini Diagnóstico GSE em /diagnostico (PT): 9 perguntas, nota por pilar, nível, plano e ponto forte; WhatsApp para níveis 1 e 2; assinatura da Carta; convite no fim das cartas de ESG; item no menu; parágrafo na Privacidade |
+| 55 | `pendente` | Diagnóstico: resultado em imagem (compartilhar no celular, baixar PNG), PDF A4 e envio do link pelo WhatsApp, tudo gerado no navegador |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.

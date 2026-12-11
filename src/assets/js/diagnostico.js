@@ -140,10 +140,253 @@
       })
     );
 
+    ultimo = { geral, nivel, notas, forte, fraco, plano };
+    prepararArquivos();
     $("[data-r-conversa]").hidden = geral >= 60;
     $("[data-prog-bar]").style.width = "100%";
     mostra("resultado", $("[data-r-num]"));
   }
+
+  // ---------- Imagem e PDF do resultado (desenhados no navegador) ----------
+  let ultimo = null;
+  let arquivo = null; // { png: Blob, jpg: Blob }
+  const guardarMsg = raiz.querySelector(".diag__guardar-msg");
+  const COR = { fundo: "#faf8f4", tinta: "#1f2420", suave: "#4a4f49", linha: "#e8e5df", verde: "#3f5e3a", verdeCl: "#e6ece3", terra: "#9a5426" };
+  const SERIF = '"Newsreader", Georgia, serif';
+  const SANS = '"Inter", system-ui, sans-serif';
+
+  const carregaLogo = () =>
+    new Promise((ok) => {
+      const img = new Image();
+      img.onload = () => ok(img);
+      img.onerror = () => ok(null);
+      img.src = "/assets/img/logo-192.png";
+    });
+
+  // Quebra o texto em linhas que cabem na largura; devolve a altura usada.
+  function texto(ctx, t, x, y, larg, alt, maxLinhas = 99) {
+    const palavras = String(t).split(" ");
+    let linha = "", linhas = [];
+    for (const p of palavras) {
+      const teste = linha ? linha + " " + p : p;
+      if (ctx.measureText(teste).width > larg && linha) {
+        linhas.push(linha);
+        linha = p;
+      } else linha = teste;
+    }
+    if (linha) linhas.push(linha);
+    if (linhas.length > maxLinhas) {
+      linhas = linhas.slice(0, maxLinhas);
+      linhas[maxLinhas - 1] = linhas[maxLinhas - 1].replace(/\s*\S*$/, "") + "…";
+    }
+    linhas.forEach((l, k) => ctx.fillText(l, x, y + k * alt));
+    return linhas.length * alt;
+  }
+
+  function retangulo(ctx, x, y, w, h, r, cor) {
+    ctx.fillStyle = cor;
+    ctx.beginPath();
+    ctx.roundRect ? ctx.roundRect(x, y, w, h, r) : ctx.rect(x, y, w, h);
+    ctx.fill();
+  }
+
+  async function desenhar() {
+    const R = ultimo;
+    const W = 1080, M = 90;
+    const rasc = document.createElement("canvas");
+    rasc.width = W;
+    rasc.height = 2400;
+    let ctx = rasc.getContext("2d");
+    try {
+      await Promise.all([document.fonts.load(`500 60px ${SERIF}`), document.fonts.load(`400 26px ${SANS}`), document.fonts.load(`600 26px ${SANS}`)]);
+    } catch (e) { /* segue com a fonte de reserva */ }
+    const logo = await carregaLogo();
+
+    ctx.fillStyle = COR.fundo;
+    ctx.fillRect(0, 0, W, rasc.height);
+    ctx.textBaseline = "alphabetic";
+
+    // Cabeçalho
+    ctx.fillStyle = COR.terra;
+    ctx.font = `600 24px ${SANS}`;
+    ctx.fillText("MINI DIAGNÓSTICO GSE", M, 120);
+    ctx.fillStyle = COR.tinta;
+    ctx.font = `500 64px ${SERIF}`;
+    ctx.fillText("Meu resultado", M, 200);
+
+    // Anel da nota
+    const cx = M + 140, cy = 400, raio = 125;
+    ctx.lineWidth = 28;
+    ctx.strokeStyle = COR.linha;
+    ctx.beginPath(); ctx.arc(cx, cy, raio, 0, Math.PI * 2); ctx.stroke();
+    ctx.strokeStyle = COR.verde;
+    ctx.beginPath(); ctx.arc(cx, cy, raio, -Math.PI / 2, -Math.PI / 2 + (Math.PI * 2 * R.geral) / 100); ctx.stroke();
+    ctx.textAlign = "center";
+    ctx.fillStyle = COR.tinta;
+    ctx.font = `500 96px ${SERIF}`;
+    ctx.fillText(String(R.geral), cx, cy + 22);
+    ctx.fillStyle = COR.suave;
+    ctx.font = `400 24px ${SANS}`;
+    ctx.fillText("de 100", cx, cy + 62);
+    ctx.textAlign = "left";
+
+    // Nível
+    const nx = M + 330, nl = W - M - nx;
+    ctx.fillStyle = COR.tinta;
+    ctx.font = `500 46px ${SERIF}`;
+    let y = 330 + texto(ctx, R.nivel.nome, nx, 330, nl, 54, 3);
+    ctx.fillStyle = COR.suave;
+    ctx.font = `400 25px ${SANS}`;
+    texto(ctx, R.nivel.texto, nx, y + 10, nl, 36, 4);
+
+    // Barras dos pilares
+    y = 640;
+    R.notas.forEach((n) => {
+      ctx.fillStyle = COR.tinta;
+      ctx.font = `400 28px ${SANS}`;
+      ctx.fillText(n.nome, M, y);
+      ctx.font = `600 28px ${SANS}`;
+      ctx.textAlign = "right";
+      ctx.fillText(`${n.v} / 100`, W - M, y);
+      ctx.textAlign = "left";
+      retangulo(ctx, M, y + 18, W - 2 * M, 16, 8, COR.linha);
+      if (n.v > 0) retangulo(ctx, M, y + 18, Math.max(16, ((W - 2 * M) * n.v) / 100), 16, 8, n.v < 50 ? COR.terra : COR.verde);
+      y += 92;
+    });
+
+    // Ponto forte
+    if (R.forte.v !== R.fraco.v) {
+      ctx.font = `400 25px ${SANS}`;
+      const linhasPF = Math.min(3, Math.ceil(ctx.measureText("Ponto forte: " + R.forte.nome + ". " + R.forte.forte).width / (W - 2 * M - 56)) + 1);
+      const hPF = 40 + linhasPF * 36;
+      retangulo(ctx, M, y, W - 2 * M, hPF, 22, COR.verdeCl);
+      ctx.fillStyle = COR.tinta;
+      ctx.font = `600 25px ${SANS}`;
+      ctx.fillText("Ponto forte: " + R.forte.nome, M + 28, y + 48);
+      ctx.font = `400 25px ${SANS}`;
+      texto(ctx, R.forte.forte, M + 28, y + 84, W - 2 * M - 56, 36, 2);
+      y += hPF + 50;
+    } else y += 20;
+
+    // Plano
+    ctx.fillStyle = COR.tinta;
+    ctx.font = `500 40px ${SERIF}`;
+    ctx.fillText("Por onde começar", M, y + 10);
+    y += 56;
+    R.plano.forEach((p, k) => {
+      ctx.fillStyle = COR.tinta;
+      ctx.font = `600 25px ${SANS}`;
+      ctx.fillText(`${k + 1}. ${p.n.nome}`, M + 24, y + 28);
+      ctx.fillStyle = COR.suave;
+      ctx.font = `400 24px ${SANS}`;
+      const hp = 46 + texto(ctx, p.t, M + 24, y + 64, W - 2 * M - 24, 33, 3);
+      ctx.fillStyle = COR.terra;
+      ctx.fillRect(M, y, 5, hp);
+      y += hp + 26;
+    });
+
+    // Página final na altura certa, com o rodapé no fim
+    const H = Math.max(1350, Math.round(y + 170));
+    const c = document.createElement("canvas");
+    c.width = W;
+    c.height = H;
+    ctx = c.getContext("2d");
+    ctx.drawImage(rasc, 0, 0);
+    ctx.fillStyle = COR.fundo;
+    ctx.fillRect(0, H - 150, W, 150);
+
+    // Rodapé
+    ctx.fillStyle = COR.linha;
+    ctx.fillRect(M, H - 130, W - 2 * M, 2);
+    if (logo) ctx.drawImage(logo, M, H - 100, (logo.width / logo.height) * 56, 56);
+    ctx.textAlign = "right";
+    ctx.fillStyle = COR.suave;
+    ctx.font = `400 22px ${SANS}`;
+    ctx.fillText("Faça o seu diagnóstico gratuito:", W - M, H - 76);
+    ctx.fillStyle = COR.verde;
+    ctx.font = `600 24px ${SANS}`;
+    ctx.fillText("fernandobressan.com.br/diagnostico", W - M, H - 44);
+    ctx.textAlign = "left";
+
+    const blob = (tipo, q) => new Promise((ok) => c.toBlob(ok, tipo, q));
+    return { png: await blob("image/png"), jpg: await blob("image/jpeg", 0.92), w: W, h: H };
+  }
+
+  // PDF de uma página A4 com a imagem do resultado (sem bibliotecas).
+  async function montarPdf(jpg, w, h) {
+    const img = new Uint8Array(await jpg.arrayBuffer());
+    const enc = new TextEncoder();
+    const pw = 595, ph = 842, larg = 515, alt = Math.round((larg * h) / w);
+    const x = Math.round((pw - larg) / 2), yy = Math.round((ph - alt) / 2);
+    const conteudo = `q ${larg} 0 0 ${alt} ${x} ${yy} cm /Im0 Do Q`;
+    const partes = [];
+    const offs = [];
+    let tam = 0;
+    const add = (u) => { partes.push(u); tam += u.length; };
+    add(enc.encode("%PDF-1.4\n%\xE2\xE3\xCF\xD3\n"));
+    const obj = (n, corpo, bin) => {
+      offs[n] = tam;
+      add(enc.encode(`${n} 0 obj\n${corpo}`));
+      if (bin) { add(bin); add(enc.encode("\nendstream")); }
+      add(enc.encode("\nendobj\n"));
+    };
+    obj(1, "<< /Type /Catalog /Pages 2 0 R >>");
+    obj(2, "<< /Type /Pages /Kids [3 0 R] /Count 1 >>");
+    obj(3, `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${pw} ${ph}] /Resources << /XObject << /Im0 4 0 R >> >> /Contents 5 0 R >>`);
+    obj(4, `<< /Type /XObject /Subtype /Image /Width ${w} /Height ${h} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${img.length} >>\nstream\n`, img);
+    obj(5, `<< /Length ${conteudo.length} >>\nstream\n`, enc.encode(conteudo));
+    const xref = tam;
+    let tab = "xref\n0 6\n0000000000 65535 f \n";
+    for (let n = 1; n <= 5; n++) tab += String(offs[n]).padStart(10, "0") + " 00000 n \n";
+    add(enc.encode(tab + `trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF\n`));
+    return new Blob(partes, { type: "application/pdf" });
+  }
+
+  const nomeArquivo = (ext) => `diagnostico-gse-${ultimo.geral}.${ext}`;
+  const baixar = (blob, nome) => {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = nome;
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  };
+
+  async function prepararArquivos() {
+    arquivo = null;
+    const R = ultimo;
+    const msg = `Fiz o Mini Diagnóstico GSE: nota ${R.geral} de 100, ${R.nivel.nome}. Faça o seu, é gratuito: https://fernandobressan.com.br/diagnostico/`;
+    raiz.querySelector("[data-whats-link]").href = "https://wa.me/?text=" + encodeURIComponent(msg);
+    try {
+      arquivo = await desenhar();
+      const f = new File([arquivo.png], nomeArquivo("png"), { type: "image/png" });
+      const pode = navigator.canShare && navigator.canShare({ files: [f] });
+      raiz.querySelector("[data-compartilhar]").hidden = !pode;
+    } catch (e) {
+      guardarMsg.textContent = "Não foi possível gerar a imagem neste navegador.";
+    }
+  }
+
+  const pronto = async () => {
+    for (let k = 0; !arquivo && k < 30; k++) await new Promise((r) => setTimeout(r, 100));
+    return arquivo;
+  };
+
+  raiz.querySelector("[data-compartilhar]").addEventListener("click", async () => {
+    if (!arquivo) return;
+    const f = new File([arquivo.png], nomeArquivo("png"), { type: "image/png" });
+    try {
+      await navigator.share({ files: [f], text: "Meu resultado no Mini Diagnóstico GSE: fernandobressan.com.br/diagnostico" });
+    } catch (e) { /* a pessoa fechou a janela de compartilhar */ }
+  });
+  raiz.querySelector("[data-baixar-img]").addEventListener("click", async () => {
+    if (await pronto()) baixar(arquivo.png, nomeArquivo("png"));
+  });
+  raiz.querySelector("[data-baixar-pdf]").addEventListener("click", async () => {
+    if (!(await pronto())) return;
+    baixar(await montarPdf(arquivo.jpg, arquivo.w, arquivo.h), nomeArquivo("pdf"));
+  });
 
   $("[data-refazer]").addEventListener("click", () => {
     respostas.fill(null);

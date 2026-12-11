@@ -585,3 +585,8 @@ a:hover { color: var(--verde-escuro); }
 @media (prefers-reduced-motion: reduce) { .diag__trilho i { transition: none; } }
 .carta__diag { margin: 40px 0 0; background: var(--creme); border: 1px solid var(--linha); border-radius: var(--raio-m); padding: 24px 28px; }
 .carta__diag p:not(.kicker) { margin: 0 0 16px; font-size: 17px; }
+.diag__guardar { margin-top: 22px; border: 1px solid var(--linha); border-radius: var(--raio-p); padding: 20px 22px; }
+.diag__guardar h3 { font-size: 22px; margin: 0 0 14px; }
+.diag__guardar-botoes { display: flex; flex-wrap: wrap; gap: 10px; }
+.diag__guardar-msg { margin: 10px 0 0; font-size: 14px; color: var(--suave); }
+.diag__guardar-msg:empty { display: none; }
