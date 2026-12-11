@@ -50,12 +50,15 @@ scriptExtra: /assets/js/diagnostico.js
     </div>
 
     <div class="diag__guardar">
-      <h3 class="titulo-serif">Guarde ou compartilhe seu resultado</h3>
+      <div class="diag__guardar-texto">
+        <h3 class="titulo-serif">Guarde ou compartilhe seu resultado</h3>
+        <p>Uma imagem com sua nota, seu nível e seu plano, pronta para o WhatsApp ou para imprimir.</p>
+      </div>
       <div class="diag__guardar-botoes">
-        <button class="botao botao--verde" type="button" data-compartilhar hidden>Compartilhar imagem</button>
-        <button class="botao botao--contorno" type="button" data-baixar-img>Baixar imagem</button>
-        <button class="botao botao--contorno" type="button" data-baixar-pdf>Baixar PDF</button>
-        <a class="botao botao--contorno" href="#" data-whats-link target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+        <button class="diag__acao diag__acao--principal" type="button" data-compartilhar hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>Compartilhar imagem</button>
+        <a class="diag__acao diag__acao--principal" href="#" data-whats-link target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Enviar pelo WhatsApp</a>
+        <button class="diag__acao" type="button" data-baixar-img><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>Baixar imagem</button>
+        <button class="diag__acao" type="button" data-baixar-pdf><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 12v6M9 15l3 3 3-3"/></svg>Baixar PDF</button>
       </div>
       <p class="diag__guardar-msg" role="status" aria-live="polite"></p>
     </div>

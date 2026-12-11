@@ -363,6 +363,7 @@
       const f = new File([arquivo.png], nomeArquivo("png"), { type: "image/png" });
       const pode = navigator.canShare && navigator.canShare({ files: [f] });
       raiz.querySelector("[data-compartilhar]").hidden = !pode;
+      raiz.querySelector("[data-whats-link]").classList.toggle("diag__acao--larga", !pode);
     } catch (e) {
       guardarMsg.textContent = "Não foi possível gerar a imagem neste navegador.";
     }
@@ -373,19 +374,31 @@
     return arquivo;
   };
 
+  const avisa = (t) => {
+    guardarMsg.textContent = t;
+    clearTimeout(avisa.t);
+    avisa.t = setTimeout(() => (guardarMsg.textContent = ""), 6000);
+  };
   raiz.querySelector("[data-compartilhar]").addEventListener("click", async () => {
-    if (!arquivo) return;
+    if (!arquivo) return avisa("A imagem ainda está sendo preparada. Tente de novo em um instante.");
     const f = new File([arquivo.png], nomeArquivo("png"), { type: "image/png" });
     try {
       await navigator.share({ files: [f], text: "Meu resultado no Mini Diagnóstico GSE: fernandobressan.com.br/diagnostico" });
-    } catch (e) { /* a pessoa fechou a janela de compartilhar */ }
+    } catch (e) {
+      if (e && e.name === "AbortError") return; // a pessoa fechou a janela de compartilhar
+      baixar(arquivo.png, nomeArquivo("png"));
+      avisa("Este navegador não compartilhou a imagem, então ela foi baixada para você enviar.");
+    }
   });
   raiz.querySelector("[data-baixar-img]").addEventListener("click", async () => {
-    if (await pronto()) baixar(arquivo.png, nomeArquivo("png"));
+    if (!(await pronto())) return avisa("Não foi possível gerar a imagem neste navegador.");
+    baixar(arquivo.png, nomeArquivo("png"));
+    avisa("Imagem baixada. Ela fica na pasta de downloads do seu aparelho.");
   });
   raiz.querySelector("[data-baixar-pdf]").addEventListener("click", async () => {
-    if (!(await pronto())) return;
+    if (!(await pronto())) return avisa("Não foi possível gerar o PDF neste navegador.");
     baixar(await montarPdf(arquivo.jpg, arquivo.w, arquivo.h), nomeArquivo("pdf"));
+    avisa("PDF baixado. Ele fica na pasta de downloads do seu aparelho.");
   });
 
   $("[data-refazer]").addEventListener("click", () => {

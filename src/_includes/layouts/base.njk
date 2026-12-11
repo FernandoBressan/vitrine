@@ -27,10 +27,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://*.sibforms.com; form-action 'self' https://*.sibforms.com; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/style.css?v={{ build.versao }}">
 {% include "dados-estruturados.njk" %}
-<script src="/assets/js/main.js" defer></script>
-{% if scriptExtra %}<script src="{{ scriptExtra }}" defer></script>{% endif %}
+<script src="/assets/js/main.js?v={{ build.versao }}" defer></script>
+{% if scriptExtra %}<script src="{{ scriptExtra }}?v={{ build.versao }}" defer></script>{% endif %}
 </head>
 <body>
 <a class="skip" href="#conteudo">{{ tx.pularConteudo }}</a>

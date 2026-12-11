@@ -585,8 +585,17 @@ a:hover { color: var(--verde-escuro); }
 @media (prefers-reduced-motion: reduce) { .diag__trilho i { transition: none; } }
 .carta__diag { margin: 40px 0 0; background: var(--creme); border: 1px solid var(--linha); border-radius: var(--raio-m); padding: 24px 28px; }
 .carta__diag p:not(.kicker) { margin: 0 0 16px; font-size: 17px; }
-.diag__guardar { margin-top: 22px; border: 1px solid var(--linha); border-radius: var(--raio-p); padding: 20px 22px; }
-.diag__guardar h3 { font-size: 22px; margin: 0 0 14px; }
-.diag__guardar-botoes { display: flex; flex-wrap: wrap; gap: 10px; }
-.diag__guardar-msg { margin: 10px 0 0; font-size: 14px; color: var(--suave); }
+.diag [hidden] { display: none !important; }
+.diag__guardar { margin-top: 22px; background: #fff; border: 1px solid var(--linha); border-radius: var(--raio-m); padding: clamp(20px, 4vw, 30px); }
+.diag__guardar-texto h3 { font-size: 24px; line-height: 1.2; margin: 0 0 6px; }
+.diag__guardar-texto p { margin: 0 0 18px; color: var(--suave); font-size: 15px; }
+.diag__guardar-botoes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.diag__acao { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 12px 14px; border-radius: 999px; border: 1.5px solid var(--linha); background: #fff; color: var(--tinta); font: inherit; font-size: 15px; font-weight: 500; text-decoration: none; cursor: pointer; text-align: center; line-height: 1.2; }
+.diag__acao:hover { border-color: var(--verde); color: var(--verde-escuro); }
+.diag__acao--principal { background: var(--verde); border-color: var(--verde); color: #fff; font-weight: 600; }
+.diag__acao--principal:hover { background: var(--verde-escuro); border-color: var(--verde-escuro); color: #fff; }
+.diag__acao svg { flex: none; }
+.diag__acao--larga { grid-column: 1 / -1; }
+.diag__guardar-msg { margin: 12px 0 0; font-size: 14px; color: var(--suave); }
 .diag__guardar-msg:empty { display: none; }
+@media (max-width: 420px) { .diag__guardar-botoes { grid-template-columns: 1fr; } }
