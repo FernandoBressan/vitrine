@@ -62,6 +62,6 @@ Nada se perde: voltar cria uma nova versão igual à antiga, e os pontos seguint
 | 54 | `59d6995` | Mini Diagnóstico GSE em /diagnostico (PT): 9 perguntas, nota por pilar, nível, plano e ponto forte; WhatsApp para níveis 1 e 2; assinatura da Carta; convite no fim das cartas de ESG; item no menu; parágrafo na Privacidade |
 | 55 | `70d1571` | Diagnóstico: resultado em imagem (compartilhar no celular, baixar PNG), PDF A4 e envio do link pelo WhatsApp, tudo gerado no navegador |
 | 56 | `d61a252` | Diagnóstico: botões de guardar/compartilhar reorganizados (grade com ícones), avisos após baixar; links de CSS/JS com versão para o navegador não usar arquivos antigos |
-| 57 | `pendente` | Menu: Diagnóstico gratuito como botão destacado no fim (PT), menu sem quebra de linha e recolhido abaixo de 1080 px |
+| 57 | `6a21e95` | Menu: Diagnóstico gratuito como botão destacado no fim (PT), menu sem quebra de linha e recolhido abaixo de 1080 px |
 
 Para ver cada ponto no GitHub: aba **Commits** da ramificação, procurando pelo código.
